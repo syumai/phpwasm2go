@@ -1,11 +1,16 @@
-# phpwasm2go with PECL
+# phpwasm2go with the Zend extension SDK
 
 PHP 8.6.1 compiled for WASI and translated to Go with Wasmify and
-wasm2go. This prerelease supplies the optional `-pecl` profile for
+wasm2go. This prerelease powers `gphp -ext` builds in
 [go-php](https://github.com/syumai/go-php). It includes the standard
 extension set plus igbinary 3.2.17RC1, msgpack 3.0.1, ds 2.0.0, redis
 6.4.0, brotli 0.21.1 and timezonedb 2026.6. Redis support covers offline
-operations only.
+operations only. Guest modules register individually at startup.
+
+The SDK also registers functions, integer constants and public static
+methods from trusted native go-php SDK v2 extensions. The interpreter
+owns the Zend objects and delegates scalar calls back to the host.
+Run `gphp ext list` to see the execution mode for each package.
 
 The [build recipe](https://github.com/syumai/php-wasm/tree/main/pecl)
 links the original PECL C sources with PHP before translation. Make

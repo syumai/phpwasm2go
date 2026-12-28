@@ -218,7 +218,8 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_152_3(m)
 	InitElemSeg_152_4(m)
 	InitElemSeg_152_5(m)
-	m.DataEnd = 58774316
+	InitElemSeg_152_6(m)
+	m.DataEnd = 58774508
 	initData_0(m)
 	return m
 }
@@ -448,7 +449,8 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	InitElemSeg_152_3(m)
 	InitElemSeg_152_4(m)
 	InitElemSeg_152_5(m)
-	m.DataEnd = 58774316
+	InitElemSeg_152_6(m)
+	m.DataEnd = 58774508
 	return m
 }
 func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, memory []byte, memSize uint64, globals []uint64) *base.Module {
@@ -657,33 +659,34 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_152_3(m)
 	InitElemSeg_152_4(m)
 	InitElemSeg_152_5(m)
-	m.DataEnd = 58774316
+	InitElemSeg_152_6(m)
+	m.DataEnd = 58774508
 	base.RestoreGlobals(m, globals)
 	return m
 }
 func initData_0(m *base.Module) {
 	wasm2goData_data_bin := initialImage()
-	copy(m.Memory[8388608:], wasm2goData_data_bin[0:13483253])
-	copy(m.Memory[21872924:], wasm2goData_data_bin[13483253:13486294])
-	copy(m.Memory[21877052:], wasm2goData_data_bin[13486294:13497887])
-	copy(m.Memory[21889964:], wasm2goData_data_bin[13497887:13501788])
-	copy(m.Memory[21895228:], wasm2goData_data_bin[13501788:13515801])
-	copy(m.Memory[21910448:], wasm2goData_data_bin[13515801:13515842])
-	copy(m.Memory[21912044:], wasm2goData_data_bin[13515842:13517263])
-	copy(m.Memory[21915932:], wasm2goData_data_bin[13517263:13519632])
-	copy(m.Memory[21919980:], wasm2goData_data_bin[13519632:13521401])
-	copy(m.Memory[21923292:], wasm2goData_data_bin[13521401:13536230])
-	copy(m.Memory[21939160:], wasm2goData_data_bin[13536230:13561027])
-	copy(m.Memory[21965044:], wasm2goData_data_bin[13561027:13577184])
-	copy(m.Memory[21983032:], wasm2goData_data_bin[13577184:13852604])
-	copy(m.Memory[22259892:], wasm2goData_data_bin[13852604:13885368])
-	copy(m.Memory[22297552:], wasm2goData_data_bin[13885368:14280992])
-	copy(m.Memory[22698381:], wasm2goData_data_bin[14280992:14321666])
-	copy(m.Memory[22740908:], wasm2goData_data_bin[14321666:14325525])
-	copy(m.Memory[22746048:], wasm2goData_data_bin[14325525:14327840])
-	copy(m.Memory[22749392:], wasm2goData_data_bin[14327840:14329031])
-	copy(m.Memory[22752092:], wasm2goData_data_bin[14329031:14330258])
-	copy(m.Memory[22754352:], wasm2goData_data_bin[14330258:50350222])
+	copy(m.Memory[8388608:], wasm2goData_data_bin[0:13483445])
+	copy(m.Memory[21873116:], wasm2goData_data_bin[13483445:13486486])
+	copy(m.Memory[21877244:], wasm2goData_data_bin[13486486:13498079])
+	copy(m.Memory[21890156:], wasm2goData_data_bin[13498079:13501980])
+	copy(m.Memory[21895420:], wasm2goData_data_bin[13501980:13515993])
+	copy(m.Memory[21910640:], wasm2goData_data_bin[13515993:13516034])
+	copy(m.Memory[21912236:], wasm2goData_data_bin[13516034:13517455])
+	copy(m.Memory[21916124:], wasm2goData_data_bin[13517455:13519824])
+	copy(m.Memory[21920172:], wasm2goData_data_bin[13519824:13521593])
+	copy(m.Memory[21923484:], wasm2goData_data_bin[13521593:13536422])
+	copy(m.Memory[21939352:], wasm2goData_data_bin[13536422:13561219])
+	copy(m.Memory[21965236:], wasm2goData_data_bin[13561219:13577376])
+	copy(m.Memory[21983224:], wasm2goData_data_bin[13577376:13852796])
+	copy(m.Memory[22260084:], wasm2goData_data_bin[13852796:13885560])
+	copy(m.Memory[22297744:], wasm2goData_data_bin[13885560:14281184])
+	copy(m.Memory[22698573:], wasm2goData_data_bin[14281184:14321858])
+	copy(m.Memory[22741100:], wasm2goData_data_bin[14321858:14325717])
+	copy(m.Memory[22746240:], wasm2goData_data_bin[14325717:14328032])
+	copy(m.Memory[22749584:], wasm2goData_data_bin[14328032:14329223])
+	copy(m.Memory[22752284:], wasm2goData_data_bin[14329223:14330450])
+	copy(m.Memory[22754544:], wasm2goData_data_bin[14330450:50350414])
 }
 
 // InstallDataSegments copies the module's active data segments into
@@ -842,6 +845,6 @@ func ReleaseMemory(m *base.Module) {
 //go:embed data.bin.gz
 var compressedImage []byte
 
-type functionTable [17063]any
+type functionTable [17065]any
 
 var functionTables = sync.Pool{New: func() any { return new(functionTable) }}

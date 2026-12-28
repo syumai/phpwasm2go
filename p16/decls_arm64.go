@@ -14,49 +14,49 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-//go:linkname Fn2336 github.com/syumai/phpwasm2go/p70.Fn2336
-func Fn2336(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
-
-//go:linkname Fn2337 github.com/syumai/phpwasm2go/p48.Fn2337
-func Fn2337(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
-
-//go:linkname Fn2339 github.com/syumai/phpwasm2go/p50.Fn2339
+//go:linkname Fn2339 github.com/syumai/phpwasm2go/p70.Fn2339
 func Fn2339(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn2340 github.com/syumai/phpwasm2go/p51.Fn2340
+//go:linkname Fn2340 github.com/syumai/phpwasm2go/p48.Fn2340
 func Fn2340(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
 
-//go:linkname Fn2345 github.com/syumai/phpwasm2go/p146.Fn2345
-func Fn2345(m *base.Module, l0 int32)
+//go:linkname Fn2342 github.com/syumai/phpwasm2go/p50.Fn2342
+func Fn2342(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn2346 github.com/syumai/phpwasm2go/p46.Fn2346
-func Fn2346(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) (r0 int32)
+//go:linkname Fn2343 github.com/syumai/phpwasm2go/p51.Fn2343
+func Fn2343(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
 
-//go:linkname Fn2347 github.com/syumai/phpwasm2go/p86.Fn2347
-func Fn2347(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+//go:linkname Fn2348 github.com/syumai/phpwasm2go/p146.Fn2348
+func Fn2348(m *base.Module, l0 int32)
 
-//go:linkname Fn2353 github.com/syumai/phpwasm2go/p91.Fn2353
-func Fn2353(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) (r0 int32)
+//go:linkname Fn2349 github.com/syumai/phpwasm2go/p46.Fn2349
+func Fn2349(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) (r0 int32)
 
-//go:linkname Fn2356 github.com/syumai/phpwasm2go/p21.Fn2356
-func Fn2356(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32) (r0 int32)
+//go:linkname Fn2350 github.com/syumai/phpwasm2go/p86.Fn2350
+func Fn2350(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn2357 github.com/syumai/phpwasm2go/p119.Fn2357
-func Fn2357(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+//go:linkname Fn2356 github.com/syumai/phpwasm2go/p91.Fn2356
+func Fn2356(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) (r0 int32)
 
-//go:linkname Fn2358 github.com/syumai/phpwasm2go/p114.Fn2358
-func Fn2358(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
+//go:linkname Fn2359 github.com/syumai/phpwasm2go/p21.Fn2359
+func Fn2359(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32) (r0 int32)
 
-//go:linkname Fn2359 github.com/syumai/phpwasm2go/p107.Fn2359
-func Fn2359(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
-
-//go:linkname Fn2360 github.com/syumai/phpwasm2go/p52.Fn2360
+//go:linkname Fn2360 github.com/syumai/phpwasm2go/p119.Fn2360
 func Fn2360(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn2365 github.com/syumai/phpwasm2go/p125.Fn2365
-func Fn2365(m *base.Module, l0 int32, l1 int32) (r0 int32)
+//go:linkname Fn2361 github.com/syumai/phpwasm2go/p114.Fn2361
+func Fn2361(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
 
-func Fn2349(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
+//go:linkname Fn2362 github.com/syumai/phpwasm2go/p107.Fn2362
+func Fn2362(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+
+//go:linkname Fn2363 github.com/syumai/phpwasm2go/p52.Fn2363
+func Fn2363(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+
+//go:linkname Fn2368 github.com/syumai/phpwasm2go/p125.Fn2368
+func Fn2368(m *base.Module, l0 int32, l1 int32) (r0 int32)
+
+func Fn2352(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -271,7 +271,7 @@ bn:
 bo:
 	*(*int32)(unsafe.Add(a, uint32(xE))) = xF
 	m.StepsLeft = c - 1
-	Fn2345(m, xH)
+	Fn2348(m, xH)
 	a = m.M
 	c = m.StepsLeft
 	I0 = m.ExcPending
@@ -439,7 +439,7 @@ dq:
 	if l1 != 0 {
 		goto dV
 	}
-	V = 9104265
+	V = 9104394
 	goto dr
 dW:
 	m7 = l2 & 33554432
@@ -474,7 +474,7 @@ dZ:
 	if m8 != 0 {
 		goto d1
 	}
-	cy = 10722720
+	cy = 10722896
 d2:
 	*(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[17]))) = cy
 	*(*int32)(unsafe.Add(a, uint32(g)+uint32(_consts[18]))) = cy + 832
@@ -553,7 +553,7 @@ k:
 		goto M
 	}
 	gA = 0
-	bZ = 10847872
+	bZ = 10848048
 d6:
 	c--
 	if c < 0 {
@@ -599,7 +599,7 @@ ds:
 	if l5 != 0 {
 		goto ea
 	}
-	aw = 10723808
+	aw = 10723984
 eb:
 	m6 = *(*int32)(unsafe.Add(a, uint32(aw)+40))
 	if uint32(m6) < 8192 {
@@ -1170,7 +1170,7 @@ eQ:
 	GK = *(*int32)(unsafe.Add(a, uint32(e)+uint32(_consts[5])))
 	GL = *(*int32)(unsafe.Add(a, uint32(as)+40))
 	m.StepsLeft = c - 1
-	GM = Fn2356(m, GK, GL, e+17692, e+17688, e+17436, dK, e+17676, e+17684, e+17672, e+17680, dK, dK, e+17444, e+17440)
+	GM = Fn2359(m, GK, GL, e+17692, e+17688, e+17436, dK, e+17676, e+17684, e+17672, e+17680, dK, dK, e+17444, e+17440)
 	a = m.M
 	c = m.StepsLeft
 	GN = m.ExcPending
@@ -1715,7 +1715,7 @@ fu:
 	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[40]))) = aM
 	ox = 0
 	m.StepsLeft = c - 1
-	zu = Fn2347(m, b+17644, f, ox, ox, b+17680)
+	zu = Fn2350(m, b+17644, f, ox, ox, b+17680)
 	a = m.M
 	c = m.StepsLeft
 	if zu != 0 {
@@ -2202,7 +2202,7 @@ f8:
 	goto b
 f6:
 	m.StepsLeft = c - 1
-	n8 = Fn2346(m, b, f, b+17692, b+17680, T, Y, 0, b+17444)
+	n8 = Fn2349(m, b, f, b+17692, b+17680, T, Y, 0, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	y7 = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[32])))
@@ -3202,7 +3202,7 @@ cd:
 		goto aU
 	}
 	k9 = k8
-	la = 8884974
+	la = 8885103
 	lb = 7
 gZ:
 	c--
@@ -3784,7 +3784,7 @@ gz:
 	goto Q
 bU:
 	m.StepsLeft = c - 1
-	zG = Fn2347(m, b, f, b+17668, b+17664, b+17680)
+	zG = Fn2350(m, b, f, b+17668, b+17664, b+17680)
 	a = m.M
 	c = m.StepsLeft
 	if zG != 0 {
@@ -3832,7 +3832,7 @@ bS:
 	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[40]))) = ay
 	oF = 0
 	m.StepsLeft = c - 1
-	zE = Fn2346(m, b, f, b+17692, b+17680, T, Y, oF, b+17444)
+	zE = Fn2349(m, b, f, b+17692, b+17680, T, Y, oF, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	zF = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[32])))
@@ -4009,7 +4009,7 @@ hX:
 	goto av
 hy:
 	jc = jb
-	jd = 8838629
+	jd = 8838723
 	je = 6
 hY:
 	c--
@@ -4035,7 +4035,7 @@ cs:
 	}
 	zN = *(*int32)(unsafe.Add(a, uint32(b)))
 	jg = zN
-	jh = 8838622
+	jh = 8838716
 	ji = 6
 h1:
 	c--
@@ -4239,8 +4239,8 @@ a1:
 im:
 	jA = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[40])))
 	pq = jA - jz
-	jB = 10848768
-	g5 = 10848128
+	jB = 10848944
+	g5 = 10848304
 	ef = -6
 in:
 	c--
@@ -4376,7 +4376,7 @@ iA:
 		goto aZ
 	}
 	jp = a6
-	jq = 8905394
+	jq = 8905523
 	jr = 3
 iB:
 	c--
@@ -4519,7 +4519,7 @@ cu:
 	aA = *(*int32)(unsafe.Add(a, uint32(b)))
 	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[40]))) = aA
 	m.StepsLeft = c - 1
-	bK = Fn2346(m, b, f, b+17692, b+17680, T, Y, 1, b+17444)
+	bK = Fn2349(m, b, f, b+17692, b+17680, T, Y, 1, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	Ag = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[32])))
@@ -4993,7 +4993,7 @@ iY:
 	*(*uint16)(unsafe.Add(a, uint32(b)+uint32(_consts[53]))) = uint16(jM)
 	*(*uint16)(unsafe.Add(a, uint32(b)+uint32(_consts[54]))) = uint16(jM)
 	m.StepsLeft = c - 1
-	At = Fn2353(m, b, b+17636, b+17634, b+17632, b+17680, b+17444)
+	At = Fn2356(m, b, b+17636, b+17634, b+17632, b+17680, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	if At == jM {
@@ -5400,7 +5400,7 @@ hu:
 	*(*uint16)(unsafe.Add(a, uint32(b)+uint32(_consts[53]))) = uint16(jY)
 	*(*uint16)(unsafe.Add(a, uint32(b)+uint32(_consts[54]))) = uint16(jY)
 	m.StepsLeft = c - 1
-	A3 = Fn2353(m, b, b+17636, b+17634, b+17632, b+17680, b+17444)
+	A3 = Fn2356(m, b, b+17636, b+17634, b+17632, b+17680, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	if A3 == jY {
@@ -5848,7 +5848,7 @@ ko:
 	cF = Bk&63 | (bl<<30&1073741824 | fs<<24 | qQ<<18 | qP<<12 | qO<<6)
 X:
 	Bl = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cF)>>6)&33554430)+uint32(_consts[58]))))
-	Bm = int32(*(*uint16)(unsafe.Add(a, uint32(Bl<<8+10768576+cF&127<<1))))
+	Bm = int32(*(*uint16)(unsafe.Add(a, uint32(Bl<<8+10768752+cF&127<<1))))
 	qR = int32(*(*uint8)(unsafe.Add(a, uint32(Bm*12)+uint32(_consts[59]))))
 	if qR != 13 {
 		goto kz
@@ -5936,7 +5936,7 @@ kD:
 	cG = Bv&63 | (bN<<30&1073741824 | ft<<24 | qY<<18 | qZ<<12 | qX<<(uint(xN)%32))
 Y:
 	Bw = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cG)>>6)&33554430)+uint32(_consts[58]))))
-	Bx = int32(*(*uint16)(unsafe.Add(a, uint32(Bw<<8+10768576+cG&127<<1))))
+	Bx = int32(*(*uint16)(unsafe.Add(a, uint32(Bw<<8+10768752+cG&127<<1))))
 	By = int32(*(*uint8)(unsafe.Add(a, uint32(Bx*12)+uint32(_consts[59]))))
 	qS = cG
 	qT = By
@@ -6238,7 +6238,7 @@ hc:
 	cJ = B0&63 | (bo<<30&1073741824 | fu<<24 | rk<<18 | rj<<12 | ri<<6)
 Z:
 	B1 = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cJ)>>6)&33554430)+uint32(_consts[58]))))
-	B2 = int32(*(*uint16)(unsafe.Add(a, uint32(B1<<8+10768576+cJ&127<<1))))
+	B2 = int32(*(*uint16)(unsafe.Add(a, uint32(B1<<8+10768752+cJ&127<<1))))
 	rl = int32(*(*uint8)(unsafe.Add(a, uint32(B2*12)+uint32(_consts[59]))))
 	if rl != 13 {
 		goto k3
@@ -6326,7 +6326,7 @@ k7:
 	cK = Cb&63 | (bO<<30&1073741824 | fv<<24 | rs<<18 | rt<<12 | rr<<(uint(xO)%32))
 aa:
 	Cc = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cK)>>6)&33554430)+uint32(_consts[58]))))
-	Cd = int32(*(*uint16)(unsafe.Add(a, uint32(Cc<<8+10768576+cK&127<<1))))
+	Cd = int32(*(*uint16)(unsafe.Add(a, uint32(Cc<<8+10768752+cK&127<<1))))
 	Ce = int32(*(*uint8)(unsafe.Add(a, uint32(Cd*12)+uint32(_consts[59]))))
 	rm = cK
 	rn = Ce
@@ -6427,7 +6427,7 @@ hd:
 	rx = 0
 	Cm = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[51])))
 	ry = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[34])))
-	ko = 10848240
+	ko = 10848416
 	fw = rx
 	b6 = rx
 lc:
@@ -6673,8 +6673,8 @@ lw:
 lx:
 	Cp = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[51])))
 	rP = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[34])))
-	fx = 10848656
-	ku = 10848608
+	fx = 10848832
+	ku = 10848784
 	bQ = 0
 ly:
 	c--
@@ -7235,7 +7235,7 @@ l1:
 	cM = CJ&63 | (bq<<30&1073741824 | fz<<24 | se<<18 | sd<<12 | sc<<6)
 ac:
 	CK = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cM)>>6)&33554430)+uint32(_consts[58]))))
-	CL = int32(*(*uint16)(unsafe.Add(a, uint32(CK<<8+10768576+cM&127<<1))))
+	CL = int32(*(*uint16)(unsafe.Add(a, uint32(CK<<8+10768752+cM&127<<1))))
 	sf = int32(*(*uint8)(unsafe.Add(a, uint32(CL*12)+uint32(_consts[59]))))
 	if sf != 13 {
 		goto md
@@ -7323,7 +7323,7 @@ mh:
 	cN = CU&63 | (bR<<30&1073741824 | fA<<24 | sm<<18 | sn<<12 | sl<<(uint(xP)%32))
 ad:
 	CV = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cN)>>6)&33554430)+uint32(_consts[58]))))
-	CW = int32(*(*uint16)(unsafe.Add(a, uint32(CV<<8+10768576+cN&127<<1))))
+	CW = int32(*(*uint16)(unsafe.Add(a, uint32(CV<<8+10768752+cN&127<<1))))
 	CX = int32(*(*uint8)(unsafe.Add(a, uint32(CW*12)+uint32(_consts[59]))))
 	sg = cN
 	sh = CX
@@ -7537,7 +7537,7 @@ g9:
 	cR = Dj&63 | (bs<<30&1073741824 | fC<<24 | sI<<18 | sH<<12 | sG<<6)
 ae:
 	Dk = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cR)>>6)&33554430)+uint32(_consts[58]))))
-	Dl = int32(*(*uint16)(unsafe.Add(a, uint32(Dk<<8+10768576+cR&127<<1))))
+	Dl = int32(*(*uint16)(unsafe.Add(a, uint32(Dk<<8+10768752+cR&127<<1))))
 	sJ = int32(*(*uint8)(unsafe.Add(a, uint32(Dl*12)+uint32(_consts[59]))))
 	if sJ != 13 {
 		goto mB
@@ -7625,7 +7625,7 @@ mF:
 	cS = Du&63 | (bS<<30&1073741824 | fD<<24 | sQ<<18 | sR<<12 | sP<<(uint(xQ)%32))
 af:
 	Dv = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cS)>>6)&33554430)+uint32(_consts[58]))))
-	Dw = int32(*(*uint16)(unsafe.Add(a, uint32(Dv<<8+10768576+cS&127<<1))))
+	Dw = int32(*(*uint16)(unsafe.Add(a, uint32(Dv<<8+10768752+cS&127<<1))))
 	Dx = int32(*(*uint8)(unsafe.Add(a, uint32(Dw*12)+uint32(_consts[59]))))
 	sK = cS
 	sL = Dx
@@ -8298,7 +8298,7 @@ nk:
 		goto c3
 	}
 	lu = lt
-	lv = 8910402
+	lv = 8910531
 	lw = 6
 nm:
 	c--
@@ -8426,7 +8426,7 @@ nq:
 	cY = Eh&63 | (bu<<30&1073741824 | fG<<24 | tL<<18 | tK<<12 | tJ<<6)
 ah:
 	Ei = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cY)>>6)&33554430)+uint32(_consts[58]))))
-	Ej = int32(*(*uint16)(unsafe.Add(a, uint32(Ei<<8+10768576+cY&127<<1))))
+	Ej = int32(*(*uint16)(unsafe.Add(a, uint32(Ei<<8+10768752+cY&127<<1))))
 	tM = int32(*(*uint8)(unsafe.Add(a, uint32(Ej*12)+uint32(_consts[59]))))
 	if tM != 13 {
 		goto nB
@@ -8514,7 +8514,7 @@ nF:
 	cZ = Es&63 | (bT<<30&1073741824 | fH<<24 | tT<<18 | tU<<12 | tS<<(uint(xR)%32))
 ai:
 	Et = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(cZ)>>6)&33554430)+uint32(_consts[58]))))
-	Eu = int32(*(*uint16)(unsafe.Add(a, uint32(Et<<8+10768576+cZ&127<<1))))
+	Eu = int32(*(*uint16)(unsafe.Add(a, uint32(Et<<8+10768752+cZ&127<<1))))
 	Ev = int32(*(*uint8)(unsafe.Add(a, uint32(Eu*12)+uint32(_consts[59]))))
 	tN = cZ
 	tO = Ev
@@ -8875,7 +8875,7 @@ oa:
 	c2 = EO&63 | (bx<<30&1073741824 | fJ<<24 | uj<<18 | ui<<12 | uh<<6)
 aj:
 	EP = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(c2)>>6)&33554430)+uint32(_consts[58]))))
-	EQ = int32(*(*uint16)(unsafe.Add(a, uint32(EP<<8+10768576+c2&127<<1))))
+	EQ = int32(*(*uint16)(unsafe.Add(a, uint32(EP<<8+10768752+c2&127<<1))))
 	uk = int32(*(*uint8)(unsafe.Add(a, uint32(EQ*12)+uint32(_consts[59]))))
 	if uk != 13 {
 		goto ol
@@ -8963,7 +8963,7 @@ op:
 	c3 = EZ&63 | (bU<<30&1073741824 | fK<<24 | ur<<18 | us<<12 | uq<<(uint(xS)%32))
 ak:
 	E0 = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(c3)>>6)&33554430)+uint32(_consts[58]))))
-	E1 = int32(*(*uint16)(unsafe.Add(a, uint32(E0<<8+10768576+c3&127<<1))))
+	E1 = int32(*(*uint16)(unsafe.Add(a, uint32(E0<<8+10768752+c3&127<<1))))
 	E2 = int32(*(*uint8)(unsafe.Add(a, uint32(E1*12)+uint32(_consts[59]))))
 	ul = c3
 	um = E2
@@ -9678,7 +9678,7 @@ by:
 	G7 = *(*int32)(unsafe.Add(a, uint32(as)+40))
 	ia = 0
 	m.StepsLeft = c - 1
-	G8 = Fn2356(m, G6, G7, e+17692, e+17688, e+17436, ia, e+17676, e+17684, e+17672, e+17680, ia, ia, e+17444, ia)
+	G8 = Fn2359(m, G6, G7, e+17692, e+17688, e+17436, ia, e+17676, e+17684, e+17672, e+17680, ia, ia, e+17444, ia)
 	a = m.M
 	c = m.StepsLeft
 	G9 = m.ExcPending
@@ -9920,7 +9920,7 @@ pu:
 	goto h
 pq:
 	m.StepsLeft = c - 1
-	GF = Fn2360(m, ct+12, ct+8, e, me, e+17444)
+	GF = Fn2363(m, ct+12, ct+8, e, me, e+17444)
 	a = m.M
 	c = m.StepsLeft
 	if GF == 0 {
@@ -10336,7 +10336,7 @@ pW:
 	}
 	H7 = int32(*(*uint8)(unsafe.Add(a, uint32(wQ)+uint32(_consts[66]))))
 	m.StepsLeft = c - 1
-	be = Fn2365(m, gn+H7, 0)
+	be = Fn2368(m, gn+H7, 0)
 	a = m.M
 	c = m.StepsLeft
 	il = int32(*(*uint8)(unsafe.Add(a, uint32(be))))
@@ -10441,7 +10441,7 @@ p5:
 p7:
 	w3 = 1
 	m.StepsLeft = c - 1
-	w4 = Fn2365(m, w2+gp+3, w3)
+	w4 = Fn2368(m, w2+gp+3, w3)
 	a = m.M
 	c = m.StepsLeft
 	cu = int32(*(*uint8)(unsafe.Add(a, uint32(w4))))
@@ -10507,7 +10507,7 @@ qe:
 	xa = base.I32_div_s(aY, int32(128))
 	xb = 1
 	Iy = int32(*(*uint16)(unsafe.Add(a, uint32(xa<<(uint(xb)%32))+uint32(_consts[58]))))
-	Iz = int32(*(*uint16)(unsafe.Add(a, uint32(Iy<<8+10768576+(aY-xa<<7)<<(uint(xb)%32)))))
+	Iz = int32(*(*uint16)(unsafe.Add(a, uint32(Iy<<8+10768752+(aY-xa<<7)<<(uint(xb)%32)))))
 	IA = *(*int32)(unsafe.Add(a, uint32(Iz*12)+uint32(_consts[70])))
 	if IA == 0 {
 		dO = aY
@@ -10566,7 +10566,7 @@ qk:
 	xg = base.I32_div_s(dR, int32(128))
 	xh = 1
 	IH = int32(*(*uint16)(unsafe.Add(a, uint32(xg<<(uint(xh)%32))+uint32(_consts[58]))))
-	II = int32(*(*uint16)(unsafe.Add(a, uint32(IH<<8+10768576+(dR-xg<<7)<<(uint(xh)%32)))))
+	II = int32(*(*uint16)(unsafe.Add(a, uint32(IH<<8+10768752+(dR-xg<<7)<<(uint(xh)%32)))))
 	IJ = *(*int32)(unsafe.Add(a, uint32(II*12)+uint32(_consts[70])))
 	if IJ == 0 {
 		cw = dQ
@@ -10596,7 +10596,7 @@ L:
 	*(*int32)(unsafe.Add(a, uint32(dk))) = 0
 	xm = 1
 	m.StepsLeft = c - 1
-	IN = Fn2339(m, i, mM, xk, int32(uint32(mL)>>17)&xm, dk)
+	IN = Fn2342(m, i, mM, xk, int32(uint32(mL)>>17)&xm, dk)
 	a = m.M
 	c = m.StepsLeft
 	switch IN - xm {
@@ -10621,7 +10621,7 @@ dl:
 	xw = 0
 	*(*int32)(unsafe.Add(a, uint32(dk))) = xw
 	m.StepsLeft = c - 1
-	mT = Fn2340(m, i, mM, mM, xk, xw, dk+524, dk)
+	mT = Fn2343(m, i, mM, mM, xk, xw, dk+524, dk)
 	a = m.M
 	c = m.StepsLeft
 	switch mT + 3 {
@@ -10693,7 +10693,7 @@ qz:
 	HT = *(*int32)(unsafe.Add(a, uint32(e)+uint32(_consts[20])))
 	wI = bY + 16
 	m.StepsLeft = c - 1
-	mx = Fn2336(m, ad, ih, ig, HT, wI)
+	mx = Fn2339(m, ad, ih, ig, HT, wI)
 	a = m.M
 	c = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(bY)+20)) = (wG ^ -1) & 1
@@ -10701,7 +10701,7 @@ qz:
 		goto A
 	}
 	m.StepsLeft = c - 1
-	HU = Fn2337(m, mx, ih, ig, wv, wI, mx, bY+12)
+	HU = Fn2340(m, mx, ih, ig, wv, wI, mx, bY+12)
 	a = m.M
 	c = m.StepsLeft
 	if HU == 0 {
@@ -10791,7 +10791,7 @@ qN:
 		goto A
 	}
 	m.StepsLeft = c - 1
-	HO = Fn2337(m, ij, ih, ig, wv, bY+16, ij, bY+12)
+	HO = Fn2340(m, ij, ih, ig, wv, bY+16, ij, bY+12)
 	a = m.M
 	c = m.StepsLeft
 	if HO == 0 {
@@ -10838,7 +10838,7 @@ qR:
 qJ:
 	HM = *(*int32)(unsafe.Add(a, uint32(e)+uint32(_consts[20])))
 	m.StepsLeft = c - 1
-	HN = Fn2336(m, ad, ih, ig, HM, bY+16)
+	HN = Fn2339(m, ad, ih, ig, HM, bY+16)
 	a = m.M
 	c = m.StepsLeft
 	ij = HN
@@ -10905,7 +10905,7 @@ p2:
 	goto p3
 pY:
 	m.StepsLeft = c - 1
-	Ih = Fn2357(m, be, ae, gm, 1, ae)
+	Ih = Fn2360(m, be, ae, gm, 1, ae)
 	a = m.M
 	c = m.StepsLeft
 	if Ih == 0 {
@@ -10922,7 +10922,7 @@ p1:
 		goto f
 	}
 	m.StepsLeft = c - 1
-	Ig = Fn2357(m, be, ae, gm, ae, ae)
+	Ig = Fn2360(m, be, ae, gm, ae, ae)
 	a = m.M
 	c = m.StepsLeft
 	if Ig != 0 {
@@ -10932,7 +10932,7 @@ p1:
 	goto f
 pX:
 	m.StepsLeft = c - 1
-	Ic = Fn2357(m, be, ae, gm, ae, 1)
+	Ic = Fn2360(m, be, ae, gm, ae, 1)
 	a = m.M
 	c = m.StepsLeft
 	if Ic != 0 {
@@ -10951,7 +10951,7 @@ p0:
 	wT = wR << (uint(wS) % 32)
 qY:
 	m.StepsLeft = c - 1
-	Ib = Fn2357(m, be, wT|ae, gm, ae, ae)
+	Ib = Fn2360(m, be, wT|ae, gm, ae, ae)
 	a = m.M
 	c = m.StepsLeft
 	if Ib != 0 {
@@ -10961,7 +10961,7 @@ qY:
 	goto f
 pZ:
 	m.StepsLeft = c - 1
-	H8 = Fn2357(m, be, ae, gm, ae, ae)
+	H8 = Fn2360(m, be, ae, gm, ae, ae)
 	a = m.M
 	c = m.StepsLeft
 	if H8 != 0 {
@@ -10982,7 +10982,7 @@ qb:
 	}
 	iq = 0
 	m.StepsLeft = c - 1
-	IC = Fn2359(m, aX, iq, e+17444, iq, iq)
+	IC = Fn2362(m, aX, iq, e+17444, iq, iq)
 	a = m.M
 	c = m.StepsLeft
 	if IC == iq {
@@ -11025,7 +11025,7 @@ p6:
 	goto p7
 p8:
 	m.StepsLeft = c - 1
-	w7 = Fn2358(m, w4, io+12, in+(base.B2i32(cu == 127)|base.B2i32(cu == 131)))
+	w7 = Fn2361(m, w4, io+12, in+(base.B2i32(cu == 127)|base.B2i32(cu == 131)))
 	a = m.M
 	c = m.StepsLeft
 	mA = *(*int32)(unsafe.Add(a, uint32(io)+12))
@@ -11209,7 +11209,7 @@ rd:
 	}
 	xr = av - is
 rg:
-	IS = int32(*(*uint16)(unsafe.Add(a, uint32(IQ<<8+10768576+xr<<1))))
+	IS = int32(*(*uint16)(unsafe.Add(a, uint32(IQ<<8+10768752+xr<<1))))
 	xs = IS * 12
 	IT = int32(*(*uint8)(unsafe.Add(a, uint32(xs)+uint32(_consts[72]))))
 	if IT != 0 {
@@ -11333,20 +11333,20 @@ dw:
 
 // Jump-table dispatch tables, filled at init by signature scan.
 
-func Fn12880_jtpc() unsafe.Pointer
+func Fn12883_jtpc() unsafe.Pointer
 
-var Fn12880_jt184 [22]uint64
+var Fn12883_jt184 [22]uint64
 
-func Fn21419_jtpc() unsafe.Pointer
+func Fn21422_jtpc() unsafe.Pointer
 
-var Fn21419_jt656 [147]uint64
+var Fn21422_jt656 [147]uint64
 
 func init() {
-	gcasmJTInit(Fn12880_jtpc(), []gcasmJTSpec{
-		{tab: Fn12880_jt184[:], entries: []uint16{0x0, 0x1, 0x2, 0x2, 0x3, 0x4, 0x5, 0x2, 0x6, 0x7, 0x8, 0x9, 0x0, 0x0, 0x0, 0xa, 0xb, 0xc, 0xd, 0x9, 0xe, 0x0}, sigs: []uint64{0x731c8dddd509, 0xf31c8dd88fdb, 0x322527f798a5, 0xbe252800db0e, 0xb6252800cd76, 0x322527fdb753, 0x3e2527ef5884, 0x322527e92572, 0xdd252ce83d65, 0xd254088ab9d, 0x69252cf17fce, 0xf5731a687ad7, 0x2f2537601ec5, 0x52540889e05, 0x9824f80b3426}},
+	gcasmJTInit(Fn12883_jtpc(), []gcasmJTSpec{
+		{tab: Fn12883_jt184[:], entries: []uint16{0x0, 0x1, 0x2, 0x2, 0x3, 0x4, 0x5, 0x2, 0x6, 0x7, 0x8, 0x9, 0x0, 0x0, 0x0, 0xa, 0xb, 0xc, 0xd, 0x9, 0xe, 0x0}, sigs: []uint64{0x795dbc627082, 0xf95dbc50edf8, 0x5d5dc483213c, 0x695dc47ae11b, 0x615dc47ad383, 0xdd5dc4719eb2, 0xf15dc48033e1, 0x5d5dc491946f, 0x325dbf36841c, 0xe25dd2d618d4, 0xc65dbf443fcb, 0xf935436c9a86, 0x385ddd07f6d8, 0xda5dd2d60b3c, 0x75df590a0e7}},
 	})
-	gcasmJTInit(Fn21419_jtpc(), []gcasmJTSpec{
-		{tab: Fn21419_jt656[:], entries: []uint16{0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x1, 0x1, 0x2, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x1b, 0x1c, 0x1d, 0x1e, 0x1f, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x27, 0x28, 0x28, 0x29, 0x29, 0x2a, 0x2a, 0x2b, 0x2b, 0x2c, 0x2d, 0x2e, 0x2e, 0x2f, 0x30, 0x31, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, 0x38, 0x38, 0x39, 0x3a, 0x3a, 0x3b, 0x3c, 0x3d, 0x3e, 0x3f, 0x40, 0x41, 0x42, 0x43, 0x44, 0x45, 0x46, 0x47, 0x48, 0x1a, 0x49, 0x4a, 0x4b, 0x4c, 0x4d, 0x4e, 0x4f, 0x50, 0x51, 0x52, 0x53, 0x54, 0x55, 0x56, 0x57, 0x57, 0x57, 0x57, 0x58, 0x58, 0x58, 0x58, 0x59, 0x5a, 0x5a, 0x5b, 0x5b, 0x5b, 0x5c, 0x5d, 0x5e, 0x5f, 0x60, 0x61, 0x62, 0x63, 0x1a, 0x1a, 0x64, 0x65, 0x66, 0x67, 0x67, 0x68, 0x69, 0x69, 0x6a, 0x6b, 0x6c, 0x6d, 0x6e, 0x6f, 0x70, 0x71, 0x71, 0x72, 0x73}, sigs: []uint64{0x97ede7a430f5, 0x1a7982976526, 0xad61d28f3ae4, 0xcf61c8437839, 0xa96ac5ade9ed, 0x206ab5dae3d6, 0x816ab213a7fb, 0xf56ab21cc19c, 0xf34fe231a354, 0xf8407e276885, 0xf4407e35d4ec, 0xf8407e444eeb, 0x2f40836bc584, 0x71408c88beec, 0x9c4091b63fcf, 0x76409bf3887b, 0xcd496c2f652f, 0x9a4966ce2896, 0xaa4966f148da, 0x7349630199f5, 0x6f496310065c, 0x7349631e805b, 0xf1497f5c256b, 0x69497f75eee2, 0xba497b895cec, 0xce497ba6654e, 0x981578166640, 0xa34976a43e04, 0x9749769e0af2, 0xa3497695cad1, 0x9349768f90f3, 0x49714e8077, 0x66498f1a77a5, 0xd8b548ae997e, 0x5fb53a61d4f8, 0x7ab53e25fab0, 0xf0b50d24eec1, 0xf1be22fa06a6, 0x5abe1dc76291, 0x61be0fb39157, 0x71a0b1c27cea, 0xe8a0a1ef76d3, 0x989a365bf2d5, 0x509a0fcec43f, 0x8bb2043ebdd8, 0x82b1f6204712, 0x97f58157ad8, 0xc878de40a3c8, 0x1a78e740d1fa, 0x2278e7661a7d, 0x89913e49b87d, 0xd79148c19311, 0xc49156b24ad3, 0xe4911c9c7805, 0x299117637816, 0x5388559fc719, 0x88883d0444f5, 0xa7887c6cf58d, 0xe4e48d94746a, 0x87db9fbd08ef, 0x69dbaa3a4aad, 0x3dbdb56225b, 0x2d38a2c55b3f, 0x8764fdb53638, 0x3938a2cb8e51, 0xb938a2ab9894, 0x5438a8014889, 0xd838a7f5eb79, 0x738acf1fae1, 0x7b38acfd4a59, 0xba38b0c1ad3d, 0x11388f39a0e4, 0x5338982b40b3, 0x82389d8a40a9, 0x7938c94a3c1c, 0x7138c9440fd6, 0xf138c9640593, 0x2838cea243e4, 0xa93f21a29377, 0x213f21972203, 0x823f1c5832fa, 0xfa3f1c63893e, 0xac3f138666ec, 0x333f03d0626b, 0xb33f03dbc647, 0x233f03e70ef3, 0x3efffda0b8, 0x903f00091fc4, 0x254814c687ae, 0xc04819bd2fec, 0x77481efe7d94, 0x92482442aaff, 0x725103dbbe5b, 0xbc510cea5228, 0x3350fe913516, 0x4d50e1213648, 0x7d1572ef1f3b, 0xf11572fa6eb3, 0x9c1578311d9b, 0xa41578397fb8, 0xc7157c03d1b6, 0x6a1580ee4a30, 0x9d1586473244, 0x731590c45f9e, 0xf31590a469e1, 0xe4154fef7ae4, 0x621e7429d8d3, 0xf21e39eba093, 0x59275900f420, 0x88275e3cef02, 0x8275e39dfab, 0xb274fea0502, 0x9b274fe0f22d, 0x1e27406d0831, 0x9227407621d2, 0x312fafa4765f}},
+	gcasmJTInit(Fn21422_jtpc(), []gcasmJTSpec{
+		{tab: Fn21422_jt656[:], entries: []uint16{0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x1, 0x1, 0x2, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x1b, 0x1c, 0x1d, 0x1e, 0x1f, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x27, 0x28, 0x28, 0x29, 0x29, 0x2a, 0x2a, 0x2b, 0x2b, 0x2c, 0x2d, 0x2e, 0x2e, 0x2f, 0x30, 0x31, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, 0x38, 0x38, 0x39, 0x3a, 0x3a, 0x3b, 0x3c, 0x3d, 0x3e, 0x3f, 0x40, 0x41, 0x42, 0x43, 0x44, 0x45, 0x46, 0x47, 0x48, 0x1a, 0x49, 0x4a, 0x4b, 0x4c, 0x4d, 0x4e, 0x4f, 0x50, 0x51, 0x52, 0x53, 0x54, 0x55, 0x56, 0x57, 0x57, 0x57, 0x57, 0x58, 0x58, 0x58, 0x58, 0x59, 0x5a, 0x5a, 0x5b, 0x5b, 0x5b, 0x5c, 0x5d, 0x5e, 0x5f, 0x60, 0x61, 0x62, 0x63, 0x1a, 0x1a, 0x64, 0x65, 0x66, 0x67, 0x67, 0x68, 0x69, 0x69, 0x6a, 0x6b, 0x6c, 0x6d, 0x6e, 0x6f, 0x70, 0x71, 0x71, 0x72, 0x73}, sigs: []uint64{0x1afd607f1a37, 0xab6148ecc83c, 0x366a2de3fb42, 0x486a100ec877, 0xa270ad03399b, 0x5570b0c478c4, 0xda70c040c4dd, 0xc270c03228e2, 0xf879a8ff1f5a, 0x98aed7c05bf, 0x898aed7f1516, 0x118aed5f2cf1, 0x948adf20d4d2, 0x8a8afce7a202, 0xb58b0242b255, 0x6b8af7ede3a1, 0xde93dcc80779, 0x3b93d78911a4, 0xbb93d77dadc8, 0xa893e599bf23, 0x2893e58606c2, 0x3893e5ab5cdd, 0x4a93c93f6a0d, 0x4693c94dd674, 0xb93c3faff76, 0x1793c40bbce4, 0x1348a7a82506, 0x9493d24dfdda, 0x1893d25349d4, 0x1893d261bd07, 0x8893d2395795, 0xf193cd25cfbd, 0xfb93fe36285f, 0x9d9a742cfbdc, 0xd49a797fcc0e, 0xfb9a7d44062a, 0x399a38a27e6b, 0x3ea34e9aa230, 0xa7a349958d8b, 0xfaa362151061, 0x1534b2fc0c10, 0xf434cb727545, 0xc82e38fbc703, 0x902e5fe4edf9, 0x5b2536694262, 0xa6254f22846c, 0x5d57e2c0ee52, 0x844ef4c993e6, 0x3a4eea57decc, 0x3e4eea6658cb, 0x9469907eb0f, 0xc3468feaeadb, 0x98468aaef6c5, 0xe8467759d7e3, 0x4d4672210e54, 0x6f3db0698d1b, 0x203d97cd2aab, 0xa33d885940af, 0x6478b722c254, 0xf3703eaf0eed, 0x997034770b6f, 0xbf702b6b6bc9, 0x286bd228b115, 0x266d25f09266, 0x346bd222a6cb, 0x306bd23d508e, 0xcb6bd76ffb6f, 0x576bd77b73af, 0xce6bc911ad93, 0x626bc91d336b, 0x856bce52fb3b, 0x586be6f273ce, 0xf26bdcabe8b9, 0x1d6be1e7dccf, 0xf06bfa7b1806, 0x786bfa69a314, 0xec6bfa667f59, 0x236bff772e3a, 0xa8725156849d, 0x2072514b1329, 0xf9724d890ee4, 0x71724d7d9d70, 0xcf72565adaf2, 0xd6724844d3e1, 0x5672485037bd, 0xc672482df0f9, 0xa37243007dae, 0x237242f519d2, 0xd45a89c45bec, 0x935a8d9a415a, 0x925a7fa348ee, 0x2d5a848b7df9, 0xa56377c3fd45, 0x4f636d3da1e6, 0x6a635f363004, 0x186354ada59a, 0x7848a2527511, 0xec48a25dc489, 0x2348a793ae55, 0xf48a7851926, 0x224899946164, 0x41489d5eac96, 0xcc488f2297e6, 0x64886005284, 0x248860ebeeb, 0xef48ce5dbfda, 0x6d51a4f2a0fd, 0x755169712f95, 0x8039305148a2, 0x2b393581d8dc, 0x3739358a41c5, 0xde393ac31fb8, 0xd2393abab6cf, 0xa13953563fbf, 0xa1395347cc8c, 0xf842235e6e55}},
 	})
 }
 
