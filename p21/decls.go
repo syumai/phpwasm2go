@@ -14,1103 +14,662 @@ var _ = unsafe.Pointer(nil)
 
 var _ = base.Module{}
 
-func Fn12649(m *base.Module, l0 int32) (r0 int32)
-func Fn16156(m *base.Module, l0 int32, l1 int32)
-func Fn19404(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
-func Fn21585(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32)
-func Fn21874(m *base.Module, l0 int32) (r0 int32)
-func Fn616(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+func Fn21416(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32) (r0 int32)
+func Fn24822(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32)
+func Fn26064(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32)
+func Fn7693(m *base.Module, l0 int32, l1 int32) (r0 int32)
+func Fn7904(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) (r0 int32)
+func Fn9707(m *base.Module, l0 int32) (r0 int32)
 
-//go:linkname gcasmLNgcasmFwdFn12224 github.com/syumai/phpwasm2go/p12.Fn12224
-func gcasmLNgcasmFwdFn12224(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn10190 github.com/syumai/phpwasm2go/p147.Fn10190
+func gcasmLNgcasmFwdFn10190(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn12224(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn12224(a0, a1, a2, a3)
+func gcasmFwdFn10190(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn10190(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12235 github.com/syumai/phpwasm2go/p117.Fn12235
-func gcasmLNgcasmFwdFn12235(a0 *base.Module, a1 int64) int32
+//go:linkname gcasmLNgcasmFwdFn11430 github.com/syumai/phpwasm2go/p111.Fn11430
+func gcasmLNgcasmFwdFn11430(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn12235(a0 *base.Module, a1 int64) int32 {
-	return gcasmLNgcasmFwdFn12235(a0, a1)
+func gcasmFwdFn11430(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn11430(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12281 github.com/syumai/phpwasm2go/p120.Fn12281
-func gcasmLNgcasmFwdFn12281(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn11434 github.com/syumai/phpwasm2go/p147.Fn11434
+func gcasmLNgcasmFwdFn11434(a0 *base.Module) int32
 
-func gcasmFwdFn12281(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn12281(a0, a1)
+func gcasmFwdFn11434(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn11434(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12316 github.com/syumai/phpwasm2go/p75.Fn12316
-func gcasmLNgcasmFwdFn12316(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11482 github.com/syumai/phpwasm2go/p97.Fn11482
+func gcasmLNgcasmFwdFn11482(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn12316(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn12316(a0, a1)
+func gcasmFwdFn11482(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn11482(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12317 github.com/syumai/phpwasm2go/p82.Fn12317
-func gcasmLNgcasmFwdFn12317(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11853 github.com/syumai/phpwasm2go/p102.Fn11853
+func gcasmLNgcasmFwdFn11853(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn12317(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn12317(a0, a1)
+func gcasmFwdFn11853(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn11853(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12318 github.com/syumai/phpwasm2go/p61.Fn12318
-func gcasmLNgcasmFwdFn12318(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11865 github.com/syumai/phpwasm2go/p127.Fn11865
+func gcasmLNgcasmFwdFn11865(a0 *base.Module, a1 int32) float64
 
-func gcasmFwdFn12318(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn12318(a0, a1)
+func gcasmFwdFn11865(a0 *base.Module, a1 int32) float64 {
+	return gcasmLNgcasmFwdFn11865(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12547 github.com/syumai/phpwasm2go/p110.Fn12547
-func gcasmLNgcasmFwdFn12547(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11880 github.com/syumai/phpwasm2go/p134.Fn11880
+func gcasmLNgcasmFwdFn11880(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn12547(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn12547(a0, a1, a2)
+func gcasmFwdFn11880(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn11880(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12556 github.com/syumai/phpwasm2go/p43.Fn12556
-func gcasmLNgcasmFwdFn12556(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
+//go:linkname gcasmLNgcasmFwdFn11962 github.com/syumai/phpwasm2go/p136.Fn11962
+func gcasmLNgcasmFwdFn11962(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn12556(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
-	return gcasmLNgcasmFwdFn12556(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn11962(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn11962(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12563 github.com/syumai/phpwasm2go/p106.Fn12563
-func gcasmLNgcasmFwdFn12563(a0 *base.Module, a1 int32, a2 int32)
+//go:linkname gcasmLNgcasmFwdFn11965 github.com/syumai/phpwasm2go/p149.Fn11965
+func gcasmLNgcasmFwdFn11965(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn12563(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn12563(a0, a1, a2)
+func gcasmFwdFn11965(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn11965(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12565 github.com/syumai/phpwasm2go/p101.Fn12565
-func gcasmLNgcasmFwdFn12565(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32)
+//go:linkname gcasmLNgcasmFwdFn12033 github.com/syumai/phpwasm2go/p144.Fn12033
+func gcasmLNgcasmFwdFn12033(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn12565(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) {
-	gcasmLNgcasmFwdFn12565(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn12033(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn12033(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12567 github.com/syumai/phpwasm2go/p129.Fn12567
-func gcasmLNgcasmFwdFn12567(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn12083 github.com/syumai/phpwasm2go/p150.Fn12083
+func gcasmLNgcasmFwdFn12083(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn12567(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn12567(a0, a1, a2, a3, a4)
+func gcasmFwdFn12083(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn12083(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12641 github.com/syumai/phpwasm2go/p118.Fn12641
-func gcasmLNgcasmFwdFn12641(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn12085 github.com/syumai/phpwasm2go/p103.Fn12085
+func gcasmLNgcasmFwdFn12085(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn12641(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn12641(a0, a1, a2, a3, a4)
+func gcasmFwdFn12085(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn12085(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12644 github.com/syumai/phpwasm2go/p95.Fn12644
-func gcasmLNgcasmFwdFn12644(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn12112 github.com/syumai/phpwasm2go/p151.Fn12112
+func gcasmLNgcasmFwdFn12112(a0 *base.Module, a1 int32, a2 int32)
 
-func gcasmFwdFn12644(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn12644(a0, a1)
+func gcasmFwdFn12112(a0 *base.Module, a1 int32, a2 int32) {
+	gcasmLNgcasmFwdFn12112(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12646 github.com/syumai/phpwasm2go/p116.Fn12646
-func gcasmLNgcasmFwdFn12646(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn20717 github.com/syumai/phpwasm2go/p47.Fn20717
+func gcasmLNgcasmFwdFn20717(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn12646(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn12646(a0, a1, a2, a3, a4)
+func gcasmFwdFn20717(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn20717(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12648 github.com/syumai/phpwasm2go/p72.Fn12648
-func gcasmLNgcasmFwdFn12648(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn20718 github.com/syumai/phpwasm2go/p147.Fn20718
+func gcasmLNgcasmFwdFn20718(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn12648(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn12648(a0, a1, a2)
+func gcasmFwdFn20718(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn20718(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12650 github.com/syumai/phpwasm2go/p81.Fn12650
-func gcasmLNgcasmFwdFn12650(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
+//go:linkname gcasmLNgcasmFwdFn20720 github.com/syumai/phpwasm2go/p151.Fn20720
+func gcasmLNgcasmFwdFn20720(a0 *base.Module, a1 int32, a2 int32)
 
-func gcasmFwdFn12650(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
-	return gcasmLNgcasmFwdFn12650(a0, a1, a2, a3, a4, a5, a6)
+func gcasmFwdFn20720(a0 *base.Module, a1 int32, a2 int32) {
+	gcasmLNgcasmFwdFn20720(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12652 github.com/syumai/phpwasm2go/p64.Fn12652
-func gcasmLNgcasmFwdFn12652(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn20723 github.com/syumai/phpwasm2go/p132.Fn20723
+func gcasmLNgcasmFwdFn20723(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
 
-func gcasmFwdFn12652(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn12652(a0, a1, a2, a3)
+func gcasmFwdFn20723(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
+	return gcasmLNgcasmFwdFn20723(a0, a1, a2, a3, a4, a5, a6)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12683 github.com/syumai/phpwasm2go/p128.Fn12683
-func gcasmLNgcasmFwdFn12683(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn20724 github.com/syumai/phpwasm2go/p77.Fn20724
+func gcasmLNgcasmFwdFn20724(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn12683(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn12683(a0, a1, a2, a3)
+func gcasmFwdFn20724(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn20724(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12684 github.com/syumai/phpwasm2go/p91.Fn12684
-func gcasmLNgcasmFwdFn12684(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn20746 github.com/syumai/phpwasm2go/p112.Fn20746
+func gcasmLNgcasmFwdFn20746(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn12684(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn12684(a0, a1, a2, a3, a4)
+func gcasmFwdFn20746(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn20746(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12685 github.com/syumai/phpwasm2go/p140.Fn12685
-func gcasmLNgcasmFwdFn12685(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn20748 github.com/syumai/phpwasm2go/p141.Fn20748
+func gcasmLNgcasmFwdFn20748(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn12685(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn12685(a0, a1, a2)
+func gcasmFwdFn20748(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn20748(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12686 github.com/syumai/phpwasm2go/p106.Fn12686
-func gcasmLNgcasmFwdFn12686(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn21453 github.com/syumai/phpwasm2go/p63.Fn21453
+func gcasmLNgcasmFwdFn21453(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn12686(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn12686(a0, a1, a2, a3, a4)
+func gcasmFwdFn21453(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn21453(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn12687 github.com/syumai/phpwasm2go/p109.Fn12687
-func gcasmLNgcasmFwdFn12687(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
+//go:linkname gcasmLNgcasmFwdFn21470 github.com/syumai/phpwasm2go/p102.Fn21470
+func gcasmLNgcasmFwdFn21470(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
 
-func gcasmFwdFn12687(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
-	return gcasmLNgcasmFwdFn12687(a0, a1, a2, a3, a4, a5, a6, a7)
+func gcasmFwdFn21470(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
+	return gcasmLNgcasmFwdFn21470(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn16116 github.com/syumai/phpwasm2go/p139.Fn16116
-func gcasmLNgcasmFwdFn16116(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn21471 github.com/syumai/phpwasm2go/p31.Fn21471
+func gcasmLNgcasmFwdFn21471(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32
 
-func gcasmFwdFn16116(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn16116(a0, a1, a2)
+func gcasmFwdFn21471(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32 {
+	return gcasmLNgcasmFwdFn21471(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9)
 }
 
-//go:linkname gcasmLNgcasmFwdFn16117 github.com/syumai/phpwasm2go/p139.Fn16117
-func gcasmLNgcasmFwdFn16117(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn21831 github.com/syumai/phpwasm2go/p151.Fn21831
+func gcasmLNgcasmFwdFn21831(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn16117(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn16117(a0, a1, a2)
+func gcasmFwdFn21831(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn21831(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn16121 github.com/syumai/phpwasm2go/p135.Fn16121
-func gcasmLNgcasmFwdFn16121(a0 *base.Module, a1 int32, a2 int32)
+//go:linkname gcasmLNgcasmFwdFn21874 github.com/syumai/phpwasm2go/p147.Fn21874
+func gcasmLNgcasmFwdFn21874(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn16121(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn16121(a0, a1, a2)
+func gcasmFwdFn21874(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn21874(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn16159 github.com/syumai/phpwasm2go/p82.Fn16159
-func gcasmLNgcasmFwdFn16159(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn21879 github.com/syumai/phpwasm2go/p149.Fn21879
+func gcasmLNgcasmFwdFn21879(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn16159(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn16159(a0, a1, a2, a3, a4)
+func gcasmFwdFn21879(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn21879(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn16168 github.com/syumai/phpwasm2go/p117.Fn16168
-func gcasmLNgcasmFwdFn16168(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn21881 github.com/syumai/phpwasm2go/p149.Fn21881
+func gcasmLNgcasmFwdFn21881(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn16168(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn16168(a0, a1)
+func gcasmFwdFn21881(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn21881(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17078 github.com/syumai/phpwasm2go/p141.Fn17078
-func gcasmLNgcasmFwdFn17078(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn21966 github.com/syumai/phpwasm2go/p151.Fn21966
+func gcasmLNgcasmFwdFn21966(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn17078(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn17078(a0, a1)
+func gcasmFwdFn21966(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn21966(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17079 github.com/syumai/phpwasm2go/p131.Fn17079
-func gcasmLNgcasmFwdFn17079(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn22464 github.com/syumai/phpwasm2go/p107.Fn22464
+func gcasmLNgcasmFwdFn22464(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn17079(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn17079(a0, a1, a2)
+func gcasmFwdFn22464(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn22464(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17080 github.com/syumai/phpwasm2go/p141.Fn17080
-func gcasmLNgcasmFwdFn17080(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn22465 github.com/syumai/phpwasm2go/p126.Fn22465
+func gcasmLNgcasmFwdFn22465(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn17080(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn17080(a0, a1)
+func gcasmFwdFn22465(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn22465(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17119 github.com/syumai/phpwasm2go/p142.Fn17119
-func gcasmLNgcasmFwdFn17119(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn22737 github.com/syumai/phpwasm2go/p137.Fn22737
+func gcasmLNgcasmFwdFn22737(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn17119(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn17119(a0, a1)
+func gcasmFwdFn22737(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn22737(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17175 github.com/syumai/phpwasm2go/p139.Fn17175
-func gcasmLNgcasmFwdFn17175(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn23029 github.com/syumai/phpwasm2go/p144.Fn23029
+func gcasmLNgcasmFwdFn23029(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn17175(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn17175(a0, a1)
+func gcasmFwdFn23029(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn23029(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17186 github.com/syumai/phpwasm2go/p142.Fn17186
-func gcasmLNgcasmFwdFn17186(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn23053 github.com/syumai/phpwasm2go/p144.Fn23053
+func gcasmLNgcasmFwdFn23053(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn17186(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn17186(a0, a1, a2)
+func gcasmFwdFn23053(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn23053(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17192 github.com/syumai/phpwasm2go/p139.Fn17192
-func gcasmLNgcasmFwdFn17192(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn23054 github.com/syumai/phpwasm2go/p145.Fn23054
+func gcasmLNgcasmFwdFn23054(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32
 
-func gcasmFwdFn17192(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn17192(a0, a1)
+func gcasmFwdFn23054(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) int32 {
+	return gcasmLNgcasmFwdFn23054(a0, a1, a2, a3, a4, a5, a6)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17198 github.com/syumai/phpwasm2go/p143.Fn17198
-func gcasmLNgcasmFwdFn17198(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn24826 github.com/syumai/phpwasm2go/p120.Fn24826
+func gcasmLNgcasmFwdFn24826(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn17198(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn17198(a0, a1, a2)
+func gcasmFwdFn24826(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn24826(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17200 github.com/syumai/phpwasm2go/p129.Fn17200
-func gcasmLNgcasmFwdFn17200(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26065 github.com/syumai/phpwasm2go/p107.Fn26065
+func gcasmLNgcasmFwdFn26065(a0 *base.Module, a1 int32, a2 int32) int64
 
-func gcasmFwdFn17200(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn17200(a0, a1, a2)
+func gcasmFwdFn26065(a0 *base.Module, a1 int32, a2 int32) int64 {
+	return gcasmLNgcasmFwdFn26065(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17523 github.com/syumai/phpwasm2go/p138.Fn17523
-func gcasmLNgcasmFwdFn17523(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26135 github.com/syumai/phpwasm2go/p134.Fn26135
+func gcasmLNgcasmFwdFn26135(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn17523(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn17523(a0, a1)
+func gcasmFwdFn26135(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn26135(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17528 github.com/syumai/phpwasm2go/p141.Fn17528
-func gcasmLNgcasmFwdFn17528(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26165 github.com/syumai/phpwasm2go/p151.Fn26165
+func gcasmLNgcasmFwdFn26165(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn17528(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn17528(a0, a1, a2)
+func gcasmFwdFn26165(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn26165(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17560 github.com/syumai/phpwasm2go/p143.Fn17560
-func gcasmLNgcasmFwdFn17560(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn26191 github.com/syumai/phpwasm2go/p91.Fn26191
+func gcasmLNgcasmFwdFn26191(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int64, a5 int64)
 
-func gcasmFwdFn17560(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn17560(a0, a1)
+func gcasmFwdFn26191(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int64, a5 int64) {
+	gcasmLNgcasmFwdFn26191(a0, a1, a2, a3, a4, a5)
 }
 
-//go:linkname gcasmLNgcasmFwdFn17679 github.com/syumai/phpwasm2go/p118.Fn17679
-func gcasmLNgcasmFwdFn17679(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26266 github.com/syumai/phpwasm2go/p151.Fn26266
+func gcasmLNgcasmFwdFn26266(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn17679(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn17679(a0, a1, a2)
+func gcasmFwdFn26266(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn26266(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18423 github.com/syumai/phpwasm2go/p78.Fn18423
-func gcasmLNgcasmFwdFn18423(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26268 github.com/syumai/phpwasm2go/p151.Fn26268
+func gcasmLNgcasmFwdFn26268(a0 *base.Module, a1 int32, a2 int32)
 
-func gcasmFwdFn18423(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn18423(a0, a1)
+func gcasmFwdFn26268(a0 *base.Module, a1 int32, a2 int32) {
+	gcasmLNgcasmFwdFn26268(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18589 github.com/syumai/phpwasm2go/p134.Fn18589
-func gcasmLNgcasmFwdFn18589(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26271 github.com/syumai/phpwasm2go/p139.Fn26271
+func gcasmLNgcasmFwdFn26271(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn18589(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn18589(a0, a1)
+func gcasmFwdFn26271(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn26271(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18597 github.com/syumai/phpwasm2go/p142.Fn18597
-func gcasmLNgcasmFwdFn18597(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26275 github.com/syumai/phpwasm2go/p120.Fn26275
+func gcasmLNgcasmFwdFn26275(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn18597(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn18597(a0, a1, a2)
+func gcasmFwdFn26275(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn26275(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18623 github.com/syumai/phpwasm2go/p125.Fn18623
-func gcasmLNgcasmFwdFn18623(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26278 github.com/syumai/phpwasm2go/p135.Fn26278
+func gcasmLNgcasmFwdFn26278(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn18623(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
-	return gcasmLNgcasmFwdFn18623(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn26278(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn26278(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18627 github.com/syumai/phpwasm2go/p134.Fn18627
-func gcasmLNgcasmFwdFn18627(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn26283 github.com/syumai/phpwasm2go/p135.Fn26283
+func gcasmLNgcasmFwdFn26283(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn18627(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn18627(a0, a1, a2, a3, a4)
+func gcasmFwdFn26283(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn26283(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18680 github.com/syumai/phpwasm2go/p91.Fn18680
-func gcasmLNgcasmFwdFn18680(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn26285 github.com/syumai/phpwasm2go/p143.Fn26285
+func gcasmLNgcasmFwdFn26285(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn18680(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn18680(a0, a1, a2, a3, a4)
+func gcasmFwdFn26285(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn26285(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18684 github.com/syumai/phpwasm2go/p115.Fn18684
-func gcasmLNgcasmFwdFn18684(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26286 github.com/syumai/phpwasm2go/p109.Fn26286
+func gcasmLNgcasmFwdFn26286(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn18684(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn18684(a0, a1, a2, a3)
+func gcasmFwdFn26286(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn26286(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18828 github.com/syumai/phpwasm2go/p137.Fn18828
-func gcasmLNgcasmFwdFn18828(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn26291 github.com/syumai/phpwasm2go/p72.Fn26291
+func gcasmLNgcasmFwdFn26291(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn18828(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn18828(a0, a1, a2)
+func gcasmFwdFn26291(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn26291(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18831 github.com/syumai/phpwasm2go/p140.Fn18831
-func gcasmLNgcasmFwdFn18831(a0 *base.Module, a1 int32, a2 int32)
+//go:linkname gcasmLNgcasmFwdFn26296 github.com/syumai/phpwasm2go/p66.Fn26296
+func gcasmLNgcasmFwdFn26296(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn18831(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn18831(a0, a1, a2)
+func gcasmFwdFn26296(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn26296(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18832 github.com/syumai/phpwasm2go/p142.Fn18832
-func gcasmLNgcasmFwdFn18832(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn26301 github.com/syumai/phpwasm2go/p74.Fn26301
+func gcasmLNgcasmFwdFn26301(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int64, a5 int64)
 
-func gcasmFwdFn18832(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn18832(a0, a1)
+func gcasmFwdFn26301(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int64, a5 int64) {
+	gcasmLNgcasmFwdFn26301(a0, a1, a2, a3, a4, a5)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18834 github.com/syumai/phpwasm2go/p124.Fn18834
-func gcasmLNgcasmFwdFn18834(a0 *base.Module, a1 int32, a2 float64)
+//go:linkname gcasmLNgcasmFwdFn26305 github.com/syumai/phpwasm2go/p57.Fn26305
+func gcasmLNgcasmFwdFn26305(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int64, a5 int64)
 
-func gcasmFwdFn18834(a0 *base.Module, a1 int32, a2 float64) {
-	gcasmLNgcasmFwdFn18834(a0, a1, a2)
+func gcasmFwdFn26305(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int64, a5 int64) {
+	gcasmLNgcasmFwdFn26305(a0, a1, a2, a3, a4, a5)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18835 github.com/syumai/phpwasm2go/p124.Fn18835
-func gcasmLNgcasmFwdFn18835(a0 *base.Module, a1 int32, a2 float64, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn26309 github.com/syumai/phpwasm2go/p71.Fn26309
+func gcasmLNgcasmFwdFn26309(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int64, a5 int64)
 
-func gcasmFwdFn18835(a0 *base.Module, a1 int32, a2 float64, a3 int32) {
-	gcasmLNgcasmFwdFn18835(a0, a1, a2, a3)
+func gcasmFwdFn26309(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int64, a5 int64) {
+	gcasmLNgcasmFwdFn26309(a0, a1, a2, a3, a4, a5)
 }
 
-//go:linkname gcasmLNgcasmFwdFn18895 github.com/syumai/phpwasm2go/p114.Fn18895
-func gcasmLNgcasmFwdFn18895(a0 *base.Module, a1 int32, a2 int32)
+//go:linkname gcasmLNgcasmFwdFn26312 github.com/syumai/phpwasm2go/p146.Fn26312
+func gcasmLNgcasmFwdFn26312(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int32)
 
-func gcasmFwdFn18895(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn18895(a0, a1, a2)
+func gcasmFwdFn26312(a0 *base.Module, a1 int32, a2 int64, a3 int64, a4 int32) {
+	gcasmLNgcasmFwdFn26312(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19262 github.com/syumai/phpwasm2go/p79.Fn19262
-func gcasmLNgcasmFwdFn19262(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn7610 github.com/syumai/phpwasm2go/p114.Fn7610
+func gcasmLNgcasmFwdFn7610(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn19262(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn19262(a0, a1, a2, a3)
+func gcasmFwdFn7610(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn7610(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19263 github.com/syumai/phpwasm2go/p109.Fn19263
-func gcasmLNgcasmFwdFn19263(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
+//go:linkname gcasmLNgcasmFwdFn7905 github.com/syumai/phpwasm2go/p110.Fn7905
+func gcasmLNgcasmFwdFn7905(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn19263(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
-	gcasmLNgcasmFwdFn19263(a0, a1, a2, a3, a4)
+func gcasmFwdFn7905(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn7905(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19306 github.com/syumai/phpwasm2go/p96.Fn19306
-func gcasmLNgcasmFwdFn19306(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32)
+//go:linkname gcasmLNgcasmFwdFn7908 github.com/syumai/phpwasm2go/p147.Fn7908
+func gcasmLNgcasmFwdFn7908(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn19306(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32) {
-	gcasmLNgcasmFwdFn19306(a0, a1, a2, a3, a4, a5, a6, a7, a8)
+func gcasmFwdFn7908(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn7908(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19340 github.com/syumai/phpwasm2go/p133.Fn19340
-func gcasmLNgcasmFwdFn19340(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn7909 github.com/syumai/phpwasm2go/p126.Fn7909
+func gcasmLNgcasmFwdFn7909(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn19340(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn19340(a0, a1, a2)
+func gcasmFwdFn7909(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn7909(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19344 github.com/syumai/phpwasm2go/p142.Fn19344
-func gcasmLNgcasmFwdFn19344(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn7910 github.com/syumai/phpwasm2go/p70.Fn7910
+func gcasmLNgcasmFwdFn7910(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32, a10 int32) int32
 
-func gcasmFwdFn19344(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn19344(a0, a1, a2, a3)
+func gcasmFwdFn7910(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32, a10 int32) int32 {
+	return gcasmLNgcasmFwdFn7910(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19349 github.com/syumai/phpwasm2go/p142.Fn19349
-func gcasmLNgcasmFwdFn19349(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn7912 github.com/syumai/phpwasm2go/p147.Fn7912
+func gcasmLNgcasmFwdFn7912(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn19349(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn19349(a0, a1, a2)
+func gcasmFwdFn7912(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn7912(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19352 github.com/syumai/phpwasm2go/p142.Fn19352
-func gcasmLNgcasmFwdFn19352(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn7913 github.com/syumai/phpwasm2go/p147.Fn7913
+func gcasmLNgcasmFwdFn7913(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn19352(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn19352(a0, a1, a2)
+func gcasmFwdFn7913(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn7913(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19355 github.com/syumai/phpwasm2go/p142.Fn19355
-func gcasmLNgcasmFwdFn19355(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn8093 github.com/syumai/phpwasm2go/p55.Fn8093
+func gcasmLNgcasmFwdFn8093(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn19355(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn19355(a0, a1, a2, a3)
+func gcasmFwdFn8093(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn8093(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19359 github.com/syumai/phpwasm2go/p94.Fn19359
-func gcasmLNgcasmFwdFn19359(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
+//go:linkname gcasmLNgcasmFwdFn8207 github.com/syumai/phpwasm2go/p119.Fn8207
+func gcasmLNgcasmFwdFn8207(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn19359(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
-	return gcasmLNgcasmFwdFn19359(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn8207(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn8207(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19378 github.com/syumai/phpwasm2go/p76.Fn19378
-func gcasmLNgcasmFwdFn19378(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32)
+//go:linkname gcasmLNgcasmFwdFn8440 github.com/syumai/phpwasm2go/p28.Fn8440
+func gcasmLNgcasmFwdFn8440(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
 
-func gcasmFwdFn19378(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) {
-	gcasmLNgcasmFwdFn19378(a0, a1, a2, a3, a4, a5, a6)
+func gcasmFwdFn8440(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
+	return gcasmLNgcasmFwdFn8440(a0, a1, a2, a3, a4, a5)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19380 github.com/syumai/phpwasm2go/p124.Fn19380
-func gcasmLNgcasmFwdFn19380(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn8449 github.com/syumai/phpwasm2go/p100.Fn8449
+func gcasmLNgcasmFwdFn8449(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn19380(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn19380(a0, a1, a2)
+func gcasmFwdFn8449(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn8449(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19389 github.com/syumai/phpwasm2go/p75.Fn19389
-func gcasmLNgcasmFwdFn19389(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn8452 github.com/syumai/phpwasm2go/p96.Fn8452
+func gcasmLNgcasmFwdFn8452(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmFwdFn19389(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn19389(a0, a1, a2, a3, a4)
+func gcasmFwdFn8452(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmFwdFn8452(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19400 github.com/syumai/phpwasm2go/p123.Fn19400
-func gcasmLNgcasmFwdFn19400(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn8471 github.com/syumai/phpwasm2go/p148.Fn8471
+func gcasmLNgcasmFwdFn8471(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn19400(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn19400(a0, a1, a2)
+func gcasmFwdFn8471(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn8471(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19401 github.com/syumai/phpwasm2go/p115.Fn19401
-func gcasmLNgcasmFwdFn19401(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn8473 github.com/syumai/phpwasm2go/p110.Fn8473
+func gcasmLNgcasmFwdFn8473(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn19401(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn19401(a0, a1)
+func gcasmFwdFn8473(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn8473(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19402 github.com/syumai/phpwasm2go/p123.Fn19402
-func gcasmLNgcasmFwdFn19402(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn8474 github.com/syumai/phpwasm2go/p110.Fn8474
+func gcasmLNgcasmFwdFn8474(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn19402(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn19402(a0, a1, a2)
+func gcasmFwdFn8474(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn8474(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19403 github.com/syumai/phpwasm2go/p132.Fn19403
-func gcasmLNgcasmFwdFn19403(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9301 github.com/syumai/phpwasm2go/p150.Fn9301
+func gcasmLNgcasmFwdFn9301(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn19403(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn19403(a0, a1)
+func gcasmFwdFn9301(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn9301(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn19418 github.com/syumai/phpwasm2go/p106.Fn19418
-func gcasmLNgcasmFwdFn19418(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9342 github.com/syumai/phpwasm2go/p149.Fn9342
+func gcasmLNgcasmFwdFn9342(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn19418(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn19418(a0, a1)
+func gcasmFwdFn9342(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn9342(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn197 github.com/syumai/phpwasm2go/p140.Fn197
-func gcasmLNgcasmFwdFn197(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32)
+//go:linkname gcasmLNgcasmFwdFn9345 github.com/syumai/phpwasm2go/p147.Fn9345
+func gcasmLNgcasmFwdFn9345(a0 *base.Module, a1 int32, a2 int32)
 
-func gcasmFwdFn197(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) {
-	gcasmLNgcasmFwdFn197(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn9345(a0 *base.Module, a1 int32, a2 int32) {
+	gcasmLNgcasmFwdFn9345(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn210 github.com/syumai/phpwasm2go/p142.Fn210
-func gcasmLNgcasmFwdFn210(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32)
+//go:linkname gcasmLNgcasmFwdFn9409 github.com/syumai/phpwasm2go/p146.Fn9409
+func gcasmLNgcasmFwdFn9409(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32)
 
-func gcasmFwdFn210(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) {
-	gcasmLNgcasmFwdFn210(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn9409(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32) {
+	gcasmLNgcasmFwdFn9409(a0, a1, a2, a3, a4, a5, a6, a7, a8)
 }
 
-//go:linkname gcasmLNgcasmFwdFn21578 github.com/syumai/phpwasm2go/p55.Fn21578
-func gcasmLNgcasmFwdFn21578(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn9411 github.com/syumai/phpwasm2go/p120.Fn9411
+func gcasmLNgcasmFwdFn9411(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32)
 
-func gcasmFwdFn21578(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn21578(a0, a1)
+func gcasmFwdFn9411(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32) {
+	gcasmLNgcasmFwdFn9411(a0, a1, a2, a3, a4, a5, a6)
 }
 
-//go:linkname gcasmLNgcasmFwdFn21581 github.com/syumai/phpwasm2go/p59.Fn21581
-func gcasmLNgcasmFwdFn21581(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9425 github.com/syumai/phpwasm2go/p85.Fn9425
+func gcasmLNgcasmFwdFn9425(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn21581(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
-	return gcasmLNgcasmFwdFn21581(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn9425(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn9425(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn21584 github.com/syumai/phpwasm2go/p137.Fn21584
-func gcasmLNgcasmFwdFn21584(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9430 github.com/syumai/phpwasm2go/p149.Fn9430
+func gcasmLNgcasmFwdFn9430(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32)
 
-func gcasmFwdFn21584(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn21584(a0, a1, a2, a3, a4)
+func gcasmFwdFn9430(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) {
+	gcasmLNgcasmFwdFn9430(a0, a1, a2, a3, a4, a5, a6, a7)
 }
 
-//go:linkname gcasmLNgcasmFwdFn21586 github.com/syumai/phpwasm2go/p62.Fn21586
-func gcasmLNgcasmFwdFn21586(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32)
+//go:linkname gcasmLNgcasmFwdFn9433 github.com/syumai/phpwasm2go/p146.Fn9433
+func gcasmLNgcasmFwdFn9433(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn21586(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) {
-	gcasmLNgcasmFwdFn21586(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn9433(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn9433(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn21587 github.com/syumai/phpwasm2go/p128.Fn21587
-func gcasmLNgcasmFwdFn21587(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmFwdFn9434 github.com/syumai/phpwasm2go/p140.Fn9434
+func gcasmLNgcasmFwdFn9434(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn21587(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn21587(a0, a1, a2, a3)
+func gcasmFwdFn9434(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn9434(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn21589 github.com/syumai/phpwasm2go/p61.Fn21589
-func gcasmLNgcasmFwdFn21589(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9435 github.com/syumai/phpwasm2go/p144.Fn9435
+func gcasmLNgcasmFwdFn9435(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn21589(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn21589(a0, a1, a2)
+func gcasmFwdFn9435(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn9435(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn21873 github.com/syumai/phpwasm2go/p134.Fn21873
-func gcasmLNgcasmFwdFn21873(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9440 github.com/syumai/phpwasm2go/p66.Fn9440
+func gcasmLNgcasmFwdFn9440(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn21873(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn21873(a0, a1, a2, a3)
+func gcasmFwdFn9440(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn9440(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn21877 github.com/syumai/phpwasm2go/p93.Fn21877
-func gcasmLNgcasmFwdFn21877(a0 *base.Module, a1 int32, a2 int32)
+//go:linkname gcasmLNgcasmFwdFn9465 github.com/syumai/phpwasm2go/p77.Fn9465
+func gcasmLNgcasmFwdFn9465(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
 
-func gcasmFwdFn21877(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn21877(a0, a1, a2)
+func gcasmFwdFn9465(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
+	return gcasmLNgcasmFwdFn9465(a0, a1, a2, a3, a4, a5)
 }
 
-//go:linkname gcasmLNgcasmFwdFn24537 github.com/syumai/phpwasm2go/p25.Fn24537
-func gcasmLNgcasmFwdFn24537(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9466 github.com/syumai/phpwasm2go/p146.Fn9466
+func gcasmLNgcasmFwdFn9466(a0 *base.Module, a1 int32, a2 int32)
 
-func gcasmFwdFn24537(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn24537(a0, a1, a2, a3)
+func gcasmFwdFn9466(a0 *base.Module, a1 int32, a2 int32) {
+	gcasmLNgcasmFwdFn9466(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn24540 github.com/syumai/phpwasm2go/p139.Fn24540
-func gcasmLNgcasmFwdFn24540(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9469 github.com/syumai/phpwasm2go/p149.Fn9469
+func gcasmLNgcasmFwdFn9469(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn24540(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn24540(a0, a1, a2, a3)
+func gcasmFwdFn9469(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn9469(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn24565 github.com/syumai/phpwasm2go/p30.Fn24565
-func gcasmLNgcasmFwdFn24565(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9470 github.com/syumai/phpwasm2go/p125.Fn9470
+func gcasmLNgcasmFwdFn9470(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32)
 
-func gcasmFwdFn24565(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn24565(a0, a1)
+func gcasmFwdFn9470(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) {
+	gcasmLNgcasmFwdFn9470(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn24566 github.com/syumai/phpwasm2go/p62.Fn24566
-func gcasmLNgcasmFwdFn24566(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn9471 github.com/syumai/phpwasm2go/p135.Fn9471
+func gcasmLNgcasmFwdFn9471(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn24566(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn24566(a0, a1)
+func gcasmFwdFn9471(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn9471(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn305 github.com/syumai/phpwasm2go/p32.Fn305
-func gcasmLNgcasmFwdFn305(a0 *base.Module, a1 int32, a2 int32) float64
+//go:linkname gcasmLNgcasmFwdFn9477 github.com/syumai/phpwasm2go/p46.Fn9477
+func gcasmLNgcasmFwdFn9477(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32
 
-func gcasmFwdFn305(a0 *base.Module, a1 int32, a2 int32) float64 {
-	return gcasmLNgcasmFwdFn305(a0, a1, a2)
+func gcasmFwdFn9477(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32) int32 {
+	return gcasmLNgcasmFwdFn9477(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3258 github.com/syumai/phpwasm2go/p124.Fn3258
-func gcasmLNgcasmFwdFn3258(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32)
+//go:linkname gcasmLNgcasmFwdFn9478 github.com/syumai/phpwasm2go/p144.Fn9478
+func gcasmLNgcasmFwdFn9478(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
 
-func gcasmFwdFn3258(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32) {
-	gcasmLNgcasmFwdFn3258(a0, a1, a2, a3, a4, a5, a6, a7, a8)
+func gcasmFwdFn9478(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
+	return gcasmLNgcasmFwdFn9478(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3263 github.com/syumai/phpwasm2go/p93.Fn3263
-func gcasmLNgcasmFwdFn3263(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9479 github.com/syumai/phpwasm2go/p144.Fn9479
+func gcasmLNgcasmFwdFn9479(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn3263(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn3263(a0, a1)
+func gcasmFwdFn9479(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn9479(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3278 github.com/syumai/phpwasm2go/p122.Fn3278
-func gcasmLNgcasmFwdFn3278(a0 *base.Module, a1 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9523 github.com/syumai/phpwasm2go/p124.Fn9523
+func gcasmLNgcasmFwdFn9523(a0 *base.Module, a1 int32)
 
-func gcasmFwdFn3278(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn3278(a0, a1)
+func gcasmFwdFn9523(a0 *base.Module, a1 int32) {
+	gcasmLNgcasmFwdFn9523(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3279 github.com/syumai/phpwasm2go/p130.Fn3279
-func gcasmLNgcasmFwdFn3279(a0 *base.Module, a1 int32, a2 int32)
+//go:linkname gcasmLNgcasmFwdFn9555 github.com/syumai/phpwasm2go/p138.Fn9555
+func gcasmLNgcasmFwdFn9555(a0 *base.Module) int32
 
-func gcasmFwdFn3279(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn3279(a0, a1, a2)
+func gcasmFwdFn9555(a0 *base.Module) int32 {
+	return gcasmLNgcasmFwdFn9555(a0)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3288 github.com/syumai/phpwasm2go/p141.Fn3288
-func gcasmLNgcasmFwdFn3288(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn9571 github.com/syumai/phpwasm2go/p127.Fn9571
+func gcasmLNgcasmFwdFn9571(a0 *base.Module, a1 int32) int32
 
-func gcasmFwdFn3288(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn3288(a0, a1)
+func gcasmFwdFn9571(a0 *base.Module, a1 int32) int32 {
+	return gcasmLNgcasmFwdFn9571(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3306 github.com/syumai/phpwasm2go/p136.Fn3306
-func gcasmLNgcasmFwdFn3306(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9576 github.com/syumai/phpwasm2go/p144.Fn9576
+func gcasmLNgcasmFwdFn9576(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
 
-func gcasmFwdFn3306(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn3306(a0, a1, a2)
+func gcasmFwdFn9576(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
+	return gcasmLNgcasmFwdFn9576(a0, a1, a2, a3, a4)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3307 github.com/syumai/phpwasm2go/p143.Fn3307
-func gcasmLNgcasmFwdFn3307(a0 *base.Module, a1 int32)
+//go:linkname gcasmLNgcasmFwdFn9581 github.com/syumai/phpwasm2go/p144.Fn9581
+func gcasmLNgcasmFwdFn9581(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn3307(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn3307(a0, a1)
+func gcasmFwdFn9581(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn9581(a0, a1, a2)
 }
 
-//go:linkname gcasmLNgcasmFwdFn3308 github.com/syumai/phpwasm2go/p128.Fn3308
-func gcasmLNgcasmFwdFn3308(a0 *base.Module, a1 int32, a2 int32) int32
+//go:linkname gcasmLNgcasmFwdFn9705 github.com/syumai/phpwasm2go/p125.Fn9705
+func gcasmLNgcasmFwdFn9705(a0 *base.Module, a1 int32, a2 int32) int32
 
-func gcasmFwdFn3308(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn3308(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3309 github.com/syumai/phpwasm2go/p143.Fn3309
-func gcasmLNgcasmFwdFn3309(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn3309(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn3309(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3310 github.com/syumai/phpwasm2go/p143.Fn3310
-func gcasmLNgcasmFwdFn3310(a0 *base.Module, a1 int32, a2 int32)
-
-func gcasmFwdFn3310(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn3310(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3311 github.com/syumai/phpwasm2go/p140.Fn3311
-func gcasmLNgcasmFwdFn3311(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn3311(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn3311(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3315 github.com/syumai/phpwasm2go/p142.Fn3315
-func gcasmLNgcasmFwdFn3315(a0 *base.Module, a1 int32, a2 int32)
-
-func gcasmFwdFn3315(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn3315(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3316 github.com/syumai/phpwasm2go/p143.Fn3316
-func gcasmLNgcasmFwdFn3316(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn3316(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn3316(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3317 github.com/syumai/phpwasm2go/p143.Fn3317
-func gcasmLNgcasmFwdFn3317(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn3317(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn3317(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3318 github.com/syumai/phpwasm2go/p79.Fn3318
-func gcasmLNgcasmFwdFn3318(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
-
-func gcasmFwdFn3318(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn3318(a0, a1, a2, a3, a4)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3319 github.com/syumai/phpwasm2go/p97.Fn3319
-func gcasmLNgcasmFwdFn3319(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
-
-func gcasmFwdFn3319(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn3319(a0, a1, a2, a3, a4)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3333 github.com/syumai/phpwasm2go/p119.Fn3333
-func gcasmLNgcasmFwdFn3333(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn3333(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn3333(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3334 github.com/syumai/phpwasm2go/p119.Fn3334
-func gcasmLNgcasmFwdFn3334(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn3334(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn3334(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn3342 github.com/syumai/phpwasm2go/p87.Fn3342
-func gcasmLNgcasmFwdFn3342(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
-
-func gcasmFwdFn3342(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn3342(a0, a1, a2, a3, a4)
-}
-
-//go:linkname gcasmLNgcasmFwdFn429 github.com/syumai/phpwasm2go/p84.Fn429
-func gcasmLNgcasmFwdFn429(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32
-
-func gcasmFwdFn429(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32) int32 {
-	return gcasmLNgcasmFwdFn429(a0, a1, a2, a3, a4)
-}
-
-//go:linkname gcasmLNgcasmFwdFn430 github.com/syumai/phpwasm2go/p97.Fn430
-func gcasmLNgcasmFwdFn430(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn430(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn430(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4409 github.com/syumai/phpwasm2go/p137.Fn4409
-func gcasmLNgcasmFwdFn4409(a0 *base.Module, a1 int32, a2 int32)
-
-func gcasmFwdFn4409(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn4409(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4415 github.com/syumai/phpwasm2go/p135.Fn4415
-func gcasmLNgcasmFwdFn4415(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4415(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4415(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4422 github.com/syumai/phpwasm2go/p121.Fn4422
-func gcasmLNgcasmFwdFn4422(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn4422(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn4422(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4437 github.com/syumai/phpwasm2go/p113.Fn4437
-func gcasmLNgcasmFwdFn4437(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4437(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4437(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4479 github.com/syumai/phpwasm2go/p136.Fn4479
-func gcasmLNgcasmFwdFn4479(a0 *base.Module, a1 int32, a2 int32, a3 int32)
-
-func gcasmFwdFn4479(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn4479(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4480 github.com/syumai/phpwasm2go/p140.Fn4480
-func gcasmLNgcasmFwdFn4480(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn4480(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn4480(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4493 github.com/syumai/phpwasm2go/p141.Fn4493
-func gcasmLNgcasmFwdFn4493(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn4493(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn4493(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4517 github.com/syumai/phpwasm2go/p140.Fn4517
-func gcasmLNgcasmFwdFn4517(a0 *base.Module, a1 int32, a2 int32, a3 int32)
-
-func gcasmFwdFn4517(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn4517(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4519 github.com/syumai/phpwasm2go/p140.Fn4519
-func gcasmLNgcasmFwdFn4519(a0 *base.Module, a1 int32, a2 int32, a3 int32)
-
-func gcasmFwdFn4519(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn4519(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4523 github.com/syumai/phpwasm2go/p128.Fn4523
-func gcasmLNgcasmFwdFn4523(a0 *base.Module, a1 int32, a2 int32, a3 int32)
-
-func gcasmFwdFn4523(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmFwdFn4523(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4538 github.com/syumai/phpwasm2go/p142.Fn4538
-func gcasmLNgcasmFwdFn4538(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4538(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4538(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4555 github.com/syumai/phpwasm2go/p138.Fn4555
-func gcasmLNgcasmFwdFn4555(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn4555(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn4555(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4558 github.com/syumai/phpwasm2go/p137.Fn4558
-func gcasmLNgcasmFwdFn4558(a0 *base.Module) int32
-
-func gcasmFwdFn4558(a0 *base.Module) int32 {
-	return gcasmLNgcasmFwdFn4558(a0)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4561 github.com/syumai/phpwasm2go/p130.Fn4561
-func gcasmLNgcasmFwdFn4561(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4561(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4561(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4586 github.com/syumai/phpwasm2go/p32.Fn4586
-func gcasmLNgcasmFwdFn4586(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4586(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4586(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4589 github.com/syumai/phpwasm2go/p110.Fn4589
-func gcasmLNgcasmFwdFn4589(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn4589(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn4589(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4590 github.com/syumai/phpwasm2go/p108.Fn4590
-func gcasmLNgcasmFwdFn4590(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn4590(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn4590(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4592 github.com/syumai/phpwasm2go/p113.Fn4592
-func gcasmLNgcasmFwdFn4592(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn4592(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn4592(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4595 github.com/syumai/phpwasm2go/p112.Fn4595
-func gcasmLNgcasmFwdFn4595(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn4595(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn4595(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4603 github.com/syumai/phpwasm2go/p99.Fn4603
-func gcasmLNgcasmFwdFn4603(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn4603(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn4603(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4604 github.com/syumai/phpwasm2go/p92.Fn4604
-func gcasmLNgcasmFwdFn4604(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn4604(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn4604(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4608 github.com/syumai/phpwasm2go/p95.Fn4608
-func gcasmLNgcasmFwdFn4608(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn4608(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn4608(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4618 github.com/syumai/phpwasm2go/p88.Fn4618
-func gcasmLNgcasmFwdFn4618(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn4618(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn4618(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4646 github.com/syumai/phpwasm2go/p114.Fn4646
-func gcasmLNgcasmFwdFn4646(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4646(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4646(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4647 github.com/syumai/phpwasm2go/p100.Fn4647
-func gcasmLNgcasmFwdFn4647(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn4647(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn4647(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4699 github.com/syumai/phpwasm2go/p142.Fn4699
-func gcasmLNgcasmFwdFn4699(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn4699(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn4699(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4700 github.com/syumai/phpwasm2go/p136.Fn4700
-func gcasmLNgcasmFwdFn4700(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn4700(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn4700(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4704 github.com/syumai/phpwasm2go/p125.Fn4704
-func gcasmLNgcasmFwdFn4704(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn4704(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn4704(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4706 github.com/syumai/phpwasm2go/p83.Fn4706
-func gcasmLNgcasmFwdFn4706(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32
-
-func gcasmFwdFn4706(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32) int32 {
-	return gcasmLNgcasmFwdFn4706(a0, a1, a2, a3, a4, a5, a6, a7)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4713 github.com/syumai/phpwasm2go/p96.Fn4713
-func gcasmLNgcasmFwdFn4713(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn4713(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn4713(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4716 github.com/syumai/phpwasm2go/p141.Fn4716
-func gcasmLNgcasmFwdFn4716(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn4716(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn4716(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4721 github.com/syumai/phpwasm2go/p140.Fn4721
-func gcasmLNgcasmFwdFn4721(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4721(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4721(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4724 github.com/syumai/phpwasm2go/p120.Fn4724
-func gcasmLNgcasmFwdFn4724(a0 *base.Module, a1 int32) float64
-
-func gcasmFwdFn4724(a0 *base.Module, a1 int32) float64 {
-	return gcasmLNgcasmFwdFn4724(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4725 github.com/syumai/phpwasm2go/p114.Fn4725
-func gcasmLNgcasmFwdFn4725(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4725(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4725(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4726 github.com/syumai/phpwasm2go/p76.Fn4726
-func gcasmLNgcasmFwdFn4726(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn4726(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn4726(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4731 github.com/syumai/phpwasm2go/p78.Fn4731
-func gcasmLNgcasmFwdFn4731(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn4731(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn4731(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4739 github.com/syumai/phpwasm2go/p127.Fn4739
-func gcasmLNgcasmFwdFn4739(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn4739(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn4739(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4768 github.com/syumai/phpwasm2go/p142.Fn4768
-func gcasmLNgcasmFwdFn4768(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn4768(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn4768(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4769 github.com/syumai/phpwasm2go/p142.Fn4769
-func gcasmLNgcasmFwdFn4769(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn4769(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn4769(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn4984 github.com/syumai/phpwasm2go/p117.Fn4984
-func gcasmLNgcasmFwdFn4984(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn4984(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn4984(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn5028 github.com/syumai/phpwasm2go/p132.Fn5028
-func gcasmLNgcasmFwdFn5028(a0 *base.Module, a1 int32)
-
-func gcasmFwdFn5028(a0 *base.Module, a1 int32) {
-	gcasmLNgcasmFwdFn5028(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn5032 github.com/syumai/phpwasm2go/p44.Fn5032
-func gcasmLNgcasmFwdFn5032(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn5032(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn5032(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn5044 github.com/syumai/phpwasm2go/p10.Fn5044
-func gcasmLNgcasmFwdFn5044(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn5044(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn5044(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn578 github.com/syumai/phpwasm2go/p32.Fn578
-func gcasmLNgcasmFwdFn578(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32, a10 int32, a11 int32, a12 int32, a13 int32, a14 int32, a15 int32)
-
-func gcasmFwdFn578(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32, a6 int32, a7 int32, a8 int32, a9 int32, a10 int32, a11 int32, a12 int32, a13 int32, a14 int32, a15 int32) {
-	gcasmLNgcasmFwdFn578(a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, a10, a11, a12, a13, a14, a15)
-}
-
-//go:linkname gcasmLNgcasmFwdFn618 github.com/syumai/phpwasm2go/p132.Fn618
-func gcasmLNgcasmFwdFn618(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn618(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn618(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn684 github.com/syumai/phpwasm2go/p134.Fn684
-func gcasmLNgcasmFwdFn684(a0 *base.Module, a1 int32, a2 int32)
-
-func gcasmFwdFn684(a0 *base.Module, a1 int32, a2 int32) {
-	gcasmLNgcasmFwdFn684(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn686 github.com/syumai/phpwasm2go/p143.Fn686
-func gcasmLNgcasmFwdFn686(a0 *base.Module, a1 int32) int32
-
-func gcasmFwdFn686(a0 *base.Module, a1 int32) int32 {
-	return gcasmLNgcasmFwdFn686(a0, a1)
-}
-
-//go:linkname gcasmLNgcasmFwdFn737 github.com/syumai/phpwasm2go/p103.Fn737
-func gcasmLNgcasmFwdFn737(a0 *base.Module, a1 int32, a2 int32) int32
-
-func gcasmFwdFn737(a0 *base.Module, a1 int32, a2 int32) int32 {
-	return gcasmLNgcasmFwdFn737(a0, a1, a2)
-}
-
-//go:linkname gcasmLNgcasmFwdFn758 github.com/syumai/phpwasm2go/p102.Fn758
-func gcasmLNgcasmFwdFn758(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32
-
-func gcasmFwdFn758(a0 *base.Module, a1 int32, a2 int32, a3 int32) int32 {
-	return gcasmLNgcasmFwdFn758(a0, a1, a2, a3)
-}
-
-//go:linkname gcasmLNgcasmFwdFn816 github.com/syumai/phpwasm2go/p140.Fn816
-func gcasmLNgcasmFwdFn816(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32
-
-func gcasmFwdFn816(a0 *base.Module, a1 int32, a2 int32, a3 int32, a4 int32, a5 int32) int32 {
-	return gcasmLNgcasmFwdFn816(a0, a1, a2, a3, a4, a5)
+func gcasmFwdFn9705(a0 *base.Module, a1 int32, a2 int32) int32 {
+	return gcasmLNgcasmFwdFn9705(a0, a1, a2)
 }
 
 //go:linkname gcasmLNgcasmH0 github.com/syumai/phpwasm2go/base.StepsOut
@@ -1120,67 +679,79 @@ func gcasmH0(a0 *base.Module, a1 int64) int64 {
 	return gcasmLNgcasmH0(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH14 github.com/syumai/phpwasm2go/base.MemoryCopy
-func gcasmLNgcasmH14(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmH15 github.com/syumai/phpwasm2go/base.I64_div_u_s
+func gcasmLNgcasmH15(a0 int64, a1 int64) int64
 
-func gcasmH14(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmH14(a0, a1, a2, a3)
+func gcasmH15(a0 int64, a1 int64) int64 {
+	return gcasmLNgcasmH15(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH152 github.com/syumai/phpwasm2go/base.F64_copysign
-func gcasmLNgcasmH152(a0 float64, a1 float64) float64
+//go:linkname gcasmLNgcasmH19 github.com/syumai/phpwasm2go/base.I32_rem_s
+func gcasmLNgcasmH19(a0 int32, a1 int32) int32
 
-func gcasmH152(a0 float64, a1 float64) float64 {
-	return gcasmLNgcasmH152(a0, a1)
+func gcasmH19(a0 int32, a1 int32) int32 {
+	return gcasmLNgcasmH19(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH153 github.com/syumai/phpwasm2go/base.I32_trunc_sat_f64_s
-func gcasmLNgcasmH153(a0 float64) int32
+//go:linkname gcasmLNgcasmH2 github.com/syumai/phpwasm2go/base.MemoryFill
+func gcasmLNgcasmH2(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmH153(a0 float64) int32 {
-	return gcasmLNgcasmH153(a0)
+func gcasmH2(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmH2(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmH20 github.com/syumai/phpwasm2go/base.I32_div_u_s
-func gcasmLNgcasmH20(a0 int32, a1 int32) int32
+//go:linkname gcasmLNgcasmH24 github.com/syumai/phpwasm2go/base.I32_rem_u_s
+func gcasmLNgcasmH24(a0 int32, a1 int32) int32
 
-func gcasmH20(a0 int32, a1 int32) int32 {
-	return gcasmLNgcasmH20(a0, a1)
+func gcasmH24(a0 int32, a1 int32) int32 {
+	return gcasmLNgcasmH24(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH30 github.com/syumai/phpwasm2go/base.Wasm_trap_unreachable
-func gcasmLNgcasmH30()
+//go:linkname gcasmLNgcasmH34 github.com/syumai/phpwasm2go/base.F64_copysign
+func gcasmLNgcasmH34(a0 float64, a1 float64) float64
 
-func gcasmH30() {
-	gcasmLNgcasmH30()
+func gcasmH34(a0 float64, a1 float64) float64 {
+	return gcasmLNgcasmH34(a0, a1)
 }
 
-//go:linkname gcasmLNgcasmH8 github.com/syumai/phpwasm2go/base.MemoryFill
-func gcasmLNgcasmH8(a0 *base.Module, a1 int32, a2 int32, a3 int32)
+//go:linkname gcasmLNgcasmH6 github.com/syumai/phpwasm2go/base.MemoryCopy
+func gcasmLNgcasmH6(a0 *base.Module, a1 int32, a2 int32, a3 int32)
 
-func gcasmH8(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
-	gcasmLNgcasmH8(a0, a1, a2, a3)
+func gcasmH6(a0 *base.Module, a1 int32, a2 int32, a3 int32) {
+	gcasmLNgcasmH6(a0, a1, a2, a3)
 }
 
-//go:linkname gcasmLNgcasmH82 github.com/syumai/phpwasm2go/base.I32_div_s
-func gcasmLNgcasmH82(a0 int32, a1 int32) int32
+//go:linkname gcasmLNgcasmH7 github.com/syumai/phpwasm2go/base.I32_div_u_s
+func gcasmLNgcasmH7(a0 int32, a1 int32) int32
 
-func gcasmH82(a0 int32, a1 int32) int32 {
-	return gcasmLNgcasmH82(a0, a1)
+func gcasmH7(a0 int32, a1 int32) int32 {
+	return gcasmLNgcasmH7(a0, a1)
+}
+
+//go:linkname gcasmLNgcasmH9 github.com/syumai/phpwasm2go/base.I32_div_s
+func gcasmLNgcasmH9(a0 int32, a1 int32) int32
+
+func gcasmH9(a0 int32, a1 int32) int32 {
+	return gcasmLNgcasmH9(a0, a1)
+}
+
+//go:linkname gcasmLNgcasmH99 github.com/syumai/phpwasm2go/base.I64_trunc_sat_f64_s
+func gcasmLNgcasmH99(a0 float64) int64
+
+func gcasmH99(a0 float64) int64 {
+	return gcasmLNgcasmH99(a0)
 }
 
 func gcasmTypePtr(v any) uintptr {
 	return *(*uintptr)(unsafe.Pointer(&v))
 }
 
-var gcasmType0 = gcasmTypePtr((func(*base.Module, int32) int32)(nil))
-var gcasmType1 = gcasmTypePtr((func(*base.Module, int32, int32) int32)(nil))
+var gcasmType0 = gcasmTypePtr((func(*base.Module, int32, int32) int32)(nil))
+var gcasmType1 = gcasmTypePtr((func(*base.Module, int32, int32, int32) int32)(nil))
 var gcasmType2 = gcasmTypePtr((func(*base.Module, int32))(nil))
 var gcasmType3 = gcasmTypePtr((interface{})(nil))
 var gcasmType4 = gcasmTypePtr((func(*base.Module, int32, int32, int32))(nil))
-var gcasmType5 = gcasmTypePtr((func(*base.Module, int32, int32))(nil))
-var gcasmType6 = gcasmTypePtr((func(*base.Module, int32, int32, int32) int32)(nil))
-var gcasmType7 = gcasmTypePtr((func(*base.Module, int32, int32, int32, int32) int32)(nil))
+var gcasmType5 = gcasmTypePtr((func(*base.Module, int32) int32)(nil))
 
 //go:noinline
 func gcasmTrapBounds() { panic("wasm: out of bounds access") }
@@ -1192,946 +763,6450 @@ func gcasmTrapIndirectSig() { panic("wasm: indirect call type mismatch") }
 
 var _ = gcasmTrapIndirectSig
 
-//go:linkname Fn17260 github.com/syumai/phpwasm2go/p95.Fn17260
-func Fn17260(m *base.Module, l0 int32, l1 int32)
+//go:linkname Fn2327 github.com/syumai/phpwasm2go/p147.Fn2327
+func Fn2327(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
 
-//go:linkname Fn17261 github.com/syumai/phpwasm2go/p71.Fn17261
-func Fn17261(m *base.Module, l0 int32, l1 int32, l2 int32)
+//go:linkname Fn2364 github.com/syumai/phpwasm2go/p150.Fn2364
+func Fn2364(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
 
-//go:linkname Fn18282 github.com/syumai/phpwasm2go/p143.Fn18282
-func Fn18282(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+//go:linkname Fn2369 github.com/syumai/phpwasm2go/p86.Fn2369
+func Fn2369(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
 
-//go:linkname Fn18290 github.com/syumai/phpwasm2go/p98.Fn18290
-func Fn18290(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) (r0 int32)
-
-//go:linkname Fn24738 github.com/syumai/phpwasm2go/p129.Fn24738
-func Fn24738(m *base.Module, l0 int32, l1 int32) (r0 int32)
-
-func Fn18293(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32) int32 {
-	a := m.StepsLeft
-	if a < 0 {
-		a = base.StepsOut(m, a)
+func Fn2356(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32) int32 {
+	b := m.StepsLeft
+	if b < 0 {
+		b = base.StepsOut(m, b)
 	}
-	b := m.M
-	var ar, bL, c, T, bM, U, aO, j, k, V, aP, l, aQ, D, aR, e int32
-	var h, aS, aT, as, aU, aV, aW, aX, bN, bO, bP, aY, bQ, v, E, aZ int32
-	var a0, a1, a2, w, a3, W, at, au, av, aw, bR, a4, r, a5, a6, a7 int32
-	var a8, i, n, s, a9, ba, F, bb, G, H, bc, X, Y, bd, be, Z int32
-	var ax, bf, bg, bh, I, aa, ab, J, ay, bS, bi, bT, bj, az, K, bU int32
-	var bk, bl, bm, aA, bn, bV, bW, ac, bX, x, bY, y, aB, bo, bp, ad int32
-	var aC, bZ, aD, bq, br, L, N, ae, af, bs, aE, O, ag, ah, t, f int32
-	var o, g, aF, bt, bu, b0, aG, bv, bw, bx, ai, by, z, b1, aH, bz int32
-	var bA, p, bB, aI, bC, b2, P, aJ, aj, ak, al, am, an, ao, Q, d int32
-	var A, q, ap, bD, u, aK, bE, b3, B, b4, aL, bF, bG, R, b5, bH int32
-	var b6, C, b7, aM, bI, bJ, S, aq, b8, b9, bK int32
-	var aN int64
-	ar = 0
-	bL = m.G0
-	c = bL - 32
-	m.G0 = c
-	if l0 == 4 {
-		goto C
-	}
-	aN = 0
-	*(*int64)(unsafe.Add(b, uint32(c)+12)) = aN
-	*(*int64)(unsafe.Add(b, uint32(c)+20)) = aN
-	*(*int64)(unsafe.Add(b, uint32(c)+4)) = aN
-	*(*int32)(unsafe.Add(b, uint32(c))) = l5
-	*(*int32)(unsafe.Add(b, uint32(c)+12)) = l6
-	if l0 == 2 {
-		goto D
-	}
-	bs = 55324288
-E:
-	aE = l1 & 16384
-	O = 0
-	ag = ar
-	ah = ar
-r:
-	a--
-	if a < 0 {
-		a = base.StepsOut(m, a)
-	}
-	if l6 <= O {
-		goto F
-	}
-	t = O
-	f = ag
-	o = ah
-G:
-	a--
-	if a < 0 {
-		a = base.StepsOut(m, a)
-	}
-	g = int32(*(*uint16)(unsafe.Add(b, uint32(l5+t<<1))))
-	if uint32(g) <= 382 {
-		goto H
-	}
-	if 55295 < uint32(g) {
-		al = t
-		am = g
-		an = f
-		ao = o
-		goto c
-	}
-	bu = *(*int32)(unsafe.Add(b, _consts[37]))
-	b0 = int32(*(*uint16)(unsafe.Add(b, uint32(bu+int32(uint32(g)>>4)&4094))))
-	aG = int32(*(*uint16)(unsafe.Add(b, uint32(bu+b0<<3+g&31<<1))))
-	if aG&8 != 0 {
-		al = t
-		am = g
-		an = f
-		ao = o
-		goto c
-	}
-	bv = 1
-	bw = t + bv
-	bx = base.I32_extend16_s(aG) >> 7
-	if base.B2i32(bx == 0)|base.B2i32(aG&3 != bv) != 0 {
-		P = bw
-		aJ = g
-		aj = f
-		ak = o
-		goto h
-	}
-	ai = bw
-	by = bx
-I:
-	z = ai + (o ^ -1)
-	if z <= 0 {
-		goto J
-	}
-	if l7 != 0 {
+	a := m.M
+	var bZ, oz, bR, cj, cU, hJ, hK, oA, oB, oC, oD, oE, hL, oF, oG, hM int32
+	var oH, hN, oI, fh, fi, fj, cV, fk, hO, hP, hQ, ck, hR, hS, hT, hU int32
+	var hV, hW, hX, hY, hZ, fl, h0, fm, h1, cu, fn, dE, bS, h2, h3, h4 int32
+	var h5, dF, h6, h7, h8, h9, fo, fp, ia, ib, fq, ic, oJ, oK, oL, oM int32
+	var id, fr, ie, dG, bC, ig, ih, fs, cW, ac, n, B, G, i, H, I int32
+	var J, K, L, cX, C, e, k, cv, j, c, ft, h, ii, bh, o, l int32
+	var ah, r, be, s, ai, D, dH, bf, w, q, N, O, x, u, dI, y int32
+	var aj, p, U, z, V, E, v, F, ad, ae, P, Q, af, W, X, R int32
+	var S, Y, bB, bv, oN, oO, ij, ik, dJ, il, im, g, d, Z, bi, in int32
+	var io, ip, T, f, iq, ir, bj, oP, is, it, iu, oQ, iv, iw, ix, iy int32
+	var iz, iA, iB, iC, iD, iE, bl, dK, iF, fu, iG, iH, oR, oS, fv, oT int32
+	var oU, iI, iJ, dL, iK, fw, iL, fx, dM, fy, oV, dN, dO, dP, oW, oX int32
+	var oY, iM, oZ, o0, o1, iN, o2, iO, o3, dQ, b8, cw, iP, o4, o5, o6 int32
+	var o7, iQ, iR, o8, iS, iT, iU, iV, o9, pa, pb, pc, pd, iW, fz, iX int32
+	var iY, dR, cx, fA, dS, pe, iZ, i0, fB, i1, fC, i2, fD, dT, fE, pf int32
+	var dU, dV, dW, pg, ph, pi, cy, i3, i4, i5, dX, i6, i7, i8, pj, i9 int32
+	var cl, dY, b9, pk, dZ, cz, pl, pm, pn, fF, fG, fH, ja, jb, jc, fI int32
+	var jd, po, je, fJ, pp, pq, pr, jf, jg, ps, pt, fK, jh, d0, fL, cY int32
+	var pu, ji, jj, pv, pw, fM, px, jk, fN, py, cZ, cA, pz, pA, pB, pC int32
+	var pD, pE, d1, d2, pF, jl, pG, pH, d3, jm, pI, pJ, pK, jn, jo, pL int32
+	var pM, jp, pN, pO, jq, d4, pP, jr, pQ, pR, pS, js, c0, pT, pU, pV int32
+	var pW, fO, pX, pY, jt, pZ, ju, jv, p0, p1, jw, p2, p3, p4, p5, p6 int32
+	var p7, jx, p8, p9, jy, qa, qb, jz, qc, qd, jA, qe, qf, fP, c1, qg int32
+	var d5, cB, qh, fQ, fR, cC, d6, c2, qi, qj, qk, fS, fT, fU, jB, jC int32
+	var jD, fV, jE, cm, jF, ql, jG, jH, qm, d7, d8, d9, qn, c3, cD, qo int32
+	var qp, qq, qr, qs, qt, ea, eb, qu, jI, qv, qw, ec, jJ, qx, qy, qz int32
+	var jK, jL, qA, qB, jM, jN, qC, jO, qD, qE, qF, qG, qH, jP, jQ, qI int32
+	var qJ, qK, jR, qL, qM, qN, qO, qP, qQ, fW, qR, qS, qT, jS, qU, qV int32
+	var qW, fX, qX, qY, qZ, q0, q1, q2, fY, q3, fZ, q4, jT, f0, jU, q5 int32
+	var ed, ee, c4, f1, ef, jV, jW, q6, jX, jY, jZ, j0, j1, j2, q7, q8 int32
+	var q9, t, A, f2, f3, aa, ag, j3, j4, cE, bD, f4, ra, bH, f5, j5 int32
+	var f6, j6, j7, rb, j8, j9, rc, rd, re, rf, f7, rg, f8, ka, kb, cF int32
+	var f9, ga, gb, eg, gc, rh, ri, kc, kd, gd, ge, gf, ke, kf, gg, gh int32
+	var bI, gi, gj, rj, rk, gk, kg, rl, bT, b0, gl, bd, ca, c5, bU, gm int32
+	var rm, rn, ro, rp, bV, kh, cb, gn, ki, rq, rr, kj, kk, rs, rt, gp int32
+	var gq, gr, kl, eh, gs, ru, km, kn, ko, kp, kq, ei, ej, ek, el, c6 int32
+	var em, gt, en, kr, gu, gv, c7, ks, rv, b1, c8, eo, rw, kt, gw, rx int32
+	var ku, gx, kv, kw, kx, ry, cn, ky, kz, rz, kA, rA, kB, kC, kD, kE int32
+	var kF, rB, kG, rC, gy, kH, rD, rE, kI, kJ, kK, kL, rF, kM, kN, gz int32
+	var ep, kO, kP, kQ, rG, kR, kS, rH, kT, kU, rI, kV, kW, eq, rJ, c9 int32
+	var rK, co, er, kX, kY, kZ, rL, rM, gA, rN, rO, k0, k1, k2, gB, gC int32
+	var rP, k3, k4, k5, gD, es, et, k6, k7, k8, gE, k9, la, eu, ev, ew int32
+	var ex, rQ, gF, da, rR, rS, gG, rT, gH, lb, lc, ld, le, lf, rU, lg int32
+	var rV, lh, li, rW, rX, lj, rY, rZ, lk, ll, lm, ln, lo, lp, lq, lr int32
+	var r0, ls, lt, lu, ey, lv, cp, db, gI, gJ, ez, r1, r2, gK, lw, lx int32
+	var r3, ly, lz, gL, lA, lB, lC, lD, lE, lF, dc, bJ, dd, gM, de, df int32
+	var lG, eA, r4, r5, lH, bE, gN, lI, r6, dg, r7, r8, r9, gO, cG, lJ int32
+	var lK, lL, lM, lN, gP, lO, sa, sb, sc, gQ, sd, se, lP, gR, gS, lQ int32
+	var lR, gT, lS, dh, sf, gU, lT, lU, sg, lV, lW, lX, lY, sh, si, bF int32
+	var cH, cI, cc, b2, b3, cd, lZ, ma, sj, sk, sl, sm, sn, mb, so, sp int32
+	var sq, sr, gV, bW, ss, gW, st, su, sv, bt, bK, bL, bM, bN, bO, bP int32
+	var eB, ce, eC, eD, eE, eF, b4, cJ, mc, md, sw, me, sx, mf, sy, di int32
+	var mg, sz, sA, sB, dj, b5, eG, mh, mi, sC, sD, eH, gX, sE, sF, sG int32
+	var mj, mk, bm, bn, bo, bp, bq, br, gY, sH, ml, eI, eJ, mm, mn, mo int32
+	var mp, eK, sI, mq, cK, cL, gZ, g0, g1, g2, g3, mr, ms, mt, mu, mv int32
+	var mw, mx, g4, g5, g6, g7, g8, cf, g9, ha, sJ, sK, sL, sM, cq, sN int32
+	var sO, sP, dk, sQ, sR, my, eL, eM, sS, sT, mz, sU, sV, mA, cM, sW int32
+	var sX, mB, cN, mC, sY, sZ, mD, s0, mE, mF, s1, mG, mH, dl, mI, mJ int32
+	var mK, mL, s2, mM, s3, mN, mO, mP, s4, mQ, mR, s5, mS, mT, s6, mU int32
+	var s7, hb, s8, s9, hc, mV, mW, cO, dm, cP, cg, mX, hd, mY, he, eN int32
+	var hf, ta, eO, eP, eQ, tb, tc, td, bG, eR, ch, mZ, eS, m0, m1, m2 int32
+	var m3, m4, m5, cr, b6, bX, hg, bu, bs, bk, bQ, bY, hh, m6, hi, m7 int32
+	var dn, m8, m9, na, nb, nc, nd, te, ne, nf, hj, tf, eT, hk, ng, nh int32
+	var do, ni, tg, th, ti, dp, nj, tj, tk, tl, nk, tm, tn, to, tp, dq int32
+	var nl, tq, tr, ts, dr, nm, tt, tu, tv, b7, nn, ds, no, tw, tx, ty int32
+	var dt, np, tz, tA, tB, du, nq, tC, tD, tE, dv, nr, tF, tG, tH, dw int32
+	var ns, tI, tJ, tK, dx, nt, tL, tM, tN, eU, hl, nu, nv, nw, eV, tO int32
+	var nx, tP, tQ, ny, nz, tR, nA, tS, nB, hm, nC, nD, nE, nF, hn, eW int32
+	var nG, tT, eX, ho, nH, nI, nJ, eY, tU, nK, tV, tW, nL, nM, tX, nN int32
+	var tY, nO, hp, nP, nQ, nR, nS, hq, eZ, nT, tZ, nU, nV, nW, hr, t0 int32
+	var nX, t1, ci, cs, t2, t3, nY, t4, e0, nZ, t5, t6, t7, n0, hs, n1 int32
+	var n2, n3, t8, t9, ua, n4, e1, e2, n5, ub, uc, n6, n7, ht, n8, hu int32
+	var e3, hv, ud, e4, e5, e6, ue, uf, ug, uh, hw, n9, hx, oa, hy, e7 int32
+	var hz, ui, e8, e9, fa, uj, uk, ul, um, fb, un, ob, hA, uo, up, oc int32
+	var od, fc, oe, uq, ur, us, hB, of, og, ut, oh, oi, oj, bw, bx, by int32
+	var bz, bA, fd, uu, ok, cQ, ol, om, hC, uv, hD, on, hE, oo, uw, ux int32
+	var uy, uz, dy, dz, dA, dB, dC, dD, op, oq, hF, hG, hH, cR, cS, cT int32
+	var ct, or, os, hI, ot, ou, ak, al, am, an, ao, ap, aq, ar, as, at int32
+	var au, av, aw, ax, ay, ab, az, aA, aB, aC, aD, aE, aF, aG, aH, aI int32
+	var aJ, aK, aL, aM, aN, aO, aP, aQ, aR, aS, aT, aU, aV, aW, aX, aY int32
+	var aZ, a0, a1, a2, a3, a4, a5, a6, a7, a8, a9, ba, bb, bc, uA, ov int32
+	var bg, fe, ff int32
+	var ow, ox, oy, fg, uB, uC, uD, uE, uF, uG, uH, uI, uJ, uK, uL, uM int64
+	_, _, _, _, _, _, _ = s2, tQ, tS, tT, tW, tY, tZ
+	bZ = 0
+	oz = m.G0
+	bR = oz - 144
+	m.G0 = bR
+	cj = *(*int32)(unsafe.Add(a, uint32(l2)))
+	cU = *(*int32)(unsafe.Add(a, uint32(l3)))
+	hJ = *(*int32)(unsafe.Add(a, uint32(l12)))
+	hK = *(*int32)(unsafe.Add(a, uint32(hJ)+12))
+	if hK == bZ {
 		goto K
 	}
-L:
-	if aE != 0 {
-		goto M
+	oA = int32(*(*uint16)(unsafe.Add(a, uint32(l12)+92)))
+	oB = *(*int32)(unsafe.Add(a, uint32(hJ)+16))
+	m.StepsLeft = b - 1
+	oC = m.T0[hK].(func(*base.Module, int32, int32) int32)(m, oA, oB)
+	a = m.M
+	b = m.StepsLeft
+	oD = m.ExcPending
+	if oD != 0 {
+		goto L
 	}
-	if uint32(f^2147483647) < uint32(z) {
-		goto d
+	if oC == 0 {
+		goto K
 	}
-	aH = f + z
-	if l4 < aH {
-		p = aH
-		goto i
-	}
-	bz = 1
-	if z <= 0 {
-		goto s
-	}
-	bA = z << 1
-	if bA == 0 {
-		goto s
-	}
-	base.MemoryCopy(m, l3+f<<(uint(bz)%32), l5+o<<(uint(bz)%32), bA)
-s:
-	p = aH
-i:
-	if p < 0 {
-		goto d
-	}
-	bB = g + by
-	if p < l4 {
-		goto N
-	}
-	if p == 2147483647 {
-		aI = -1
-		goto O
-	}
-P:
-	aI = p + 1
-O:
-	if l7 != 0 {
-		goto Q
-	}
-R:
-	if 0 <= aI {
-		P = ai
-		aJ = bB
-		aj = aI
-		ak = ai
-		goto h
-	}
-d:
-	*(*int32)(unsafe.Add(b, uint32(l8))) = 8
-	aq = 0
-t:
-	b8 = *(*int32)(unsafe.Add(b, uint32(l8)))
-	if 0 < b8 {
-		goto b
-	}
-	if l4 < aq {
-		goto S
-	}
-	if l7 == 0 {
-		goto b
-	}
-	b9 = *(*int32)(unsafe.Add(b, uint32(l8)))
-	if 0 < b9 {
-		goto b
-	}
-	bK = *(*int32)(unsafe.Add(b, uint32(l7)+20))
-	if bK <= 0 {
-		goto b
-	}
-	*(*int32)(unsafe.Add(b, uint32(l8))) = bK
+	*(*int32)(unsafe.Add(a, uint32(l4))) = 133
+	bg = bR
 b:
-	m.G0 = c + 32
-	m.StepsLeft = a
-	return aq
-C:
-	T = 0
-	bM = m.G0
-	U = bM - 16
-	m.G0 = U
-	if l6 <= T {
-		af = T
-		goto j
-	}
-	aO = l1 & 16384
-	j = T
-	k = T
-	V = ar
-T:
-	a--
-	if a < 0 {
-		a = base.StepsOut(m, a)
-	}
-	aP = 1
-	l = j + aP
-	aQ = l5 + j<<(uint(aP)%32)
-	D = int32(*(*uint16)(unsafe.Add(b, uint32(aQ))))
-	if D&64512 != 55296 {
-		e = D
-		h = l
-		goto k
-	}
-	if l6 == l {
-		e = D
-		h = l
-		goto k
-	}
-	aR = int32(*(*uint16)(unsafe.Add(b, uint32(l5+l<<1))))
-	if aR&64512 != 56320 {
-		e = D
-		h = l
-		goto k
-	}
-	e = D<<10 + aR - 56613888
-	h = j + 2
-k:
-	aS = V & 1
-	m.StepsLeft = a - 1
-	aT = Fn24738(m, e, 7)
-	b = m.M
-	a = m.StepsLeft
-	if aT&4 != 0 {
-		goto U
-	}
-	as = base.B2i32(aT != 0)
-V:
-	if base.B2i32(uint32(e-8487) < 4294959689)|base.B2i32(uint32(e-1024) < 6912) != 0 {
-		goto l
-	}
-	if uint32(e) < 1024 {
-		goto W
-	}
-	if 8192 <= uint32(e) {
-		goto X
-	}
-	aU = 55356304
-	aV = -15872
-Y:
-	aW = int32(*(*uint16)(unsafe.Add(b, uint32(aV+(aU+e<<1)))))
-	if aW == 0 {
-		goto l
-	}
-	v = aW
-Z:
-	E = v & 1023
-	aZ = 0
-	if base.B2i32(v&4096 == aZ)|base.B2i32(V&6 == aZ) != 0 {
-		w = v
-		goto u
-	}
-	a0 = E - 921
-	if a0 != 12 {
-		goto aa
-	}
-	a1 = 0
-ab:
-	if a1 != 0 {
-		w = v
-		goto u
-	}
-	if V&4 != 0 {
-		goto ac
-	}
-	a2 = 65536
-ad:
-	w = a2 | v
-u:
-	a3 = int32(uint32(w)>>13) & 1
-	W = w & 16384
-	if l6 <= h {
-		i = h
-		n = w
-		s = a3
-		goto v
-	}
-	at = h
-	au = l5 + h<<1
-	av = w
-	aw = a3
-ae:
-	a--
-	if a < 0 {
-		a = base.StepsOut(m, a)
-	}
-	bR = int32(*(*uint16)(unsafe.Add(b, uint32(au))))
-	switch bR - 768 {
-	case 0, 1, 2, 3, 17, 66:
-		a4 = 16384
-		goto af
-	case 4, 6, 19, 20, 67:
-		goto ag
+	fe = 0
+	ff = bg
+r:
+	m.G0 = ff + 144
+	m.StepsLeft = b
+	return fe
+K:
+	*(*int32)(unsafe.Add(a, uint32(bR)+12)) = l10
+	*(*int32)(unsafe.Add(a, uint32(bR)+16)) = cj
+	oE = int32(*(*uint8)(unsafe.Add(a, uint32(cj))))
+	switch oE - 129 {
+	case 0, 1, 3:
+		goto aL
 	default:
+		fh = l11
+		fi = bZ
+		fj = cU
+		cV = bZ
+		fk = bZ
 	case 8:
-		goto ah
-	case 68:
-		goto ai
-	case 69:
-		goto aj
-	}
-	a4 = 0
-af:
-	r = a4
-e:
-	if r == 0 {
-		i = at
-		n = av
-		s = aw
-		goto v
-	}
-	a5 = r | av
-	a6 = 1
-	a7 = int32(uint32(r)>>13)&a6 + aw
-	a8 = at + a6
-	if l6 != a8 {
-		at = a8
-		au = au + 2
-		av = a5
-		aw = a7
-		goto ae
-	}
-	i = l6
-	n = a5
-	s = a7
-v:
-	if W != 0 {
-		goto ak
-	}
-	a9 = 2
-al:
-	if n&53248 == 20480 {
-		goto am
-	}
-	ba = 0
-an:
-	if base.B2i32(n&16384 == 0)|base.B2i32(E != 919)|(s|aS) != 0 {
-		goto w
-	}
-	F = i
-ao:
-	a--
-	if a < 0 {
-		a = base.StepsOut(m, a)
-	}
-	if l6 <= F {
-		goto ap
-	}
-	bb = 1
-	G = F + bb
-	H = int32(*(*uint16)(unsafe.Add(b, uint32(l5+F<<(uint(bb)%32)))))
-	if H&64512 != 55296 {
-		X = H
-		Y = G
-		goto m
-	}
-	if l6 == G {
-		X = H
-		Y = G
-		goto m
-	}
-	bc = int32(*(*uint16)(unsafe.Add(b, uint32(l5+G<<1))))
-	if bc&64512 != 56320 {
-		X = H
-		Y = G
-		goto m
-	}
-	X = H<<10 + bc - 56613888
-	Y = F + 2
-m:
-	m.StepsLeft = a - 1
-	bd = Fn24738(m, X, 7)
-	b = m.M
-	a = m.StepsLeft
-	if bd&4 != 0 {
-		F = Y
-		goto ao
-	}
-	if bd != 0 {
-		goto w
-	}
-ap:
-	if W != 0 {
-		goto aq
-	}
-	be = 919
-ar:
-	I = n
-	aa = base.B2i32(W != 0)
-	ab = base.B2i32(W == 0)
-	J = be
-n:
-	ay = as | ba
-	if aO|l7 == 0 {
-		goto f
-	}
-	bS = int32(*(*uint16)(unsafe.Add(b, uint32(aQ))))
-	bi = base.B2i32(J != bS) | base.B2i32(s != 0)
-	if I&98304 != 0 {
-		goto as
-	}
-	az = bi
-	K = l
-at:
-	if aa == 0 {
-		goto au
-	}
-	bl = az
-	bm = K
-av:
-	aA = i - j
-	bn = bm - j + s
-	if bl|base.B2i32(aA != bn) != 0 {
-		goto aw
-	}
-	if l7 != 0 {
-		goto ax
-	}
-ay:
-	if aO == 0 {
-		goto f
-	}
-	L = i
-	N = k
-	ae = ay
-o:
-	if L < l6 {
-		j = L
-		k = N
-		V = ae
-		goto T
-	}
-	af = N
-j:
-	m.G0 = U + 16
-	aq = af
-	goto t
-U:
-	as = aS
-	goto V
-l:
-	aX = 0
-	m.StepsLeft = a - 1
-	bN = Fn18282(m, e, aX, aX, U+12, 4)
-	b = m.M
-	a = m.StepsLeft
-	bO = m.ExcPending
-	if bO != 0 {
-		goto a
-	}
-	bP = *(*int32)(unsafe.Add(b, uint32(U)+12))
-	m.StepsLeft = a - 1
-	aY = Fn18290(m, l3, k, l4, bN, bP, h-j, l1, l7)
-	b = m.M
-	a = m.StepsLeft
-	bQ = m.ExcPending
-	if bQ != 0 {
-		goto a
-	}
-	if aY < 0 {
-		goto az
-	}
-	L = h
-	N = aY
-	ae = as
-	goto o
-X:
-	if e == 8486 {
-		v = 5033
-		goto Z
-	}
-	goto l
-W:
-	aU = 55356016
-	aV = -1760
-	goto Y
-a:
-	m.StepsLeft = a
-	return 0
-az:
-	*(*int32)(unsafe.Add(b, uint32(l8))) = 8
-	af = 0
-	goto j
-aa:
-	a1 = a0
-	goto ab
-ac:
-	a2 = 32768
-	goto ad
-ag:
-	r = 131072
-	goto e
-aj:
-	r = 8192
-	goto e
-ai:
-	r = 81920
-	goto e
-ah:
-	r = 65536
-	goto e
-ak:
-	a9 = 4
-	goto al
-am:
-	ba = a9
-	goto an
-w:
-	Z = 0
-	ax = 1
-	if n&32768 == Z {
-		I = n
-		aa = ax
-		ab = Z
-		J = E
-		goto n
-	}
-	bf = E - 921
-	if bf != 0 {
-		goto aA
-	}
-	bg = 938
-	bh = 0
-aB:
-	I = bh
-	aa = ax
-	ab = Z
-	J = bg
-	goto n
-aq:
-	be = 905
-	goto ar
-aC:
-	bg = 939
-	bh = 0
-	goto aB
-aA:
-	if bf == 12 {
-		goto aC
-	}
-	I = n
-	aa = ax
-	ab = Z
-	J = E
-	goto n
-f:
-	if k < l4 {
-		goto aD
-	}
-	if k == 2147483647 {
-		goto g
-	}
-aE:
-	ac = k + 1
-	if I&98304 != 0 {
-		goto aF
-	}
-	x = ac
-aG:
-	if ab != 0 {
-		goto aH
-	}
-	y = x
-aI:
-	aB = 0
-	if base.B2i32(y < aB)|base.B2i32(s <= aB) == aB {
-		goto aJ
-	}
-	if 0 <= y {
-		L = i
-		N = y
-		ae = ay
-		goto o
-	}
-g:
-	*(*int32)(unsafe.Add(b, uint32(l8))) = 8
-	af = 0
-	goto j
-as:
-	if l < i {
-		goto aK
-	}
-	bj = 1
-aL:
-	az = bi | bj
-	K = j + 2
-	goto at
-aK:
-	bT = int32(*(*uint16)(unsafe.Add(b, uint32(l5+l<<1))))
-	bj = base.B2i32(bT != 776)
-	goto aL
-au:
-	if K < i {
 		goto aM
 	}
-	bk = 1
-aN:
-	bl = az | bk
-	bm = K + 1
-	goto av
-aM:
-	bU = int32(*(*uint16)(unsafe.Add(b, uint32(l5+K<<1))))
-	bk = base.B2i32(bU != 769)
-	goto aN
-aw:
-	if l7 == 0 {
-		goto f
+M:
+	hO = 0
+	*(*uint16)(unsafe.Add(a, uint32(cj)+1)) = uint16(hO)
+	if l13 != 0 {
+		goto aN
 	}
-	m.StepsLeft = a - 1
-	Fn17261(m, l7, aA, bn)
-	b = m.M
-	a = m.StepsLeft
-	bV = m.ExcPending
-	if bV != 0 {
-		goto a
-	}
-	goto f
-ax:
-	m.StepsLeft = a - 1
-	Fn17260(m, l7, aA)
-	b = m.M
-	a = m.StepsLeft
-	bW = m.ExcPending
-	if bW != 0 {
-		goto a
-	}
-	goto ay
-aD:
-	*(*uint16)(unsafe.Add(b, uint32(l3+k<<1))) = uint16(J)
-	goto aE
-aF:
-	if ac < l4 {
-		goto aO
-	}
-	if ac == 2147483647 {
-		goto g
-	}
-aP:
-	x = k + 2
-	goto aG
+	hP = hO
 aO:
-	bX = 776
-	*(*uint16)(unsafe.Add(b, uint32(l3+ac<<1))) = uint16(bX)
-	goto aP
-aH:
-	if x < l4 {
+	hQ = -1
+	ck = l0
+	hR = l1
+	hS = l2
+	hT = l3
+	hU = l4
+	hV = l5
+	hW = l6
+	hX = l7
+	hY = l8
+	hZ = l9
+	fl = l5 + 6
+	h0 = fh
+	fm = l12
+	h1 = l13
+	cu = fi
+	fn = fj
+	dE = bR
+	bS = l5 + cj + 3
+	h2 = cj
+	h3 = cj
+	h4 = hQ
+	h5 = hQ
+	dF = cV
+	h6 = bZ
+	h7 = 1
+	h8 = bZ
+	h9 = base.B2i32(l13 == 0)
+	fo = fk
+	fp = int32(uint32(cV) >> 8)
+	ia = hP
+	ib = l12 + 44
+	fq = base.B2i32(cV == 65535)
+aP:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if base.B2i32(cu != 0)&fo != 0 {
 		goto aQ
 	}
-	if x == 2147483647 {
-		goto g
-	}
+	ie = fl
+	dG = bS
 aR:
-	y = x + 1
-	goto aI
-aQ:
-	bY = 769
-	*(*uint16)(unsafe.Add(b, uint32(l3+x<<1))) = uint16(bY)
-	goto aR
-aJ:
-	bo = 1
-	bp = s + bo
-	ad = y
-	aC = l3 + y<<(uint(bo)%32)
+	*(*int32)(unsafe.Add(a, uint32(dE)+140)) = fn
+	bC = 0
+	*(*int32)(unsafe.Add(a, uint32(dE)+136)) = bC
+	ig = 1
+	ih = int32(uint32(ck)>>18) & ig
+	fs = *(*int32)(unsafe.Add(a, uint32(fm)+12))
+	cW = -1
+	ac = ck
+	n = hR
+	B = hS
+	G = hT
+	i = hU
+	H = hV
+	I = hW
+	J = hX
+	K = hY
+	L = hZ
+	cX = ie
+	C = h0
+	e = fm
+	k = h1
+	cv = dG
+	j = fn
+	c = dE
+	ft = bC
+	h = cW
+	ii = bC
+	bh = cW
+	o = bC
+	l = ck
+	ah = bC
+	r = cW
+	be = cW
+	s = bC
+	ai = bC
+	D = dG
+	dH = cW
+	bf = bC
+	w = h2
+	q = ck & 524288
+	N = int32(uint32(ck)>>3) & ig
+	O = h3
+	x = h4
+	u = h5
+	dI = dG
+	y = fs
+	aj = bC
+	p = bC
+	U = dF
+	z = h6
+	V = h7
+	E = ck & 655360
+	v = h8
+	F = h9
+	ad = ih
+	ae = base.B2i32(ih == bC)
+	P = fs - -64
+	Q = fs + 160
+	af = bC
+	W = fo
+	X = fp
+	R = ia
+	S = ib
+	Y = fq
 aS:
-	a--
-	if a < 0 {
-		a = base.StepsOut(m, a)
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
 	}
-	if ad < l4 {
+	bB = *(*int32)(unsafe.Add(a, uint32(j)))
+	bv = bB & -65536
+	if k == 0 {
+		g = cX
+		d = cv
+		Z = dI
+		goto s
+	}
+	oN = *(*int32)(unsafe.Add(a, uint32(e)+20))
+	oO = *(*int32)(unsafe.Add(a, uint32(e)+40))
+	ij = oN + oO
+	if uint32(ij-100) < uint32(cv) {
 		goto aT
 	}
-	if ad == 2147483647 {
-		goto g
+	if uint32(cv) < uint32(dI) {
+		goto aU
 	}
-aU:
-	aD = 1
-	bq = ad + aD
-	br = bp - aD
-	if uint32(aD) < uint32(br) {
-		bp = br
-		ad = bq
-		aC = aC + 2
-		goto aS
-	}
-	L = i
-	N = bq
-	ae = ay
-	goto o
-aT:
-	bZ = 921
-	*(*uint16)(unsafe.Add(b, uint32(aC))) = uint16(bZ)
-	goto aU
-D:
-	bs = 55324672
-	goto E
+	dJ = cv
 aV:
-	C = q - A
-	if C <= 0 {
+	if base.B2i32(uint32(bB) < 2150891520)|base.B2i32(2151612417 <= uint32(bv)) == 0 {
 		goto aW
 	}
-	if l7 != 0 {
+	il = dJ - D
+	if uint32(2147483627-cX) < uint32(il) {
 		goto aX
 	}
-aY:
-	if aE != 0 {
-		goto aZ
+	im = cX + il
+	if uint32(im) < 65537 {
+		g = im
+		d = D
+		Z = D
+		goto s
 	}
-	if uint32(d^2147483647) < uint32(C) {
+	*(*int32)(unsafe.Add(a, uint32(i))) = 120
+	bg = c
+	goto b
+L:
+	m.StepsLeft = b
+	return 0
+aM:
+	hM = int32(*(*uint16)(unsafe.Add(a, uint32(cj)+3)))
+	oH = int32(*(*uint16)(unsafe.Add(a, uint32(l12)+94)))
+	*(*uint16)(unsafe.Add(a, uint32(bR)+26)) = uint16(oH)
+	*(*int32)(unsafe.Add(a, uint32(bR)+20)) = l11
+	hN = 8
+	oI = hM<<(uint(hN)%32) | int32(uint32(hM)>>(uint(hN)%32))
+	*(*uint16)(unsafe.Add(a, uint32(bR)+24)) = uint16(oI)
+	fh = bR + 20
+	fi = bZ
+	fj = cU
+	cV = bZ
+	fk = bZ
+	goto M
+aL:
+	hL = 4
+	oF = int32(*(*uint16)(unsafe.Add(a, uint32(cU-hL))))
+	oG = *(*int32)(unsafe.Add(a, uint32(cU)))
+	fh = l11
+	fi = oF
+	fj = cU + hL
+	cV = oG
+	fk = 1
+	goto M
+aN:
+	hP = bR + 136
+	goto aO
+aQ:
+	ic = 0
+	if base.B2i32(fq == ic)&base.B2i32(cu != dF) == ic {
+		goto aY
+	}
+	*(*uint8)(unsafe.Add(a, uint32(bS)+2)) = uint8(dF)
+	*(*uint8)(unsafe.Add(a, uint32(bS)+1)) = uint8(fp)
+	oL = 126
+	*(*uint8)(unsafe.Add(a, uint32(bS))) = uint8(oL)
+	oM = int32(uint32(cu) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(bS)+3)) = uint8(oM)
+	id = 4
+	fr = 5
+aZ:
+	*(*uint8)(unsafe.Add(a, uint32(id+bS))) = uint8(cu)
+	ie = fl + fr
+	dG = fr + bS
+	goto aR
+aY:
+	oJ = 125
+	*(*uint8)(unsafe.Add(a, uint32(bS))) = uint8(oJ)
+	oK = int32(uint32(cu) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(bS)+1)) = uint8(oK)
+	id = 2
+	fr = 3
+	goto aZ
+s:
+	bi = bB & 65535
+	if af != 0 {
 		goto a0
 	}
-	aM = C + d
-	if l4 < aM {
-		S = aM
-		goto p
-	}
-	bI = 1
-	if C <= 0 {
-		goto x
-	}
-	bJ = C << 1
-	if bJ == 0 {
-		goto x
-	}
-	base.MemoryCopy(m, l3+d<<(uint(bI)%32), l5+A<<(uint(bI)%32), bJ)
-x:
-	S = aM
-p:
-	if 0 <= S {
-		aq = S
-		goto t
-	}
-a0:
-	goto d
-y:
-	if l6 <= q {
-		goto aV
-	}
-	*(*int32)(unsafe.Add(b, uint32(c)+16)) = q
-	ap = q + 1
-	if base.B2i32(Q&64512 != 55296)|base.B2i32(l6 <= ap) != 0 {
-		u = ap
-		aK = Q
-		goto z
-	}
-	bD = int32(*(*uint16)(unsafe.Add(b, uint32(l5+ap<<1))))
-	if bD&64512 != 56320 {
-		u = ap
-		aK = Q
-		goto z
-	}
-	u = q + 2
-	aK = Q<<10 + bD - 56613888
-z:
-	*(*int32)(unsafe.Add(b, uint32(c)+20)) = u
-	*(*int32)(unsafe.Add(b, uint32(c)+28)) = 0
-	m.StepsLeft = a - 1
-	bE = Fn18282(m, aK, 11248, c, c+28, l0)
-	b = m.M
-	a = m.StepsLeft
-	b3 = m.ExcPending
-	if b3 != 0 {
-		goto a
-	}
-	if bE < 0 {
-		O = u
-		ag = d
-		ah = A
-		goto r
-	}
-	B = q - A
-	if B <= 0 {
-		goto a1
-	}
-	if l7 != 0 {
+	in = 1
+a1:
+	if ft != 0 {
 		goto a2
 	}
+	io = dH
 a3:
-	if aE != 0 {
+	ip = base.B2i32(uint32(bB) < 2150891520) | base.B2i32(2151612416 < uint32(bv))
+	if ip != 0 {
 		goto a4
 	}
-	if uint32(d^2147483647) < uint32(B) {
-		goto A
-	}
-	aL = d + B
-	if l4 < aL {
-		R = aL
-		goto q
-	}
-	bF = 1
-	if B <= 0 {
-		goto B
-	}
-	bG = B << 1
-	if bG == 0 {
-		goto B
-	}
-	base.MemoryCopy(m, l3+d<<(uint(bF)%32), l5+A<<(uint(bF)%32), bG)
-B:
-	R = aL
-q:
-	if R < 0 {
-		goto A
-	}
-	b5 = *(*int32)(unsafe.Add(b, uint32(c)+28))
-	m.StepsLeft = a - 1
-	bH = Fn18290(m, l3, R, l4, bE, b5, u-q, l1, l7)
-	b = m.M
-	a = m.StepsLeft
-	b6 = m.ExcPending
-	if b6 != 0 {
-		goto a
-	}
-	if 0 <= bH {
-		O = u
-		ag = bH
-		ah = u
-		goto r
-	}
-A:
-	goto d
-F:
-	Q = 0
-	d = ag
-	A = ah
-	q = O
-	goto y
-c:
-	Q = am
-	d = an
-	A = ao
-	q = al
-	goto y
+	T = dH
 a5:
-	al = P
-	am = aJ & 65535
-	an = aj
-	ao = ak
-	goto c
-h:
-	if P < l6 {
-		t = P
-		f = aj
-		o = ak
-		goto G
+	if ip != 0 {
+		goto a6
 	}
-	goto a5
-H:
-	aF = int32(*(*uint8)(unsafe.Add(b, uint32(g+bs))))
-	if aF == 128 {
-		al = t
-		am = g
-		an = f
-		ao = o
-		goto c
+	f = ii
+a7:
+	iq = 65536
+	ir = 139
+	bj = 0
+	switch int32(uint32(bB)>>16) - 32768 {
+	case 0, 1, 25:
+		goto a8
+	case 2:
+		goto a9
+	case 3:
+		goto ba
+	case 4, 33:
+		goto bb
+	case 5:
+		goto bc
+	case 6:
+		goto bd
+	case 7:
+		goto be
+	case 8:
+		goto bf
+	case 9:
+		goto bg
+	case 10, 14:
+		goto bh
+	case 11, 12:
+		goto bi
+	default:
+	case 15:
+		g4 = F
+		g5 = bj
+		g6 = ir
+		g7 = bj
+		g8 = bj
+		cf = ai
+		g9 = bj
+		ha = 1
+		goto t
+	case 16:
+		goto bj
+	case 17, 19, 20:
+		goto bk
+	case 18:
+		goto bl
+	case 21:
+		goto bm
+	case 22:
+		goto bn
+	case 23:
+		goto bo
+	case 24:
+		goto bp
+	case 26:
+		goto bq
+	case 27:
+		goto br
+	case 32:
+		goto bs
+	case 34:
+		goto bt
+	case 35:
+		goto bu
+	case 36:
+		goto bv
+	case 37:
+		goto bw
+	case 38:
+		goto bx
+	case 39:
+		goto by
+	case 40:
+		goto bz
+	case 41, 45:
+		goto u
+	case 42:
+		goto bA
+	case 43, 44:
+		goto N
+	case 46, 48:
+		goto bB
+	case 47, 49:
+		goto bC
+	case 50:
+		goto bD
+	case 51:
+		goto bE
+	case 52, 53, 54:
+		t = iq
+		A = bj
+		goto j
+	case 55, 56, 57:
+		goto bF
+	case 58, 59, 60:
+		goto bG
+	case 61, 62, 63:
+		goto bH
 	}
-	bt = t + 1
-	if aF == 0 {
-		P = bt
-		aJ = g
-		aj = f
-		ak = o
-		goto h
+	if 0 <= bB {
+		co = bB
+		goto v
 	}
-	ai = bt
-	by = base.I32_extend8_s(aF)
-	goto I
-J:
-	p = f
-	goto i
-K:
-	m.StepsLeft = a - 1
-	Fn17260(m, l7, z)
-	b = m.M
-	a = m.StepsLeft
-	b1 = m.ExcPending
-	if b1 != 0 {
-		goto a
+	*(*int32)(unsafe.Add(a, uint32(i))) = 189
+	bg = c
+	goto b
+aT:
+	if uint32(cv) < uint32(ij) {
+		goto bI
 	}
-	goto L
-M:
-	p = f
-	goto i
-N:
-	*(*uint16)(unsafe.Add(b, uint32(l3+p<<1))) = uint16(bB)
-	goto P
-Q:
-	bC = 1
-	m.StepsLeft = a - 1
-	Fn17261(m, l7, bC, bC)
-	b = m.M
-	a = m.StepsLeft
-	b2 = m.ExcPending
-	if b2 != 0 {
-		goto a
-	}
-	goto R
-a1:
-	R = d
-	goto q
+	ik = 152
+bJ:
+	*(*int32)(unsafe.Add(a, uint32(i))) = ik
+	bg = c
+	goto b
+bI:
+	ik = 186
+	goto bJ
+aU:
+	dJ = dI
+	goto aV
+aW:
+	g = cX
+	d = dJ
+	Z = dJ
+	goto s
+aX:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 120
+	bg = c
+	goto b
+a0:
+	in = dH
+	goto a1
 a2:
-	m.StepsLeft = a - 1
-	Fn17260(m, l7, B)
-	b = m.M
-	a = m.StepsLeft
-	b4 = m.ExcPending
-	if b4 != 0 {
-		goto a
-	}
+	io = in
 	goto a3
 a4:
-	R = d
-	goto q
-aW:
-	S = d
-	goto p
-aX:
-	m.StepsLeft = a - 1
-	Fn17260(m, l7, C)
-	b = m.M
-	a = m.StepsLeft
-	b7 = m.ExcPending
-	if b7 != 0 {
+	T = io
+	goto a5
+a6:
+	f = d
+	goto a7
+a:
+	uA = *(*int32)(unsafe.Add(a, uint32(ab)+140))
+	ov = uA + 4
+	*(*int32)(unsafe.Add(a, uint32(ab)+140)) = ov
+	ac = ak
+	n = al
+	B = am
+	G = an
+	i = ao
+	H = ap
+	I = aq
+	J = ar
+	K = as
+	L = at
+	cX = au
+	C = av
+	e = aw
+	k = ax
+	cv = ay
+	j = ov
+	c = ab
+	ft = az
+	h = aA
+	ii = aB
+	bh = aC
+	o = aD
+	l = aE
+	ah = aF
+	r = aG
+	be = aH
+	s = aI
+	ai = aJ
+	D = aK
+	dH = aL
+	bf = aM
+	w = aN
+	q = aO
+	N = aP
+	O = aQ
+	x = aR
+	u = aS
+	dI = aT
+	y = aU
+	aj = aV
+	p = aW
+	U = aX
+	z = aY
+	V = aZ
+	E = a0
+	v = a1
+	F = a2
+	ad = a3
+	ae = a4
+	P = a5
+	Q = a6
+	af = a7
+	W = a8
+	X = a9
+	R = ba
+	S = bb
+	Y = bc
+	goto aS
+O:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = or
+	ab = c
+	az = os
+	aA = hI
+	aB = f
+	aC = hI
+	aD = o
+	aE = l
+	aF = o
+	aG = r
+	aH = be
+	aI = s
+	aJ = ot
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = ou
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+g:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = cR
+	av = C
+	aw = e
+	ax = k
+	ay = cS
+	ab = c
+	az = cT
+	aA = ct
+	aB = f
+	aC = ct
+	aD = o
+	aE = l
+	aF = o
+	aG = r
+	aH = r
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = s
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+w:
+	cR = hF
+	cS = hG
+	cT = 1
+	ct = hH
+	goto g
+P:
+	if cP&8 != 0 {
+		goto bK
+	}
+	ol = 29
+bL:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(ol)
+	om = d + 1
+	if cQ != 0 {
+		goto bM
+	}
+bN:
+	hC = int32(*(*uint8)(unsafe.Add(a, uint32(c)+68)))
+	switch hC - 10 {
+	case 0, 3:
+		goto bO
+	default:
+	}
+bP:
+	hD = cQ + om
+	on = base.B2i32(cg == 0) | base.B2i32(cQ == 1)
+	if h == -1 {
+		goto bQ
+	}
+	if on == 0 {
+		goto bR
+	}
+	uy = int32(*(*uint8)(unsafe.Add(a, uint32(hD-1))))
+	uz = *(*int32)(unsafe.Add(a, uint32(e)+160))
+	dy = uy
+	dz = h
+	dA = h
+	dB = o
+	dC = o
+	dD = uz | cg
+k:
+	if dm != 0 {
+		goto bS
+	}
+	op = 0
+bT:
+	if dm != 0 {
+		goto bU
+	}
+	oq = cP & -9
+bV:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = hD
+	ab = c
+	az = 1
+	aA = dz
+	aB = f
+	aC = dA
+	aD = dB
+	aE = oq
+	aF = dC
+	aG = dD
+	aH = r
+	aI = dy
+	aJ = ai
+	aK = D
+	aL = T
+	aM = s
+	aN = w
+	aO = q
+	aP = op
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+bW:
+	*(*uint8)(unsafe.Add(a, uint32(c)+68)) = uint8(cO)
+	cQ = 1
+	goto P
+i:
+	fg = 0
+	*(*int64)(unsafe.Add(a, uint32(c)+96)) = fg
+	*(*int64)(unsafe.Add(a, uint32(c)+104)) = fg
+	*(*int64)(unsafe.Add(a, uint32(c)+112)) = fg
+	*(*int64)(unsafe.Add(a, uint32(c)+120)) = fg
+	bG = d + 4
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = bG
+	eR = 0
+	ch = l & -9
+	mZ = l & 131072
+	eS = g
+	m0 = eR
+	m1 = j
+	m2 = eR
+	m3 = iE
+	m4 = eR
+	m5 = bj
+bX:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	cr = m0
+	b6 = m1
+	bX = bG
+	hg = m2
+	bu = m3
+	bs = m4
+	bk = m5
+bY:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	bQ = b6 + 4
+	bY = *(*int32)(unsafe.Add(a, uint32(b6)+4))
+	if bY != -2146631680 {
+		goto bZ
+	}
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = bQ
+	n0 = -2
+	if uint32(n0) <= uint32(h) {
+		goto b0
+	}
+	hs = h
+b1:
+	if bu != 0 {
+		goto b2
+	}
+	n1 = 1
+b3:
+	n2 = 0
+	if base.B2i32(hg == 0)|base.B2i32(n1 == n2) == n2 {
+		goto b4
+	}
+	if bu == base.B2i32(bv == -2146566144) {
+		goto b5
+	}
+	n4 = 111
+b6:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(n4)
+	if k == 0 {
+		goto b7
+	}
+b8:
+	cR = eS
+	cS = d + 33
+	cT = 1
+	ct = hs
+	goto g
+l:
+	if q == 0 {
+		goto bW
+	}
+	mX = c + 68
+	hd = 0
+	mY = *(*int32)(unsafe.Add(a, _consts[0]))
+	if hd < mY {
+		goto b9
+	}
+	he = hd
+ca:
+	eN = hd
+	hf = 10724288
+cb:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if eN != he {
+		goto cc
+	}
+	eO = he
+cd:
+	eP = cO
+	eQ = eO
+ce:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if 0 < eQ {
+		goto cf
+	}
+	tc = *(*int32)(unsafe.Add(a, uint32(eO<<2)+uint32(_consts[1])))
+	td = tc | eP
+	*(*uint8)(unsafe.Add(a, uint32(mX))) = uint8(td)
+	cQ = eO + 1
+	goto P
+Q:
+	if base.B2i32(bl == hc)|base.B2i32(dK != hc) != 0 {
+		goto i
+	}
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 12
+	mV = l & 8
+	if mV != 0 {
+		goto cg
+	}
+	mW = 1
+ch:
+	cO = bl
+	dm = int32(uint32(mV) >> 3)
+	cP = l | 8
+	cg = mW
+	goto l
+R:
+	s8 = *(*int32)(unsafe.Add(a, uint32(e)+8))
+	s9 = int32(*(*uint8)(unsafe.Add(a, uint32(s8+bl))))
+	hc = s9
+	goto Q
+x:
+	*(*int32)(unsafe.Add(a, uint32(e)+84)) = hb
+	bg = c
+	goto b
+t:
+	sJ = int32(*(*uint16)(unsafe.Add(a, uint32(e)+92)))
+	sK = sJ + 1
+	*(*uint16)(unsafe.Add(a, uint32(e)+92)) = uint16(sK)
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(g6)
+	*(*int32)(unsafe.Add(a, uint32(c)+132)) = d
+	*(*int32)(unsafe.Add(a, uint32(c)+136)) = 0
+	sL = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = sL + 4
+	sM = *(*int32)(unsafe.Add(a, uint32(e)+160))
+	m.StepsLeft = b - 1
+	cq = Fn2356(m, l, n, c+132, c+140, i, g5, c+84, c+76, c+88, c+80, c+12, C, e, R)
+	a = m.M
+	b = m.StepsLeft
+	sN = m.ExcPending
+	if sN != 0 {
+		goto L
+	}
+	if cq == 0 {
+		bg = c
+		goto b
+	}
+	sO = int32(*(*uint16)(unsafe.Add(a, uint32(e)+92)))
+	sP = sO - 1
+	*(*uint16)(unsafe.Add(a, uint32(e)+92)) = uint16(sP)
+	dk = g8 & base.B2i32(0 < cq)
+	if g7 != 0 {
+		goto ci
+	}
+	if g4 == 0 {
+		cM = dk
+		goto y
+	}
+	my = 1
+	eL = d
+cj:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	eM = my - 1
+	sS = int32(*(*uint8)(unsafe.Add(a, uint32(eL)+2)))
+	sT = int32(*(*uint8)(unsafe.Add(a, uint32(eL)+1)))
+	mz = sS + (eL + sT<<8)
+	sU = int32(*(*uint8)(unsafe.Add(a, uint32(mz))))
+	if sU != 121 {
+		my = eM
+		eL = mz
+		goto cj
+	}
+	sV = int32(*(*uint8)(unsafe.Add(a, uint32(d)+3)))
+	if sV == 168 {
+		goto ck
+	}
+	if 2 <= uint32(0-eM) {
+		goto cl
+	}
+	if eM == 0 {
+		goto cm
+	}
+	cM = base.B2i32(0 < cq)
+y:
+	if k == 0 {
+		goto cn
+	}
+	mT = cM
+co:
+	s6 = *(*int32)(unsafe.Add(a, uint32(c)+136))
+	mU = s6 - 6
+	if uint32(2147483627-g) < uint32(mU) {
+		goto cp
+	}
+	s7 = 3
+	*(*uint8)(unsafe.Add(a, uint32(d)+5)) = uint8(s7)
+	*(*int32)(unsafe.Add(a, uint32(d)+1)) = 7930624
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g + mU
+	av = C
+	aw = e
+	ax = k
+	ay = d + 6
+	ab = c
+	az = mT
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = cf
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = cq
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+S:
+	g4 = mr
+	g5 = ms
+	g6 = mt
+	g7 = mu
+	g8 = mv
+	cf = mw
+	g9 = bj
+	ha = mx
+	goto t
+z:
+	mr = g3
+	ms = gZ
+	mt = g0
+	mu = bj
+	mv = g1
+	mw = g2
+	mx = 1
+	goto S
+h:
+	gZ = cK
+	g0 = ir
+	g1 = bj
+	g2 = cL
+	g3 = F
+	goto z
+T:
+	cK = 1
+	cL = mq
+	goto h
+m:
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(eK)
+	sI = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = sI + 12
+	mq = ai
+	goto T
+U:
+	eK = 149
+	goto m
+V:
+	mp = 0
+	g4 = mp
+	g5 = bj
+	g6 = mn
+	g7 = mo
+	g8 = bj
+	cf = ai
+	g9 = 1
+	ha = mp
+	goto t
+n:
+	mm = 0
+	mr = mm
+	ms = bj
+	mt = eI
+	mu = eJ
+	mv = bj
+	mw = ai
+	mx = mm
+	goto S
+c:
+	gY = 0
+	sH = *(*int32)(unsafe.Add(a, uint32(e)+160))
+	if t == A {
+		goto cq
+	}
+	ml = 2
+cr:
+	*(*int32)(unsafe.Add(a, uint32(e)+160)) = sH | ml
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = bm
+	av = C
+	aw = e
+	ax = k
+	ay = bn
+	ab = c
+	az = base.B2i32(ft != gY) & base.B2i32(A != gY)
+	aA = f2
+	aB = bo
+	aC = bh
+	aD = f3
+	aE = l
+	aF = ah
+	aG = bp
+	aH = be
+	aI = bq
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = br
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+W:
+	bm = g
+	bn = f
+	bo = f
+	bp = mj
+	bq = mk
+	br = p
+	goto c
+X:
+	b4 = *(*int32)(unsafe.Add(a, uint32(c)+132))
+	cJ = int32(*(*uint8)(unsafe.Add(a, uint32(b4))))
+	mc = cJ - 29
+	if int32(1)<<(uint(mc)%32)&33558543 != 0 {
+		goto cs
+	}
+	md = 0
+ct:
+	if md != 0 {
+		goto Y
+	}
+	switch cJ - 110 {
+	case 0, 1:
+		goto cu
+	case 2:
+		goto cv
+	default:
+	}
+	if base.B2i32(cJ == 67)|base.B2i32(cJ == 80) != 0 {
+		goto Y
+	}
+	if cJ != 93 {
+		b5 = b4
+		goto A
+	}
+	sw = int32(*(*uint8)(unsafe.Add(a, _consts[2])))
+	me = 2
+	sx = int32(*(*uint8)(unsafe.Add(a, uint32(b4)+3)))
+	if uint32((sx-15)&255) < uint32(me) {
+		goto cw
+	}
+	mf = 0
+cx:
+	dj = sw + (b4 + mf)
+B:
+	*(*int32)(unsafe.Add(a, uint32(c)+132)) = dj
+	b5 = dj
+A:
+	eG = ce - b5
+	if eG <= 0 {
+		bm = eB
+		bn = ce
+		bo = eC
+		bp = eD
+		bq = eE
+		br = eF
+		goto c
+	}
+	mh = int32(*(*uint8)(unsafe.Add(a, uint32(b5))))
+	if 117 < uint32(mh) {
+		goto Z
+	}
+	mi = int32(*(*uint8)(unsafe.Add(a, uint32(mh)+uint32(_consts[3]))))
+	if mi == 0 {
+		goto Z
+	}
+	*(*uint8)(unsafe.Add(a, uint32(b5))) = uint8(mi)
+	bm = eB
+	bn = ce
+	bo = eC
+	bp = eD
+	bq = eE
+	br = eF
+	goto c
+e:
+	if f4 != 0 {
+		bm = bK
+		bn = bL
+		bo = bM
+		bp = bN
+		bq = bO
+		br = bP
+		goto c
+	}
+	eB = bK
+	ce = bL
+	eC = bM
+	eD = bN
+	eE = bO
+	eF = bP
+	goto X
+aa:
+	if 4 <= uint32(bH-29) {
+		goto cy
+	}
+	lP = 1
+	if base.B2i32(t == lP)&base.B2i32(A == lP) != 0 {
+		bm = g
+		bn = d
+		bo = f
+		bp = aa
+		bq = ag
+		br = p
+		goto c
+	}
+	gR = -1
+	gS = *(*int32)(unsafe.Add(a, uint32(bH<<2)+uint32(_consts[4])))
+	lQ = 0
+	lR = int32(*(*uint8)(unsafe.Add(a, uint32(d-1))))
+	gT = base.I32_extend8_s(lR)
+	if base.B2i32(q == lQ)|base.B2i32(-65 < gT) == lQ {
+		goto cz
+	}
+	*(*uint8)(unsafe.Add(a, uint32(c)+68)) = uint8(gT)
+	lT = 255
+	lU = 1
+	if base.B2i32(uint32(A) < 2)|base.B2i32(30 < uint32(bH)) != 0 {
+		bF = lU
+		cH = lT
+		cI = gS
+		cc = gR
+		b2 = aa
+		b3 = ag
+		goto o
+	}
+	sg = *(*int32)(unsafe.Add(a, uint32(e)+160))
+	bF = lU
+	cH = lT
+	cI = gS
+	cc = gR
+	b2 = sg | base.B2i32(bH == 30)
+	b3 = lR
+o:
+	if t == 0 {
+		mj = b2
+		mk = b3
+		goto W
+	}
+	cd = cI + bD
+	if A == 0 {
+		goto cA
+	}
+	if A == 1 {
+		goto cB
+	}
+	*(*uint8)(unsafe.Add(a, uint32(f)+2)) = uint8(A)
+	sq = int32(uint32(A) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(f)+1)) = uint8(sq)
+	sr = cI + 41
+	*(*uint8)(unsafe.Add(a, uint32(f))) = uint8(sr)
+	gV = f + 3
+	if t == A {
+		bt = gV
+		goto f
+	}
+	if bF != 0 {
+		goto cC
+	}
+	*(*uint8)(unsafe.Add(a, uint32(f)+3)) = uint8(bH)
+	if cc < 0 {
+		bW = f + 4
+		goto ab
+	}
+	*(*uint8)(unsafe.Add(a, uint32(f)+5)) = uint8(cH)
+	*(*uint8)(unsafe.Add(a, uint32(f)+4)) = uint8(cc)
+	bW = f + 6
+ab:
+	if t == 65536 {
+		goto cD
+	}
+	gW = t - A
+	if gW == 1 {
+		goto cE
+	}
+	*(*uint8)(unsafe.Add(a, uint32(bW)+2)) = uint8(gW)
+	su = int32(uint32(gW) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(bW)+1)) = uint8(su)
+	sv = cd + 39
+	*(*uint8)(unsafe.Add(a, uint32(bW))) = uint8(sv)
+	bt = bW + 3
+f:
+	if bF != 0 {
+		goto cF
+	}
+	*(*uint8)(unsafe.Add(a, uint32(bt))) = uint8(bH)
+	if cc < 0 {
+		goto cG
+	}
+	*(*uint8)(unsafe.Add(a, uint32(bt)+2)) = uint8(cH)
+	*(*uint8)(unsafe.Add(a, uint32(bt)+1)) = uint8(cc)
+	bK = g
+	bL = bt + 3
+	bM = f
+	bN = b2
+	bO = b3
+	bP = p
+	goto e
+ac:
+	lG = 1
+	eA = bJ - 3
+	r4 = int32(*(*uint8)(unsafe.Add(a, uint32(bJ-lG))))
+	r5 = int32(*(*uint8)(unsafe.Add(a, uint32(bJ-2))))
+	lH = r4 | r5<<8
+	bE = eA - lH
+	gN = int32(*(*uint8)(unsafe.Add(a, uint32(bE))))
+	if cE^lG|base.B2i32(gN != 133) == 0 {
+		goto cH
+	}
+	if 1 < uint32((gN+123)&255) {
+		dg = gN
+		goto ad
+	}
+	r6 = bD + 122
+	*(*uint8)(unsafe.Add(a, uint32(eA))) = uint8(r6)
+	bK = dc
+	bL = bJ
+	bM = dd
+	bN = de
+	bO = df
+	bP = bU
+	goto e
+ae:
+	dc = lA
+	bJ = lB
+	dd = lC
+	gM = lD
+	de = lE
+	df = lF
+	goto ac
+af:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 120
+	bg = c
+	goto b
+ag:
+	cp = ey
+	db = lv
+	gI = ey + 1
+	gJ = ey ^ -1
+cI:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if db != 0 {
+		goto cJ
+	}
+	bK = lu
+	bL = cp
+	bM = en
+	bN = gu
+	bO = gv
+	bP = bU
+	goto e
+cK:
+	r0 = *(*int32)(unsafe.Add(a, uint32(c)+136))
+	oy = base.I64_extend_i32_s(r0+7) * base.I64_extend_i32_s(c7)
+	if oy <= 4294967295 {
+		goto cL
+	}
+	ls = 1
+cM:
+	if ls != 0 {
+		goto af
+	}
+	lt = *(*int32)(unsafe.Add(a, uint32(c)+32))
+	if uint32(2147483633-c6) < uint32(lt) {
+		goto af
+	}
+	lu = c6 + lt - 6
+	ey = em
+	lv = gt
+	goto ag
+ah:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + 3
+	ab = c
+	az = 0
+	aA = kE
+	aB = f
+	aC = kF
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ky
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+a8:
+	gB = 0
+	if T == gB {
+		fe = gB
+		ff = c
+		goto r
+	}
+	if T < 0 {
+		goto cN
+	}
+	gC = V
+cO:
+	if k == 0 {
+		goto cP
+	}
+	lb = *(*int32)(unsafe.Add(a, uint32(j)))
+	if lb&-65536 == -2147418112 {
+		goto cQ
+	}
+	lc = u
+	ld = x
+	le = z
+	lf = v
+cR:
+	rU = 121
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(rU)
+	lg = d - O
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(lg)
+	rV = int32(uint32(lg) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(rV)
+	*(*int32)(unsafe.Add(a, uint32(B))) = d + 3
+	*(*int32)(unsafe.Add(a, uint32(G))) = j
+	*(*int32)(unsafe.Add(a, uint32(I))) = lf
+	*(*int32)(unsafe.Add(a, uint32(J))) = lc
+	*(*int32)(unsafe.Add(a, uint32(K))) = le
+	*(*int32)(unsafe.Add(a, uint32(L))) = ld
+	if k == 0 {
+		goto cS
+	}
+	lh = *(*int32)(unsafe.Add(a, uint32(k)))
+	if uint32(2147483627-lh) < uint32(g) {
+		goto cT
+	}
+	*(*int32)(unsafe.Add(a, uint32(k))) = lh + g
+cS:
+	fe = gC
+	ff = c
+	goto r
+ai:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 120
+	bg = c
+	goto b
+v:
+	er = 1
+	kX = 0
+	if base.B2i32(E == kX)|base.B2i32(l&8 == kX) != 0 {
+		cO = co
+		dm = er
+		cP = l
+		cg = N
+		goto l
+	}
+	kY = base.I32_div_s(co, int32(128))
+	kZ = 1
+	rL = int32(*(*uint16)(unsafe.Add(a, uint32(kY<<(uint(kZ)%32))+uint32(_consts[5]))))
+	rM = int32(*(*uint16)(unsafe.Add(a, uint32(rL<<8+10768576+(co-kY<<7)<<(uint(kZ)%32)))))
+	gA = int32(*(*uint8)(unsafe.Add(a, uint32(rM*12)+uint32(_consts[6]))))
+	if gA == 0 {
+		cO = co
+		dm = er
+		cP = l
+		cg = N
+		goto l
+	}
+	if n&128 != 0 {
+		goto cU
+	}
+cV:
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(gA)
+	rO = 2576
+	*(*uint16)(unsafe.Add(a, uint32(d))) = uint16(rO)
+	if h == -1 {
+		goto cW
+	}
+	k0 = bh
+cX:
+	k1 = -2
+	if uint32(k1) <= uint32(h) {
+		goto cY
+	}
+	k2 = h
+cZ:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + 3
+	ab = c
+	az = er
+	aA = k2
+	aB = f
+	aC = k0
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+bc:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 4
+	rK = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	co = rK
+	goto v
+bp:
+	kM = -2
+	if uint32(kM) <= uint32(h) {
+		goto c0
+	}
+	kN = h
+c1:
+	gz = base.B2i32(uint32(bi-6) < 17)
+	if uint32(bi-6) < 17 {
+		goto c2
+	}
+	ep = h
+c3:
+	if uint32(bi-15) <= 1 {
+		goto c4
+	}
+	rH = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	kT = 0
+	if n&64|(base.B2i32(rH == kT)|base.B2i32(bi != 3)) == kT {
+		goto c5
+	}
+	kU = bB & 65535
+	switch kU - 1 {
+	case 0:
+		eq = bi
+		goto C
+	case 1, 2:
+		c9 = bi
+		goto p
+	case 3, 4:
+		goto c6
+	default:
+	}
+	if kU != 14 {
+		c9 = bi
+		goto p
+	}
+	rI = *(*int32)(unsafe.Add(a, uint32(e)+108))
+	*(*int32)(unsafe.Add(a, uint32(e)+108)) = rI | 4194304
+	if q != 0 {
+		goto c7
+	}
+	kV = 13
+c8:
+	c9 = kV
+p:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(c9)
+	cR = g
+	cS = d + 1
+	cT = gz
+	ct = ep
+	goto g
+bf:
+	kL = 8
+	rF = bB<<(uint(kL)%32) | int32(uint32(bB&65280)>>(uint(kL)%32))
+	*(*uint16)(unsafe.Add(a, uint32(d)+3)) = uint16(rF)
+	*(*int32)(unsafe.Add(a, uint32(e)+116)) = bi
+	gZ = 2
+	g0 = 137
+	g1 = 1
+	g2 = ai
+	g3 = 0
+	goto z
+aj:
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(gy)
+	rD = 117
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(rD)
+	rE = int32(uint32(gy) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(rE)
+	*(*int32)(unsafe.Add(a, uint32(e)+180)) = 1
+	kI = -2
+	if uint32(kI) <= uint32(h) {
+		goto c9
+	}
+	kJ = h
+da:
+	kK = 0
+	or = d + 3
+	os = kK
+	hI = kJ
+	ot = kH
+	ou = kK
+	goto O
+bs:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 4
+	kG = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	rC = *(*int32)(unsafe.Add(a, uint32(e)+112))
+	if uint32(bi) <= uint32(rC) {
+		gy = bi
+		kH = kG
+		goto aj
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+84)) = kG
+	*(*int32)(unsafe.Add(a, uint32(i))) = 115
+	bg = c
+	goto b
+ak:
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(cn)
+	kz = 8
+	rz = int32(uint32(cn) >> (uint(kz) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(rz)
+	if l&kz != 0 {
+		goto db
+	}
+	kA = 113
+dc:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(kA)
+	rA = *(*int32)(unsafe.Add(a, uint32(e)+136))
+	kB = 1
+	if 32 <= uint32(cn) {
+		goto dd
+	}
+	kC = kB << (uint(cn) % 32)
+de:
+	*(*int32)(unsafe.Add(a, uint32(e)+136)) = rA | kC
+	kD = -2
+	if uint32(kD) <= uint32(h) {
+		goto df
+	}
+	kE = h
+dg:
+	if h == -1 {
+		goto dh
+	}
+	kF = bh
+di:
+	rB = *(*int32)(unsafe.Add(a, uint32(e)+132))
+	if uint32(cn) <= uint32(rB) {
+		goto ah
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+132)) = cn
+	goto ah
+ba:
+	if uint32(bi) <= 9 {
+		goto dj
+	}
+	kv = j + 4
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = kv
+	kw = kv
+dk:
+	kx = *(*int32)(unsafe.Add(a, uint32(kw)))
+	ry = *(*int32)(unsafe.Add(a, uint32(e)+112))
+	if uint32(bi) <= uint32(ry) {
+		cn = bi
+		ky = kx
+		goto ak
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+84)) = kx
+	*(*int32)(unsafe.Add(a, uint32(i))) = 115
+	bg = c
+	goto b
+j:
+	if A == 0 {
+		goto dl
+	}
+	f2 = h
+	f3 = o
+	aa = r
+	ag = s
+dm:
+	j3 = int32(uint32(bB+2144010240) >> 16)
+	if 10 < uint32(j3) {
+		goto al
+	}
+	j4 = int32(1) << (uint(j3) % 32)
+	if j4&585 != 0 {
+		goto dn
+	}
+	if j4&1170 == 0 {
+		goto al
+	}
+	cE = 0
+	bD = ae
+	f4 = 1
+am:
+	ra = base.B2i32(t == A)
+	*(*int32)(unsafe.Add(a, uint32(c)+132)) = f
+	bH = int32(*(*uint8)(unsafe.Add(a, uint32(f))))
+	f5 = bH - 110
+	if 29 < uint32(f5) {
+		goto aa
+	}
+	j5 = int32(1) << (uint(f5) % 32)
+	if j5&738066432 != 0 {
+		goto do
+	}
+	if j5&127 == 0 {
+		goto dp
+	}
+	if t == 0 {
+		mj = aa
+		mk = ag
+		goto W
+	}
+	j7 = 1
+	if base.B2i32(t == j7)&base.B2i32(A == j7) != 0 {
+		bm = g
+		bn = d
+		bo = f
+		bp = aa
+		bq = ag
+		br = p
+		goto c
+	}
+	if A|base.B2i32(t != 65536) == 0 {
+		goto dq
+	}
+	j8 = 1
+	j9 = d + j8
+	if base.B2i32(A != j8)|base.B2i32(t != 65536) == 0 {
+		goto dr
+	}
+	if base.B2i32(t != 1)|A == 0 {
+		goto ds
+	}
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(A)
+	re = int32(uint32(A) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(re)
+	rf = bD + 104
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(rf)
+	if t != 65536 {
+		goto dt
+	}
+	f7 = 0
+du:
+	*(*uint8)(unsafe.Add(a, uint32(d)+4)) = uint8(f7)
+	rg = int32(uint32(f7) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(rg)
+	bK = g
+	bL = d + 5
+	bM = f
+	bN = aa
+	bO = ag
+	bP = p
+	goto e
+bG:
+	t = 1
+	A = bj
+	goto j
+bF:
+	t = iq
+	A = 1
+	goto j
+bH:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 8
+	q8 = *(*int32)(unsafe.Add(a, uint32(j)+8))
+	q9 = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	t = q8
+	A = q9
+	goto j
+be:
+	jS = *(*int32)(unsafe.Add(a, uint32(j)+12))
+	if k != 0 {
+		goto dv
+	}
+	qU = 119
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(qU)
+	qV = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	qW = *(*int32)(unsafe.Add(a, uint32(qV)+4))
+	fX = 8
+	qX = int32(uint32(qW) >> (uint(fX) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(qX)
+	qY = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	qZ = *(*int32)(unsafe.Add(a, uint32(qY)+4))
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(qZ)
+	q0 = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	q1 = *(*int32)(unsafe.Add(a, uint32(q0)+8))
+	q2 = int32(uint32(q1) >> (uint(fX) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(q2)
+	fY = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	q3 = *(*int32)(unsafe.Add(a, uint32(fY)+8))
+	*(*uint8)(unsafe.Add(a, uint32(d)+4)) = uint8(q3)
+	fZ = *(*int32)(unsafe.Add(a, uint32(fY)+16))
+	q4 = *(*int32)(unsafe.Add(a, uint32(e)+28))
+	jT = fZ + q4
+	f0 = int32(*(*uint8)(unsafe.Add(a, uint32(jT))))
+	jU = fZ + 1
+	q5 = int32(uint32(jU) >> (uint(fX) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+7)) = uint8(q5)
+	*(*uint8)(unsafe.Add(a, uint32(d)+8)) = uint8(jU)
+	*(*uint8)(unsafe.Add(a, uint32(d)+9)) = uint8(f0)
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = fY + 16
+	if f0 == 123 {
+		goto dw
+	}
+	ed = f0
+dx:
+	ee = 0
+	c4 = jT + 1
+	f1 = jS
+dy:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	ef = ee + d
+	jV = f1 - 1
+	if 2 <= uint32(jV) {
+		goto dz
+	}
+	j0 = 0
+	*(*uint8)(unsafe.Add(a, uint32(ef+10))) = uint8(j0)
+	j1 = 11
+	j2 = ee + j1
+	*(*uint8)(unsafe.Add(a, uint32(d)+6)) = uint8(j2)
+	q7 = int32(uint32(j2) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+5)) = uint8(q7)
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = ef + j1
+	ab = c
+	az = j0
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = fZ
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+bd:
+	qI = 118
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(qI)
+	qJ = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	qK = *(*int32)(unsafe.Add(a, uint32(qJ)+4))
+	jR = 8
+	qL = int32(uint32(qK) >> (uint(jR) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(qL)
+	qM = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	qN = *(*int32)(unsafe.Add(a, uint32(qM)+4))
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(qN)
+	qO = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	qP = *(*int32)(unsafe.Add(a, uint32(qO)+8))
+	qQ = int32(uint32(qP) >> (uint(jR) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(qQ)
+	fW = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	qR = *(*int32)(unsafe.Add(a, uint32(fW)+8))
+	*(*uint8)(unsafe.Add(a, uint32(d)+4)) = uint8(qR)
+	qS = *(*int32)(unsafe.Add(a, uint32(fW)+12))
+	*(*uint8)(unsafe.Add(a, uint32(d)+5)) = uint8(qS)
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = fW + 12
+	qT = int32(*(*uint8)(unsafe.Add(a, _consts[7])))
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + qT
+	ab = c
+	az = 0
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+bb:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 8
+	c1 = *(*int32)(unsafe.Add(a, uint32(j)+8))
+	qg = *(*int32)(unsafe.Add(a, uint32(e)+28))
+	d5 = c1 + qg
+	cB = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	qh = *(*int32)(unsafe.Add(a, uint32(e)+96))
+	fQ = 0
+	fR = fQ
+	cC = qh
+	d6 = fQ
+	c2 = fQ
+dA:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	qi = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(fR) < uint32(qi) {
+		goto dB
+	}
+	if c2 == 0 {
+		goto dC
+	}
+	if d6 == 0 {
+		cn = c2
+		ky = c1
+		goto ak
+	}
+	d9 = 0
+	*(*int32)(unsafe.Add(a, uint32(c)+28)) = d9
+	*(*int32)(unsafe.Add(a, uint32(c)+32)) = d9
+	if k == d9 {
+		goto dD
+	}
+dE:
+	if l&8 != 0 {
+		goto dF
+	}
+	jN = 115
+dG:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(jN)
+	qC = *(*int32)(unsafe.Add(a, uint32(c)+28))
+	jO = 8
+	qD = int32(uint32(qC) >> (uint(jO) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(qD)
+	qE = *(*int32)(unsafe.Add(a, uint32(c)+28))
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(qE)
+	qF = *(*int32)(unsafe.Add(a, uint32(c)+32))
+	qG = int32(uint32(qF) >> (uint(jO) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(qG)
+	qH = *(*int32)(unsafe.Add(a, uint32(c)+32))
+	*(*uint8)(unsafe.Add(a, uint32(d)+4)) = uint8(qH)
+	jP = -2
+	if uint32(jP) <= uint32(h) {
+		goto dH
+	}
+	jQ = h
+dI:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + 5
+	ab = c
+	az = d9
+	aA = jQ
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = c1
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+D:
+	gZ = bj
+	g0 = fP
+	g1 = 1
+	g2 = ai
+	g3 = 0
+	goto z
+bq:
+	fP = 135
+	goto D
+bt:
+	fP = 134
+	goto D
+a9:
+	fP = 133
+	goto D
+bz:
+	jA = 1
+	qe = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	qf = qe + jA
+	*(*uint16)(unsafe.Add(a, uint32(e)+94)) = uint16(qf)
+	eI = 132
+	eJ = jA
+	goto n
+bx:
+	jz = 1
+	qc = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	qd = qc + jz
+	*(*uint16)(unsafe.Add(a, uint32(e)+94)) = uint16(qd)
+	eI = 130
+	eJ = jz
+	goto n
+bw:
+	jy = 1
+	qa = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	qb = qa + jy
+	*(*uint16)(unsafe.Add(a, uint32(e)+94)) = uint16(qb)
+	eI = 129
+	eJ = jy
+	goto n
+bv:
+	p4 = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	if p4 != -2145845248 {
+		goto an
+	}
+	p5 = *(*int32)(unsafe.Add(a, uint32(j)+8))
+	if 4294246398 < uint32(p5+2143354879) {
+		goto an
+	}
+	p6 = 163
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(p6)
+	p7 = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = p7 + 4
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + 1
+	ab = c
+	az = 0
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+by:
+	jw = 1
+	p2 = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	p3 = p2 + jw
+	*(*uint16)(unsafe.Add(a, uint32(e)+94)) = uint16(p3)
+	mn = 131
+	mo = jw
+	goto V
+bu:
+	jv = 1
+	p0 = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	p1 = p0 + jv
+	*(*uint16)(unsafe.Add(a, uint32(e)+94)) = uint16(p1)
+	mn = 127
+	mo = jv
+	goto V
+bm:
+	fO = *(*int32)(unsafe.Add(a, uint32(j)+8))
+	pX = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	if pX != 0 {
+		goto dJ
+	}
+	if fO != 10 {
+		goto U
+	}
+	pZ = *(*int32)(unsafe.Add(a, uint32(j)+12))
+	if pZ == 44 {
+		goto dK
+	}
+	ju = -107
+dL:
+	eK = ju
+	goto m
+bl:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 8
+	js = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	c0 = *(*int32)(unsafe.Add(a, uint32(j)+8))
+	pT = *(*int32)(unsafe.Add(a, uint32(e)+112))
+	if uint32(pT) < uint32(c0) {
+		goto dM
+	}
+	pU = *(*int32)(unsafe.Add(a, uint32(e)+132))
+	if uint32(pU) < uint32(c0) {
+		goto dN
+	}
+dO:
+	*(*uint8)(unsafe.Add(a, uint32(d)+5)) = uint8(c0)
+	pV = 145
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(pV)
+	pW = int32(uint32(c0) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+4)) = uint8(pW)
+	cK = 3
+	cL = js - 2
+	goto h
+bj:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 4
+	pR = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	pS = 168
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(pS)
+	mq = pR
+	goto T
+bk:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 8
+	i9 = *(*int32)(unsafe.Add(a, uint32(e)+28))
+	cl = *(*int32)(unsafe.Add(a, uint32(j)+8))
+	dY = i9 + cl
+	b9 = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	pk = *(*int32)(unsafe.Add(a, uint32(e)+96))
+	dZ = 0
+	cz = pk
+dP:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	pl = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(pl) <= uint32(dZ) {
+		goto ao
+	}
+	pm = int32(*(*uint16)(unsafe.Add(a, uint32(cz+8))))
+	if b9 != pm {
+		goto ap
+	}
+	pn = *(*int32)(unsafe.Add(a, uint32(cz)))
+	fF = dY
+	fG = pn
+	fH = b9
+dQ:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if fH == 0 {
+		goto dR
+	}
+	ja = int32(*(*uint8)(unsafe.Add(a, uint32(fF))))
+	jb = int32(*(*uint8)(unsafe.Add(a, uint32(fG))))
+	if ja != jb {
+		goto dS
+	}
+	fI = 1
+	fF = fF + fI
+	fG = fG + fI
+	fH = fH - fI
+	goto dQ
+br:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 8
+	dX = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	i6 = 1
+	i7 = int32(uint32(dX)>>18) & i6
+	i8 = 0
+	pj = *(*int32)(unsafe.Add(a, uint32(j)+8))
+	ak = dX
+	al = pj
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d
+	ab = c
+	az = i8
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = dX
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = int32(uint32(dX)>>3) & i6
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = i7
+	a4 = base.B2i32(i7 == i8)
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+u:
+	pd = *(*int32)(unsafe.Add(a, uint32(int32(uint32(bB+2144796672)>>14)&262140)+uint32(_consts[8])))
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(pd)
+	*(*int32)(unsafe.Add(a, uint32(c)+132)) = d + 1
+	iW = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = iW + 4
+	fz = 0
+	iX = *(*int32)(unsafe.Add(a, uint32(iW)+4))
+	if fz < iX {
+		goto dT
+	}
+	iY = fz
+dU:
+	dR = g
+	cx = d + 2
+	fA = iY
+	dS = fz
+dV:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if fA == 0 {
+		goto dW
+	}
+	i0 = *(*int32)(unsafe.Add(a, uint32(c)+140))
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = i0 + 4
+	fB = *(*int32)(unsafe.Add(a, uint32(i0)+4))
+	if q != 0 {
+		goto dX
+	}
+	*(*uint8)(unsafe.Add(a, uint32(c)+68)) = uint8(fB)
+	cy = 1
+dY:
+	if k != 0 {
+		goto dZ
+	}
+	if cy != 0 {
+		goto d0
+	}
+d1:
+	i3 = dR
+	i4 = cx + cy
+	i5 = cy + dS
+d2:
+	dR = i3
+	cx = i4
+	fA = fA - 1
+	dS = i5
+	goto dV
+bC:
+	*(*int32)(unsafe.Add(a, uint32(e)+176)) = 1
+	goto u
+bE:
+	pc = *(*int32)(unsafe.Add(a, uint32(e)+108))
+	*(*int32)(unsafe.Add(a, uint32(e)+108)) = pc | 4096
+	goto u
+bD:
+	pa = *(*int32)(unsafe.Add(a, uint32(e)+108))
+	*(*int32)(unsafe.Add(a, uint32(e)+108)) = pa | 4096
+	pb = 159
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(pb)
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + 1
+	ab = c
+	az = 0
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+N:
+	o9 = *(*int32)(unsafe.Add(a, uint32(int32(uint32(bB+2144796672)>>14)&262140)+uint32(_consts[8])))
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(o9)
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + 1
+	ab = c
+	az = 0
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+bB:
+	*(*int32)(unsafe.Add(a, uint32(e)+176)) = 1
+	goto N
+bA:
+	*(*int32)(unsafe.Add(a, uint32(e)+172)) = 1
+	dQ = g
+	b8 = d
+	cw = C
+d3:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	iP = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	if cw == 0 {
+		goto aq
+	}
+	o4 = int32(*(*uint16)(unsafe.Add(a, uint32(cw)+6)))
+	if uint32(o4) < uint32(iP) {
+		goto aq
+	}
+	if k != 0 {
+		goto d4
+	}
+	o5 = 166
+	*(*uint8)(unsafe.Add(a, uint32(b8))) = uint8(o5)
+	o6 = int32(*(*uint8)(unsafe.Add(a, uint32(cw)+5)))
+	*(*uint8)(unsafe.Add(a, uint32(b8)+1)) = uint8(o6)
+	o7 = int32(*(*uint8)(unsafe.Add(a, uint32(cw)+4)))
+	*(*uint8)(unsafe.Add(a, uint32(b8)+2)) = uint8(o7)
+	iQ = dQ
+	iR = b8 + 3
+d5:
+	o8 = *(*int32)(unsafe.Add(a, uint32(cw)))
+	dQ = iQ
+	b8 = iR
+	cw = o8
+	goto d3
+bh:
+	iE = 0
+	bl = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	if bl < iE {
+		goto i
+	}
+	dK = *(*int32)(unsafe.Add(a, uint32(j)+8))
+	if dK == -2146631680 {
+		goto d6
+	}
+	if base.B2i32(bv != -2146828288)|base.B2i32(dK < 0) != 0 {
+		goto i
+	}
+	oZ = *(*int32)(unsafe.Add(a, uint32(j)+12))
+	if oZ != -2146631680 {
+		goto i
+	}
+	o0 = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(bl)>>6)&67108862)+uint32(_consts[5]))))
+	o1 = int32(*(*uint16)(unsafe.Add(a, uint32(o0<<8+10768576+bl&127<<1))))
+	iN = o1 * 12
+	o2 = int32(*(*uint8)(unsafe.Add(a, uint32(iN)+uint32(_consts[6]))))
+	if o2 != 0 {
+		goto d7
+	}
+	if base.B2i32(E == 0)|base.B2i32(uint32(bl) < 128) != 0 {
+		goto R
+	}
+	o3 = *(*int32)(unsafe.Add(a, uint32(iN)+uint32(_consts[9])))
+	hc = o3 + bl
+	goto Q
+bi:
+	if bv == -2146697216 {
+		goto d8
+	}
+	iA = -93
+d9:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(iA)
+	iB = -2
+	if uint32(iB) <= uint32(h) {
+		goto ea
+	}
+	iC = h
+eb:
+	iD = 1
+	or = d + iD
+	os = iD
+	hI = iC
+	ot = ai
+	ou = aj
+	goto O
+bo:
+	if l&32 != 0 {
+		goto ec
+	}
+	iw = 12
+ed:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(iw)
+	ix = -2
+	if uint32(ix) <= uint32(h) {
+		goto ee
+	}
+	iy = h
+ef:
+	iz = 1
+	cR = g
+	cS = d + iz
+	cT = iz
+	ct = iy
+	goto g
+bn:
+	if l&1024 != 0 {
+		goto eg
+	}
+	iv = 25
+eh:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(iv)
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + 1
+	ab = c
+	az = 0
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+bg:
+	if l&1024 == 0 {
+		oQ = 27
+		*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(oQ)
+		ak = ac
+		al = n
+		am = B
+		an = G
+		ao = i
+		ap = H
+		aq = I
+		ar = J
+		as = K
+		at = L
+		au = g
+		av = C
+		aw = e
+		ax = k
+		ay = d + 1
+		ab = c
+		az = 0
+		aA = h
+		aB = f
+		aC = bh
+		aD = o
+		aE = l
+		aF = ah
+		aG = r
+		aH = be
+		aI = s
+		aJ = ai
+		aK = D
+		aL = T
+		aM = bf
+		aN = w
+		aO = q
+		aP = N
+		aQ = O
+		aR = x
+		aS = u
+		aT = Z
+		aU = y
+		aV = aj
+		aW = p
+		aX = U
+		aY = z
+		aZ = V
+		a0 = E
+		a1 = v
+		a2 = F
+		a3 = ad
+		a4 = ae
+		a5 = P
+		a6 = Q
+		a7 = af
+		a8 = W
+		a9 = X
+		ba = R
+		bb = S
+		bc = Y
 		goto a
 	}
-	goto aY
-aZ:
-	S = d
-	goto p
-S:
-	*(*int32)(unsafe.Add(b, uint32(l8))) = 15
+	oP = 28
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(oP)
+	if h == -1 {
+		goto ei
+	}
+	is = bh
+ej:
+	it = -2
+	if uint32(it) <= uint32(h) {
+		goto ek
+	}
+	iu = h
+el:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = d + 1
+	ab = c
+	az = 0
+	aA = iu
+	aB = f
+	aC = is
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+ei:
+	is = -2
+	goto ej
+ek:
+	iu = it
+	goto el
+eg:
+	iv = 26
+	goto eh
+ec:
+	iw = 13
+	goto ed
+ee:
+	iy = ix
+	goto ef
+d8:
+	iA = 13
+	goto d9
+ea:
+	iC = iB
+	goto eb
+d6:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 8
+	if bv == -2146828288 {
+		co = bl
+		goto v
+	}
+	iF = -2
+	if uint32(iF) <= uint32(h) {
+		goto em
+	}
+	fu = h
+en:
+	iG = 0
+	iH = l & 8
+	if base.B2i32(E == iG)|base.B2i32(iH == iG) != 0 {
+		goto E
+	}
+	oR = int32(*(*uint16)(unsafe.Add(a, uint32(int32(uint32(bl)>>6)&67108862)+uint32(_consts[5]))))
+	oS = int32(*(*uint16)(unsafe.Add(a, uint32(oR<<8+10768576+bl&127<<1))))
+	fv = int32(*(*uint8)(unsafe.Add(a, uint32(oS*12)+uint32(_consts[6]))))
+	if fv == 0 {
+		goto E
+	}
+	if n&128 != 0 {
+		goto eo
+	}
+ep:
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(fv)
+	oU = 2575
+	*(*uint16)(unsafe.Add(a, uint32(d))) = uint16(oU)
+	hF = g
+	hG = d + 3
+	hH = fu
+	goto w
+em:
+	fu = iF
+	goto en
+E:
+	if iH != 0 {
+		goto eq
+	}
+	iI = 31
+er:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(iI)
+	iJ = 1
+	dL = d + iJ
+	iK = 0
+	if base.B2i32(q == iK)|base.B2i32(uint32(bl) < 128) == iK {
+		goto es
+	}
+	*(*uint8)(unsafe.Add(a, uint32(dL))) = uint8(bl)
+	iM = iJ
+et:
+	hF = g
+	hG = iM + dL
+	hH = fu
+	goto w
+eo:
+	oT = *(*int32)(unsafe.Add(a, uint32(fv<<2)+uint32(_consts[10])))
+	if uint32(oT) < 128 {
+		goto E
+	}
+	goto ep
+eq:
+	iI = 32
+	goto er
+es:
+	fw = 0
+	iL = *(*int32)(unsafe.Add(a, _consts[0]))
+	if fw < iL {
+		goto eu
+	}
+	fx = fw
+ev:
+	dM = fw
+	fy = 10724288
+ew:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dM != fx {
+		goto ex
+	}
+	dN = fx
+ey:
+	dO = bl
+	dP = dN
+ez:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if 0 < dP {
+		goto eA
+	}
+	oX = *(*int32)(unsafe.Add(a, uint32(dN<<2)+uint32(_consts[1])))
+	oY = oX | dO
+	*(*uint8)(unsafe.Add(a, uint32(dL))) = uint8(oY)
+	iM = dN + 1
+	goto et
+eu:
+	fx = iL
+	goto ev
+eB:
+	dM = dM + 1
+	fy = fy + 4
+	goto ew
+ex:
+	oV = *(*int32)(unsafe.Add(a, uint32(fy)))
+	if oV < bl {
+		goto eB
+	}
+	dN = dM
+	goto ey
+eA:
+	oW = dO&63 | 128
+	*(*uint8)(unsafe.Add(a, uint32(dL+dP))) = uint8(oW)
+	dO = int32(uint32(dO) >> 6)
+	dP = dP - 1
+	goto ez
+d7:
+	iO = 128
+	if base.B2i32(n&iO == 0)|base.B2i32(uint32(iO) <= uint32(bl|dK)) != 0 {
+		goto i
+	}
+	goto R
+eC:
+	if iP != 0 {
+		goto eD
+	}
+	iS = -92
+eE:
+	*(*uint8)(unsafe.Add(a, uint32(b8))) = uint8(iS)
+	iT = -2
+	if uint32(iT) <= uint32(h) {
+		goto eF
+	}
+	iU = h
+eG:
+	iV = 1
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = dQ
+	av = C
+	aw = e
+	ax = k
+	ay = b8 + iV
+	ab = c
+	az = 0
+	aA = iU
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = iV
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+aq:
+	goto eC
+d4:
+	iQ = dQ + 3
+	iR = b8
+	goto d5
+eD:
+	iS = -91
+	goto eE
+eF:
+	iU = iT
+	goto eG
+dT:
+	iY = iX
+	goto dU
+dW:
+	pe = *(*int32)(unsafe.Add(a, uint32(c)+132))
+	*(*uint8)(unsafe.Add(a, uint32(pe))) = uint8(dS)
+	iZ = 0
+	*(*uint8)(unsafe.Add(a, uint32(cx))) = uint8(iZ)
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = dR
+	av = C
+	aw = e
+	ax = k
+	ay = cx + 1
+	ab = c
+	az = iZ
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+dX:
+	i1 = c + 68
+	fC = 0
+	i2 = *(*int32)(unsafe.Add(a, _consts[0]))
+	if fC < i2 {
+		goto eH
+	}
+	fD = fC
+eI:
+	dT = fC
+	fE = 10724288
+eJ:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dT != fD {
+		goto eK
+	}
+	dU = fD
+eL:
+	dV = fB
+	dW = dU
+eM:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if 0 < dW {
+		goto eN
+	}
+	ph = *(*int32)(unsafe.Add(a, uint32(dU<<2)+uint32(_consts[1])))
+	pi = ph | dV
+	*(*uint8)(unsafe.Add(a, uint32(i1))) = uint8(pi)
+	cy = dU + 1
+	goto dY
+eH:
+	fD = i2
+	goto eI
+eO:
+	dT = dT + 1
+	fE = fE + 4
+	goto eJ
+eK:
+	pf = *(*int32)(unsafe.Add(a, uint32(fE)))
+	if pf < fB {
+		goto eO
+	}
+	dU = dT
+	goto eL
+eN:
+	pg = dV&63 | 128
+	*(*uint8)(unsafe.Add(a, uint32(i1+dW))) = uint8(pg)
+	dV = int32(uint32(dV) >> 6)
+	dW = dW - 1
+	goto eM
+dZ:
+	i3 = dR + cy
+	i4 = cx
+	i5 = dS
+	goto d2
+d0:
+	base.MemoryCopy(m, cx, c+68, cy)
+	goto d1
+eP:
+	if bv == -2146238464 {
+		goto eQ
+	}
+	jk = -111
+eR:
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(jk)
+	fN = 0
+	*(*int32)(unsafe.Add(a, uint32(c)+28)) = fN
+	*(*int32)(unsafe.Add(a, uint32(c)+32)) = fN
+	if k == fN {
+		goto eS
+	}
+eT:
+	pN = int32(*(*uint8)(unsafe.Add(a, uint32(d)+3)))
+	pO = pN + 1
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(pO)
+	jq = int32(*(*uint16)(unsafe.Add(a, uint32(c)+28)))
+	d4 = 8
+	pP = jq<<(uint(d4)%32) | int32(uint32(jq)>>(uint(d4)%32))
+	*(*uint16)(unsafe.Add(a, uint32(d)+4)) = uint16(pP)
+	jr = int32(*(*uint16)(unsafe.Add(a, uint32(c)+32)))
+	pQ = jr<<(uint(d4)%32) | int32(uint32(jr)>>(uint(d4)%32))
+	*(*uint16)(unsafe.Add(a, uint32(d)+6)) = uint16(pQ)
+	cK = 5
+	cL = cl
+	goto h
+ao:
+	if bv == -2146172928 {
+		goto eU
+	}
+eV:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 115
+	hb = cl
+	goto x
+eW:
+	pt = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(dZ) < uint32(pt) {
+		goto eP
+	}
+	goto ao
+ap:
+	dZ = dZ + 1
+	cz = cz + 12
+	goto dP
+ar:
+	if jd != 0 {
+		goto ap
+	}
+	po = int32(*(*uint16)(unsafe.Add(a, uint32(cz+10))))
+	if po != 0 {
+		goto eW
+	}
+	if bv == -2146238464 {
+		goto eX
+	}
+	je = -111
+eY:
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(je)
+	fJ = cz + 4
+	pp = *(*int32)(unsafe.Add(a, uint32(fJ)))
+	pq = int32(uint32(pp) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+4)) = uint8(pq)
+	pr = *(*int32)(unsafe.Add(a, uint32(fJ)))
+	*(*uint8)(unsafe.Add(a, uint32(d)+5)) = uint8(pr)
+	jf = 3
+	jg = *(*int32)(unsafe.Add(a, uint32(fJ)))
+	ps = *(*int32)(unsafe.Add(a, uint32(e)+132))
+	if uint32(jg) <= uint32(ps) {
+		cK = jf
+		cL = cl
+		goto h
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+132)) = jg
+	cK = jf
+	cL = cl
+	goto h
+eZ:
+	jd = jc
+	goto ar
+dR:
+	jd = 0
+	goto ar
+dS:
+	if uint32(jb) < uint32(ja) {
+		goto e0
+	}
+	jc = -1
+e1:
+	goto eZ
+e0:
+	jc = 1
+	goto e1
+eX:
+	je = -109
+	goto eY
+e2:
+	pw = 147
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(pw)
+	if cY != 0 {
+		goto e3
+	}
+	fM = 65535
+e4:
+	*(*uint8)(unsafe.Add(a, uint32(d)+5)) = uint8(fM)
+	px = int32(uint32(fM) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+4)) = uint8(px)
+	cK = 3
+	cL = cl
+	goto h
+eU:
+	fK = 1
+	if uint32(b9) <= uint32(fK) {
+		goto e5
+	}
+	jh = b9
+e6:
+	d0 = cl + fK
+	fL = jh - 1
+	cY = 0
+e7:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if fL != 0 {
+		goto e8
+	}
+	pv = *(*int32)(unsafe.Add(a, uint32(e)+112))
+	if uint32(cY) <= uint32(pv) {
+		goto e2
+	}
+	goto eV
+e5:
+	jh = fK
+	goto e6
+e8:
+	pu = int32(*(*uint8)(unsafe.Add(a, uint32(d0+i9))))
+	ji = pu + cY*10 - 48
+	if !(65536 <= uint32(ji)) {
+		jj = 1
+		d0 = d0 + jj
+		fL = fL - jj
+		cY = ji
+		goto e7
+	}
+	*(*int32)(unsafe.Add(a, uint32(i))) = 161
+	hb = d0
+	goto x
+e3:
+	fM = cY
+	goto e4
+eQ:
+	jk = -109
+	goto eR
+eS:
+	py = *(*int32)(unsafe.Add(a, uint32(e)+36))
+	cZ = py
+	cA = 0
+e9:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	pz = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(pz) <= uint32(cA) {
+		goto as
+	}
+	m.StepsLeft = b - 1
+	pA = Fn2327(m, dY, cZ+2, b9)
+	a = m.M
+	b = m.StepsLeft
+	if pA == 0 {
+		goto fa
+	}
+fb:
+	pC = int32(*(*uint16)(unsafe.Add(a, uint32(e)+90)))
+	cZ = cZ + pC
+	cA = cA + 1
+	goto e9
+at:
+	if jp == 0 {
+		bg = c
+		goto b
+	}
+	goto eT
+fc:
+	*(*int32)(unsafe.Add(a, uint32(c+28))) = cA
+	d1 = 1
+	d2 = cZ
+fd:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	pF = *(*int32)(unsafe.Add(a, uint32(e)+136))
+	jl = 1
+	pG = int32(*(*uint8)(unsafe.Add(a, uint32(d2)+1)))
+	pH = int32(*(*uint8)(unsafe.Add(a, uint32(d2))))
+	d3 = pG | pH<<8
+	if 32 <= uint32(d3) {
+		goto fe
+	}
+	jm = jl << (uint(d3) % 32)
+ff:
+	*(*int32)(unsafe.Add(a, uint32(e)+136)) = pF | jm
+	pI = *(*int32)(unsafe.Add(a, uint32(e)+132))
+	if uint32(pI) < uint32(d3) {
+		goto fg
+	}
+fh:
+	pJ = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(pJ) <= uint32(d1+cA) {
+		goto au
+	}
+	pK = int32(*(*uint16)(unsafe.Add(a, uint32(e)+90)))
+	jn = d2 + pK
+	jo = jn + 2
+	m.StepsLeft = b - 1
+	pL = Fn2327(m, dY, jo, b9)
+	a = m.M
+	b = m.StepsLeft
+	if pL != 0 {
+		goto au
+	}
+	pM = int32(*(*uint8)(unsafe.Add(a, uint32(b9+jo))))
+	if pM == 0 {
+		d1 = d1 + 1
+		d2 = jn
+		goto fd
+	}
+au:
+	*(*int32)(unsafe.Add(a, uint32(c+32))) = d1
+	jp = 1
+	goto at
+as:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 153
+	pE = *(*int32)(unsafe.Add(a, uint32(e)+28))
+	*(*int32)(unsafe.Add(a, uint32(e)+84)) = dY - pE
+	jp = 0
+	goto at
+fi:
+	pD = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(cA) < uint32(pD) {
+		goto fc
+	}
+	goto as
+fa:
+	pB = int32(*(*uint8)(unsafe.Add(a, uint32(b9+cZ+2))))
+	if pB == 0 {
+		goto fi
+	}
+	goto fb
+fe:
+	jm = jl
+	goto ff
+fg:
+	*(*int32)(unsafe.Add(a, uint32(e)+132)) = d3
+	goto fh
+dM:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 115
+	*(*int32)(unsafe.Add(a, uint32(e)+84)) = js
+	bg = c
 	goto b
+dN:
+	*(*int32)(unsafe.Add(a, uint32(e)+132)) = c0
+	goto dO
+dJ:
+	if uint32(fO) < 10 {
+		eK = 150
+		goto m
+	}
+	if fO != 10 {
+		goto U
+	}
+	pY = *(*int32)(unsafe.Add(a, uint32(j)+12))
+	if uint32(pY) < 45 {
+		goto fj
+	}
+	jt = -107
+fk:
+	eK = jt
+	goto m
+fj:
+	jt = -106
+	goto fk
+dK:
+	ju = -106
+	goto dL
+an:
+	jx = 1
+	p8 = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	p9 = p8 + jx
+	*(*uint16)(unsafe.Add(a, uint32(e)+94)) = uint16(p9)
+	eI = 128
+	eJ = jx
+	goto n
+dB:
+	qj = int32(*(*uint16)(unsafe.Add(a, uint32(cC+8))))
+	if cB != qj {
+		d7 = d6
+		d8 = c2
+		goto q
+	}
+	qk = *(*int32)(unsafe.Add(a, uint32(cC)))
+	fS = d5
+	fT = qk
+	fU = cB
+fl:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if fU == 0 {
+		goto fm
+	}
+	jB = int32(*(*uint8)(unsafe.Add(a, uint32(fS))))
+	jC = int32(*(*uint8)(unsafe.Add(a, uint32(fT))))
+	if jB != jC {
+		goto fn
+	}
+	fV = 1
+	fS = fS + fV
+	fT = fT + fV
+	fU = fU - fV
+	goto fl
+q:
+	fR = fR + 1
+	cC = cC + 12
+	d6 = d7
+	c2 = d8
+	goto dA
+av:
+	if jE != 0 {
+		d7 = d6
+		d8 = c2
+		goto q
+	}
+	cm = *(*int32)(unsafe.Add(a, uint32(cC+4)))
+	if bv == -2145320960 {
+		gy = cm
+		kH = c1
+		goto aj
+	}
+	jF = int32(*(*uint16)(unsafe.Add(a, uint32(cC+10))))
+	ql = *(*int32)(unsafe.Add(a, uint32(e)+136))
+	jG = 1
+	if 32 <= uint32(cm) {
+		goto fo
+	}
+	jH = jG << (uint(cm) % 32)
+fp:
+	*(*int32)(unsafe.Add(a, uint32(e)+136)) = ql | jH
+	qm = *(*int32)(unsafe.Add(a, uint32(e)+132))
+	if uint32(cm) <= uint32(qm) {
+		d7 = jF
+		d8 = cm
+		goto q
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+132)) = cm
+	d7 = jF
+	d8 = cm
+	goto q
+fq:
+	jE = jD
+	goto av
+fm:
+	jE = 0
+	goto av
+fn:
+	if uint32(jC) < uint32(jB) {
+		goto fr
+	}
+	jD = -1
+fs:
+	goto fq
+fr:
+	jD = 1
+	goto fs
+fo:
+	jH = jG
+	goto fp
+dC:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 115
+	hb = c1
+	goto x
+dD:
+	qn = *(*int32)(unsafe.Add(a, uint32(e)+36))
+	c3 = qn
+	cD = 0
+ft:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	qo = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(qo) <= uint32(cD) {
+		goto aw
+	}
+	m.StepsLeft = b - 1
+	qp = Fn2327(m, d5, c3+2, cB)
+	a = m.M
+	b = m.StepsLeft
+	if qp == 0 {
+		goto fu
+	}
+fv:
+	qr = int32(*(*uint16)(unsafe.Add(a, uint32(e)+90)))
+	c3 = c3 + qr
+	cD = cD + 1
+	goto ft
+ax:
+	if jM == 0 {
+		bg = c
+		goto b
+	}
+	goto dE
+fw:
+	*(*int32)(unsafe.Add(a, uint32(c+28))) = cD
+	ea = 1
+	eb = c3
+fx:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	qu = *(*int32)(unsafe.Add(a, uint32(e)+136))
+	jI = 1
+	qv = int32(*(*uint8)(unsafe.Add(a, uint32(eb)+1)))
+	qw = int32(*(*uint8)(unsafe.Add(a, uint32(eb))))
+	ec = qv | qw<<8
+	if 32 <= uint32(ec) {
+		goto fy
+	}
+	jJ = jI << (uint(ec) % 32)
+fz:
+	*(*int32)(unsafe.Add(a, uint32(e)+136)) = qu | jJ
+	qx = *(*int32)(unsafe.Add(a, uint32(e)+132))
+	if uint32(qx) < uint32(ec) {
+		goto fA
+	}
+fB:
+	qy = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(qy) <= uint32(ea+cD) {
+		goto ay
+	}
+	qz = int32(*(*uint16)(unsafe.Add(a, uint32(e)+90)))
+	jK = eb + qz
+	jL = jK + 2
+	m.StepsLeft = b - 1
+	qA = Fn2327(m, d5, jL, cB)
+	a = m.M
+	b = m.StepsLeft
+	if qA != 0 {
+		goto ay
+	}
+	qB = int32(*(*uint8)(unsafe.Add(a, uint32(cB+jL))))
+	if qB == 0 {
+		ea = ea + 1
+		eb = jK
+		goto fx
+	}
+ay:
+	*(*int32)(unsafe.Add(a, uint32(c+32))) = ea
+	jM = 1
+	goto ax
+aw:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 153
+	qt = *(*int32)(unsafe.Add(a, uint32(e)+28))
+	*(*int32)(unsafe.Add(a, uint32(e)+84)) = d5 - qt
+	jM = 0
+	goto ax
+fC:
+	qs = int32(*(*uint16)(unsafe.Add(a, uint32(e)+88)))
+	if uint32(cD) < uint32(qs) {
+		goto fw
+	}
+	goto aw
+fu:
+	qq = int32(*(*uint8)(unsafe.Add(a, uint32(cB+c3+2))))
+	if qq == 0 {
+		goto fC
+	}
+	goto fv
+fy:
+	jJ = jI
+	goto fz
+fA:
+	*(*int32)(unsafe.Add(a, uint32(e)+132)) = ec
+	goto fB
+dF:
+	jN = 116
+	goto dG
+dH:
+	jQ = jP
+	goto dI
+dv:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 16
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g + jS + 9
+	av = C
+	aw = e
+	ax = k
+	ay = d
+	ab = c
+	az = 0
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = ai
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = p
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+dw:
+	ed = 125
+	goto dx
+dz:
+	jW = int32(*(*uint8)(unsafe.Add(a, uint32(c4))))
+	if jW != ed {
+		goto az
+	}
+	q6 = int32(*(*uint8)(unsafe.Add(a, uint32(c4)+1)))
+	if q6 != ed {
+		goto az
+	}
+	*(*uint8)(unsafe.Add(a, uint32(ef+10))) = uint8(ed)
+	jX = 2
+	jY = f1 - jX
+	jZ = c4 + jX
+fD:
+	ee = ee + 1
+	c4 = jZ
+	f1 = jY
+	goto dy
+az:
+	*(*uint8)(unsafe.Add(a, uint32(ef+10))) = uint8(jW)
+	jY = jV
+	jZ = c4 + 1
+	goto fD
+dl:
+	f2 = bh
+	f3 = ah
+	aa = be
+	ag = bf
+	goto dm
+al:
+	cE = 0
+	bD = ad
+	f4 = 1
+	goto am
+dn:
+	cE = 1
+	bD = bj
+	f4 = 0
+	goto am
+aA:
+	gm = 1
+	if cE|(base.B2i32(c5 != gm)|base.B2i32(ca != gm)) != gm {
+		bm = bT
+		bn = b0
+		bo = bd
+		bp = aa
+		bq = ag
+		br = bU
+		goto c
+	}
+	if gl != 139 {
+		goto aB
+	}
+	rm = int32(*(*uint8)(unsafe.Add(a, uint32(bd)+3)))
+	if rm != 149 {
+		goto aB
+	}
+	rn = int32(*(*uint8)(unsafe.Add(a, uint32(bd)+2)))
+	ro = int32(*(*uint8)(unsafe.Add(a, uint32(bd)+1)))
+	rp = int32(*(*uint8)(unsafe.Add(a, uint32(rn+(bd+ro<<8)))))
+	if rp != 120 {
+		bm = bT
+		bn = b0
+		bo = bd
+		bp = aa
+		bq = ag
+		br = bU
+		goto c
+	}
+aB:
+	bV = b0 - bd
+	if c5 == 65536 {
+		goto fE
+	}
+	kh = c5
+fF:
+	if uint32(gl) < 133 {
+		goto fG
+	}
+	cb = c5
+fH:
+	switch ca {
+	case 0:
+		goto fI
+	case 1:
+		ei = bT
+		ej = b0
+		ek = aa
+		el = ag
+		goto aC
+	default:
+	}
+	if k == 0 {
+		goto fJ
+	}
+	ru = *(*int32)(unsafe.Add(a, uint32(c)+136))
+	ox = base.I64_extend_i32_s(ru) * base.I64_extend_i32_s(ca-1)
+	if ox <= 4294967295 {
+		goto fK
+	}
+	km = 1
+fL:
+	if km != 0 {
+		goto aD
+	}
+	kn = *(*int32)(unsafe.Add(a, uint32(c)+32))
+	if uint32(2147483627-bT) < uint32(kn) {
+		goto aD
+	}
+	ei = bT + kn
+	ej = b0
+	ek = aa
+	el = ag
+aC:
+	if cb == 65536 {
+		goto fM
+	}
+	c6 = ei
+	em = ej
+	gt = 0
+	en = bd
+	kr = 0
+	gu = ek
+	gv = el
+	c7 = cb - ca
+fN:
+	if c7 == 65536 {
+		lA = c6
+		lB = em
+		lC = en
+		lD = kr
+		lE = gu
+		lF = gv
+		goto ae
+	}
+	if c7 != 0 {
+		goto fO
+	}
+	ks = 0
+fP:
+	if ks != 0 {
+		goto cK
+	}
+	rv = bD - 105
+	b1 = em
+	c8 = gt
+	eo = c7
+fQ:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if eo == 0 {
+		lu = c6
+		ey = b1
+		lv = c8
+		goto ag
+	}
+	*(*uint8)(unsafe.Add(a, uint32(b1))) = uint8(rv)
+	if eo == 1 {
+		goto fR
+	}
+	rw = 135
+	*(*uint8)(unsafe.Add(a, uint32(b1)+1)) = uint8(rw)
+	kt = b1 + 2
+	if c8 != 0 {
+		goto fS
+	}
+	gw = 0
+fT:
+	*(*uint8)(unsafe.Add(a, uint32(b1)+3)) = uint8(gw)
+	rx = int32(uint32(gw) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(b1)+2)) = uint8(rx)
+	ku = kt
+	gx = b1 + 4
+fU:
+	if bV != 0 {
+		goto fV
+	}
+fW:
+	b1 = gx + bV
+	c8 = ku
+	eo = eo - 1
+	goto fQ
+do:
+	bT = g
+	b0 = d
+	gl = bH
+	bd = f
+	ca = A
+	c5 = t
+	bU = p
+	goto aA
+F:
+	rj = int32(*(*uint8)(unsafe.Add(a, uint32(bI)+2)))
+	*(*uint8)(unsafe.Add(a, uint32(bI)+5)) = uint8(rj)
+	rk = int32(*(*uint16)(unsafe.Add(a, uint32(bI))))
+	*(*uint16)(unsafe.Add(a, uint32(bI)+3)) = uint16(rk)
+	gk = 6
+	*(*uint8)(unsafe.Add(a, uint32(bI)+2)) = uint8(gk)
+	kg = 135
+	*(*uint16)(unsafe.Add(a, uint32(bI))) = uint16(kg)
+	*(*uint8)(unsafe.Add(a, uint32(bI)+8)) = uint8(gk)
+	rl = 121
+	*(*uint16)(unsafe.Add(a, uint32(bI)+6)) = uint16(rl)
+	*(*int32)(unsafe.Add(a, uint32(c)+136)) = 9
+	bT = gg
+	b0 = gh + gk
+	gl = kg
+	bd = bI
+	ca = gi
+	c5 = gj
+	bU = -1
+	goto aA
+fX:
+	f8 = A - ra
+	if k == 0 {
+		goto fY
+	}
+	ow = base.I64_extend_i32_s(int32(3)) * base.I64_extend_i32_s(f8)
+	if ow <= 4294967295 {
+		goto fZ
+	}
+	kc = 1
+f0:
+	if kc != 0 {
+		goto ai
+	}
+	kd = *(*int32)(unsafe.Add(a, uint32(c)+32))
+	if uint32(2147483627-g) < uint32(kd) {
+		goto ai
+	}
+	gd = g + kd
+	ge = d
+	gf = f
+f1:
+	if t == A {
+		bK = gd
+		bL = ge
+		bM = gf
+		bN = aa
+		bO = ag
+		bP = p
+		goto e
+	}
+	ke = 65536
+	if t == ke {
+		goto f2
+	}
+	kf = t - A
+f3:
+	gg = gd
+	gh = ge
+	bI = gf
+	gi = bj
+	gj = kf
+	goto F
+dp:
+	if f5 != 7 {
+		goto aa
+	}
+	f6 = 1
+	j6 = base.B2i32(A != f6)
+	if j6|base.B2i32(t != f6)|cE != f6 {
+		bm = g
+		bn = d
+		bo = f
+		bp = aa
+		bq = ag
+		br = p
+		goto c
+	}
+	if A == 0 {
+		gg = g
+		gh = d
+		bI = f
+		gi = bj
+		gj = t
+		goto F
+	}
+	if base.B2i32(t != 65536)|j6 != 0 {
+		goto fX
+	}
+	gg = g
+	gh = d
+	bI = f
+	gi = 1
+	gj = 65536
+	goto F
+dq:
+	rb = bD + 98
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(rb)
+	bK = g
+	bL = d + 1
+	bM = f
+	bN = aa
+	bO = ag
+	bP = p
+	goto e
+dr:
+	rc = bD + 100
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(rc)
+	bK = g
+	bL = j9
+	bM = f
+	bN = aa
+	bO = ag
+	bP = p
+	goto e
+ds:
+	rd = bD + 102
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(rd)
+	bK = g
+	bL = j9
+	bM = f
+	bN = aa
+	bO = ag
+	bP = p
+	goto e
+dt:
+	f7 = t
+	goto du
+fY:
+	ka = 0
+	if ka < f8 {
+		goto f4
+	}
+	kb = ka
+f5:
+	f9 = d
+	gb = kb
+	gc = f
+	cF = f9
+	ga = gb
+	eg = gc
+f6:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if ga == 0 {
+		gd = g
+		ge = cF
+		gf = eg
+		goto f1
+	}
+	rh = int32(*(*uint8)(unsafe.Add(a, uint32(eg)+2)))
+	*(*uint8)(unsafe.Add(a, uint32(cF)+2)) = uint8(rh)
+	ri = int32(*(*uint16)(unsafe.Add(a, uint32(eg))))
+	*(*uint16)(unsafe.Add(a, uint32(cF))) = uint16(ri)
+	f9 = cF + 3
+	gb = ga - 1
+	gc = cF
+	cF = f9
+	ga = gb
+	eg = gc
+	goto f6
+f4:
+	kb = f8
+	goto f5
+fZ:
+	*(*uint32)(unsafe.Add(a, uint32(c+32))) = uint32(ow)
+	kc = 0
+	goto f0
+f2:
+	kf = ke
+	goto f3
+fE:
+	kh = ca + 1
+	goto fF
+fG:
+	cb = kh
+	goto fH
+fI:
+	if base.B2i32(cb != 65536)&base.B2i32(2 <= uint32(cb)) == 0 {
+		goto f7
+	}
+	kj = bd + 4
+	if bV != 0 {
+		goto f8
+	}
+f9:
+	kk = 0
+	*(*uint8)(unsafe.Add(a, uint32(bd)+3)) = uint8(kk)
+	rs = 135
+	*(*uint16)(unsafe.Add(a, uint32(bd)+1)) = uint16(rs)
+	rt = bD - 105
+	*(*uint8)(unsafe.Add(a, uint32(bd))) = uint8(rt)
+	gp = b0 + 4
+	gq = kj
+	gr = kk
+	kl = bd + 2
+ga:
+	if cb == 65536 {
+		lA = bT
+		lB = gp
+		lC = gq
+		lD = gr
+		lE = aa
+		lF = ag
+		goto ae
+	}
+	c6 = bT
+	em = gp
+	gt = kl
+	en = gq
+	kr = gr
+	gu = aa
+	gv = ag
+	c7 = cb - 1
+	goto fN
+f7:
+	gn = bd + 1
+	if bV != 0 {
+		goto gb
+	}
+gc:
+	ki = b0 + 1
+	if cb == 0 {
+		goto gd
+	}
+	rr = bD - 105
+	*(*uint8)(unsafe.Add(a, uint32(bd))) = uint8(rr)
+	gp = ki
+	gq = gn
+	gr = bd
+	kl = 0
+	goto ga
+gb:
+	base.MemoryCopy(m, gn, bd, bV)
+	goto gc
+gd:
+	rq = 167
+	*(*uint8)(unsafe.Add(a, uint32(bd))) = uint8(rq)
+	bm = bT
+	bn = ki
+	bo = gn
+	bp = aa
+	bq = ag
+	br = bU
+	goto c
+f8:
+	base.MemoryCopy(m, kj, bd, bV)
+	goto f9
+ge:
+	ko = aj & base.B2i32(4294967293 < uint32(aa))
+	if ko != 0 {
+		goto gf
+	}
+	kp = ag
+gg:
+	if ko != 0 {
+		goto gh
+	}
+	kq = aa
+gi:
+	ei = bT
+	ej = eh
+	ek = kq
+	el = kp
+	goto aC
+fJ:
+	eh = b0
+	gs = ca - 1
+gj:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if gs == 0 {
+		goto ge
+	}
+	if bV != 0 {
+		goto gk
+	}
+gl:
+	eh = eh + bV
+	gs = gs - 1
+	goto gj
+gk:
+	base.MemoryCopy(m, eh, bd, bV)
+	goto gl
+aD:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 120
+	bg = c
+	goto b
+fK:
+	*(*uint32)(unsafe.Add(a, uint32(c+32))) = uint32(ox)
+	km = 0
+	goto fL
+gf:
+	kp = f3
+	goto gg
+gh:
+	kq = f2
+	goto gi
+fM:
+	dc = ei
+	bJ = ej
+	dd = bd
+	gM = 0
+	de = ek
+	df = el
+	goto ac
+fO:
+	ks = k
+	goto fP
+fR:
+	ku = c8
+	gx = b1 + 1
+	goto fU
+fS:
+	gw = kt - c8
+	goto fT
+fV:
+	base.MemoryCopy(m, gx, en, bV)
+	goto fW
+dj:
+	kw = S + bi<<2
+	goto dk
+db:
+	kA = 114
+	goto dc
+dd:
+	kC = kB
+	goto de
+df:
+	kE = kD
+	goto dg
+dh:
+	kF = -2
+	goto di
+c9:
+	kJ = kI
+	goto da
+c0:
+	kN = kM
+	goto c1
+c2:
+	ep = kN
+	goto c3
+c4:
+	*(*int32)(unsafe.Add(a, uint32(c)+140)) = j + 4
+	kO = *(*int32)(unsafe.Add(a, uint32(j)+4))
+	kP = 16
+	kQ = int32(uint32(kO) >> (uint(kP) % 32))
+	if kQ|base.B2i32(bi != kP) == 0 {
+		goto gm
+	}
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(kO)
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(kQ)
+	kR = 16
+	if bi == kR {
+		goto gn
+	}
+	kS = 15
+gp:
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(kS)
+	cR = g
+	cS = d + 3
+	cT = gz
+	ct = ep
+	goto g
+gm:
+	rG = 13
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(rG)
+	cR = g
+	cS = d + 1
+	cT = gz
+	ct = ep
+	goto g
+gn:
+	kS = kR
+	goto gp
+c5:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 199
+	bg = c
+	goto b
+C:
+	rJ = *(*int32)(unsafe.Add(a, uint32(e)+168))
+	if rJ != 0 {
+		c9 = eq
+		goto p
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+168)) = 1
+	c9 = eq
+	goto p
+c6:
+	if base.B2i32(l&131072 == 0)|n&1024 != 0 {
+		eq = bi
+		goto C
+	}
+	if bi == 4 {
+		goto gq
+	}
+	kW = 170
+gr:
+	eq = kW
+	goto C
+c7:
+	kV = bi
+	goto c8
+gq:
+	kW = 169
+	goto gr
+cU:
+	rN = *(*int32)(unsafe.Add(a, uint32(gA<<2)+uint32(_consts[10])))
+	if uint32(rN) < 128 {
+		cO = co
+		dm = er
+		cP = l
+		cg = N
+		goto l
+	}
+	goto cV
+cW:
+	k0 = -2
+	goto cX
+cY:
+	k2 = k1
+	goto cZ
+cN:
+	gC = -1
+	goto cO
+aE:
+	ck = ac
+	hR = n
+	hS = B
+	hT = G
+	hU = i
+	hV = H
+	hW = I
+	hX = J
+	hY = K
+	hZ = L
+	fl = lk
+	h0 = C
+	fm = e
+	h1 = k
+	cu = ll & 65535
+	fn = j + 4
+	dE = c
+	bS = lr
+	h2 = lm
+	h3 = O
+	h4 = ln
+	h5 = lo
+	dF = U
+	h6 = lp
+	h7 = gC
+	h8 = lq
+	h9 = F
+	fo = W
+	fp = X
+	ia = R
+	ib = S
+	fq = Y
+	goto aP
+gs:
+	rX = 120
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(rX)
+	lj = d - w
+	*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(lj)
+	rY = int32(uint32(lj) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(rY)
+	*(*int32)(unsafe.Add(a, uint32(c)+16)) = d
+	rZ = int32(*(*uint16)(unsafe.Add(a, uint32(j))))
+	lk = g
+	ll = rZ
+	lm = d
+	ln = ex
+	lo = eu
+	lp = ev
+	lq = ew
+	lr = d + 3
+	goto aE
+cQ:
+	li = 3
+	rW = *(*int32)(unsafe.Add(a, uint32(B)))
+	lk = g + li
+	ll = lb
+	lm = w
+	ln = x
+	lo = u
+	lp = z
+	lq = v
+	lr = rW + H + li
+	goto aE
+cP:
+	rP = int32(*(*uint8)(unsafe.Add(a, uint32(w))))
+	if rP != 120 {
+		goto gt
+	}
+	if base.B2i32(h != u)|base.B2i32(o != v) != 0 {
+		goto gu
+	}
+	gD = x
+	es = z
+	et = u
+gv:
+	k6 = -2
+	k7 = -3
+	k8 = base.B2i32(uint32(k7) < uint32(et)) & base.B2i32(uint32(k7) < uint32(r)) & base.B2i32(uint32(h) < uint32(k6))
+	if k8 != 0 {
+		goto gw
+	}
+	gE = r
+gx:
+	if (gE^gD)&-3 != 0 {
+		eu = et
+		ev = es
+		ew = v
+		ex = k6
+		goto aF
+	}
+	if k8 != 0 {
+		goto gy
+	}
+	k9 = s
+gz:
+	if es != k9 {
+		goto gA
+	}
+	la = gE | gD
+gB:
+	eu = et
+	ev = es
+	ew = v
+	ex = la
+aF:
+	rQ = int32(*(*uint16)(unsafe.Add(a, uint32(j)+2)))
+	if rQ<<16 == -2147418112 {
+		goto gs
+	}
+	gF = d - w
+	da = w
+gC:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	rR = int32(*(*uint8)(unsafe.Add(a, uint32(da)+2)))
+	rS = int32(*(*uint8)(unsafe.Add(a, uint32(da)+1)))
+	gG = 8
+	rT = gF<<(uint(gG)%32) | int32(uint32(gF&65280)>>(uint(gG)%32))
+	*(*uint16)(unsafe.Add(a, uint32(da)+1)) = uint16(rT)
+	gH = rR | rS<<(uint(gG)%32)
+	if gH != 0 {
+		gF = gH
+		da = da - gH
+		goto gC
+	}
+	lc = eu
+	ld = ex
+	le = ev
+	lf = ew
+	goto cR
+gt:
+	eu = h
+	ev = s
+	ew = o
+	ex = r
+	goto aF
+gu:
+	k3 = base.B2i32(uint32(u) < 4294967294) & base.B2i32(4294967293 < uint32(x))
+	if k3 != 0 {
+		goto gD
+	}
+	k4 = x
+gE:
+	if k3 != 0 {
+		goto gF
+	}
+	k5 = z
+gG:
+	gD = k4
+	es = k5
+	et = -2
+	goto gv
+gD:
+	k4 = u
+	goto gE
+gF:
+	k5 = v
+	goto gG
+gw:
+	gE = h
+	goto gx
+gy:
+	k9 = o
+	goto gz
+gA:
+	la = -2
+	goto gB
+cT:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 120
+	fe = gB
+	ff = c
+	goto r
+cL:
+	*(*uint32)(unsafe.Add(a, uint32(c+32))) = uint32(oy)
+	ls = 0
+	goto cM
+cJ:
+	ez = cp + (db + gJ)
+	r1 = int32(*(*uint8)(unsafe.Add(a, uint32(ez)+2)))
+	r2 = int32(*(*uint8)(unsafe.Add(a, uint32(ez)+1)))
+	gK = gI - db
+	*(*uint8)(unsafe.Add(a, uint32(cp+2))) = uint8(gK)
+	lw = 8
+	lx = int32(uint32(gK) >> (uint(lw) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(cp+1))) = uint8(lx)
+	r3 = 121
+	*(*uint8)(unsafe.Add(a, uint32(cp))) = uint8(r3)
+	*(*uint8)(unsafe.Add(a, uint32(ez)+2)) = uint8(gK)
+	*(*uint8)(unsafe.Add(a, uint32(ez)+1)) = uint8(lx)
+	ly = r1 | r2<<(uint(lw)%32)
+	if ly != 0 {
+		goto gH
+	}
+	lz = 0
+gI:
+	gL = 3
+	cp = cp + gL
+	db = lz
+	gI = gI + gL
+	gJ = gJ - gL
+	goto cI
+gH:
+	lz = db - ly
+	goto gI
+ad:
+	if k != 0 {
+		cG = dg
+		goto G
+	}
+	if bU < 0 {
+		goto gJ
+	}
+	if dg != 139 {
+		cG = dg
+		goto G
+	}
+	r7 = int32(*(*uint8)(unsafe.Add(a, uint32(bE)+2)))
+	r8 = int32(*(*uint8)(unsafe.Add(a, uint32(bE)+1)))
+	r9 = int32(*(*uint8)(unsafe.Add(a, uint32(r7+(bE+r8<<8)))))
+	if r9 == 120 {
+		cG = 139
+		goto G
+	}
+	gO = 144
+gK:
+	*(*uint8)(unsafe.Add(a, uint32(bE))) = uint8(gO)
+	cG = gO
+G:
+	if cE != 0 {
+		goto gL
+	}
+	se = bD + 122
+	*(*uint8)(unsafe.Add(a, uint32(eA))) = uint8(se)
+	bm = dc
+	bn = bJ
+	bo = dd
+	bp = de
+	bq = df
+	br = bU
+	goto c
+cH:
+	lI = 135
+	*(*uint8)(unsafe.Add(a, uint32(bE))) = uint8(lI)
+	dg = lI
+	goto ad
+gJ:
+	gO = dg + 5
+	goto gK
+gL:
+	lJ = cG & 255
+	if base.B2i32(lJ != 144)&base.B2i32(lJ != 139) == 0 {
+		goto gM
+	}
+	sb = cG + 1
+	*(*uint8)(unsafe.Add(a, uint32(bE))) = uint8(sb)
+	sc = 124
+	*(*uint8)(unsafe.Add(a, uint32(eA))) = uint8(sc)
+	gQ = bJ
+gN:
+	if gM != 0 {
+		goto gO
+	}
+gP:
+	if 2 <= uint32(ca) {
+		eB = dc
+		ce = gQ
+		eC = dd
+		eD = de
+		eE = df
+		eF = bU
+		goto X
+	}
+	bm = dc
+	bn = gQ
+	bo = dd
+	bp = de
+	bq = df
+	br = bU
+	goto c
+gM:
+	lK = 0 - lH
+	lL = 3 - lK
+	if lL != 0 {
+		goto gQ
+	}
+gR:
+	if cG&255 == 139 {
+		goto gS
+	}
+	lM = -115
+gT:
+	*(*uint8)(unsafe.Add(a, uint32(bE))) = uint8(lM)
+	lN = 6
+	gP = lN - lK
+	*(*uint8)(unsafe.Add(a, uint32(bJ)+5)) = uint8(gP)
+	lO = int32(uint32(gP) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(bJ)+4)) = uint8(lO)
+	sa = 124
+	*(*uint8)(unsafe.Add(a, uint32(bJ)+3)) = uint8(sa)
+	*(*uint8)(unsafe.Add(a, uint32(bE)+2)) = uint8(gP)
+	*(*uint8)(unsafe.Add(a, uint32(bE)+1)) = uint8(lO)
+	gQ = bJ + lN
+	goto gN
+gQ:
+	base.MemoryCopy(m, bE+3, bE, lL)
+	goto gR
+gS:
+	lM = -120
+	goto gT
+gO:
+	sd = 153
+	*(*uint8)(unsafe.Add(a, uint32(gM))) = uint8(sd)
+	goto gP
+gU:
+	lV = 1
+	if base.B2i32(t == lV)&base.B2i32(A == lV) != 0 {
+		bm = g
+		bn = d
+		bo = f
+		bp = aa
+		bq = ag
+		br = p
+		goto c
+	}
+	lW = 255
+	lX = 52
+	lY = 0
+	if 1 < uint32((bH-15)&lW) {
+		bF = lY
+		cH = lW
+		cI = lX
+		cc = -1
+		b2 = aa
+		b3 = ag
+		goto o
+	}
+	sh = int32(*(*uint8)(unsafe.Add(a, uint32(f)+2)))
+	si = int32(*(*uint8)(unsafe.Add(a, uint32(f)+1)))
+	bF = lY
+	cH = sh
+	cI = lX
+	cc = si
+	b2 = aa
+	b3 = ag
+	goto o
+cy:
+	if bH == 163 {
+		bm = g
+		bn = d
+		bo = f
+		bp = aa
+		bq = ag
+		br = p
+		goto c
+	}
+	if uint32(bH) < 23 {
+		goto gU
+	}
+	*(*int32)(unsafe.Add(a, uint32(i))) = 110
+	bg = c
+	goto b
+cz:
+	lS = gT
+	dh = 0
+gV:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if base.I32_extend8_s(lS) <= -65 {
+		goto gW
+	}
+	gU = 1 - dh
+	if gU != 0 {
+		goto gX
+	}
+gY:
+	bF = gU
+	cH = 255
+	cI = gS
+	cc = gR
+	b2 = aa
+	b3 = ag
+	goto o
+gW:
+	sf = int32(*(*uint8)(unsafe.Add(a, uint32(d+dh-2))))
+	lS = sf
+	dh = dh - 1
+	goto gV
+gX:
+	base.MemoryCopy(m, c+68, d+dh-1, gU)
+	goto gY
+cA:
+	lZ = 1
+	ma = f + lZ
+	if t != lZ {
+		goto gZ
+	}
+	sk = cd + 37
+	*(*uint8)(unsafe.Add(a, uint32(f))) = uint8(sk)
+	bt = ma
+	goto f
+g0:
+	*(*uint8)(unsafe.Add(a, uint32(f)+2)) = uint8(t)
+	sl = int32(uint32(t) >> 8)
+	*(*uint8)(unsafe.Add(a, uint32(f)+1)) = uint8(sl)
+	sm = cd + 39
+	*(*uint8)(unsafe.Add(a, uint32(f))) = uint8(sm)
+	bt = f + 3
+	goto f
+gZ:
+	if t != 65536 {
+		goto g0
+	}
+	sj = cd + 33
+	*(*uint8)(unsafe.Add(a, uint32(f))) = uint8(sj)
+	bt = ma
+	goto f
+cB:
+	if t == 1 {
+		bm = g
+		bn = d
+		bo = f
+		bp = b2
+		bq = b3
+		br = p
+		goto c
+	}
+	if t != 65536 {
+		mb = t - 1
+		*(*uint8)(unsafe.Add(a, uint32(d)+2)) = uint8(mb)
+		so = cd + 39
+		*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(so)
+		sp = int32(uint32(mb) >> 8)
+		*(*uint8)(unsafe.Add(a, uint32(d)+1)) = uint8(sp)
+		bt = d + 3
+		goto f
+	}
+	sn = cd + 35
+	*(*uint8)(unsafe.Add(a, uint32(f))) = uint8(sn)
+	bt = f + 1
+	goto f
+cC:
+	if bF != 0 {
+		goto g1
+	}
+g2:
+	bW = bF + gV
+	goto ab
+g1:
+	base.MemoryCopy(m, gV, c+68, bF)
+	goto g2
+cD:
+	ss = cd + 33
+	*(*uint8)(unsafe.Add(a, uint32(bW))) = uint8(ss)
+	bt = bW + 1
+	goto f
+cE:
+	st = cd + 37
+	*(*uint8)(unsafe.Add(a, uint32(bW))) = uint8(st)
+	bt = bW + 1
+	goto f
+cF:
+	if bF != 0 {
+		goto g3
+	}
+g4:
+	bK = g
+	bL = bF + bt
+	bM = f
+	bN = b2
+	bO = b3
+	bP = p
+	goto e
+g3:
+	base.MemoryCopy(m, bt, c+68, bF)
+	goto g4
+cG:
+	bK = g
+	bL = bt + 1
+	bM = f
+	bN = b2
+	bO = b3
+	bP = p
+	goto e
+cv:
+	sA = int32(*(*uint8)(unsafe.Add(a, uint32(b4)+2)))
+	sB = int32(*(*uint8)(unsafe.Add(a, uint32(b4)+1)))
+	dj = sA + (b4 + sB<<8)
+	goto B
+cu:
+	dj = b4 + 33
+	goto B
+Y:
+	sy = int32(*(*uint8)(unsafe.Add(a, uint32(cJ)+uint32(_consts[11]))))
+	di = b4 + sy
+	*(*int32)(unsafe.Add(a, uint32(c)+132)) = di
+	if q == 0 {
+		b5 = di
+		goto A
+	}
+	mg = int32(*(*uint8)(unsafe.Add(a, uint32(di-1))))
+	if uint32(mg) < 192 {
+		b5 = di
+		goto A
+	}
+	sz = int32(*(*uint8)(unsafe.Add(a, uint32(mg&63)+uint32(_consts[12]))))
+	dj = di + sz
+	goto B
+cs:
+	md = base.B2i32(uint32(mc) <= 25)
+	goto ct
+cw:
+	mf = me
+	goto cx
+Z:
+	if eG != 0 {
+		goto g5
+	}
+g6:
+	sC = 133
+	*(*uint8)(unsafe.Add(a, uint32(b5))) = uint8(sC)
+	sD = 121
+	*(*uint8)(unsafe.Add(a, uint32(ce)+3)) = uint8(sD)
+	eH = eG + 3
+	*(*uint8)(unsafe.Add(a, uint32(ce)+5)) = uint8(eH)
+	gX = 8
+	sE = int32(uint32(eH) >> (uint(gX) % 32))
+	*(*uint8)(unsafe.Add(a, uint32(ce)+4)) = uint8(sE)
+	sF = *(*int32)(unsafe.Add(a, uint32(c)+132))
+	sG = eH<<(uint(gX)%32) | int32(uint32(eH&65280)>>(uint(gX)%32))
+	*(*uint16)(unsafe.Add(a, uint32(sF)+1)) = uint16(sG)
+	bm = eB
+	bn = ce + 6
+	bo = eC
+	bp = eD
+	bq = eE
+	br = eF
+	goto c
+g5:
+	base.MemoryCopy(m, b5+3, b5, eG)
+	goto g6
+cq:
+	ml = gY
+	goto cr
+cn:
+	mB = *(*int32)(unsafe.Add(a, uint32(c)+132))
+	if ha != 0 {
+		goto g7
+	}
+	mO = *(*int32)(unsafe.Add(a, uint32(c)+80))
+	mP = -2
+	s4 = *(*int32)(unsafe.Add(a, uint32(c)+76))
+	mQ = g9 & base.B2i32(uint32(mO) < uint32(mP)) & base.B2i32(uint32(s4) < uint32(mP))
+	if mQ != 0 {
+		goto g8
+	}
+	mR = r
+g9:
+	s5 = *(*int32)(unsafe.Add(a, uint32(c)+88))
+	if mQ != 0 {
+		goto ha
+	}
+	mS = s
+hb:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = mB
+	ab = c
+	az = cM
+	aA = h
+	aB = f
+	aC = h
+	aD = o
+	aE = l
+	aF = o
+	aG = mR
+	aH = r
+	aI = mS
+	aJ = cf
+	aK = D
+	aL = T
+	aM = s
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = 0
+	aW = cq
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+hc:
+	sW = 149
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(sW)
+	if k != 0 {
+		mT = dk
+		goto co
+	}
+	sX = *(*int32)(unsafe.Add(a, uint32(c)+132))
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = sX
+	ab = c
+	az = dk
+	aA = h
+	aB = f
+	aC = bh
+	aD = o
+	aE = l
+	aF = ah
+	aG = r
+	aH = be
+	aI = s
+	aJ = cf
+	aK = D
+	aL = T
+	aM = bf
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = aj
+	aW = cq
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+ci:
+	sQ = int32(*(*uint16)(unsafe.Add(a, uint32(e)+94)))
+	sR = sQ - 1
+	*(*uint16)(unsafe.Add(a, uint32(e)+94)) = uint16(sR)
+	cM = dk
+	goto y
+ck:
+	if eM == 0 {
+		goto hc
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+84)) = cf
+	*(*int32)(unsafe.Add(a, uint32(i))) = 154
+	bg = c
+	goto b
+cl:
+	*(*int32)(unsafe.Add(a, uint32(e)+84)) = cf
+	*(*int32)(unsafe.Add(a, uint32(i))) = 127
+	bg = c
+	goto b
+cm:
+	mA = -2
+	*(*int32)(unsafe.Add(a, uint32(c)+76)) = mA
+	*(*int32)(unsafe.Add(a, uint32(c)+80)) = mA
+	cM = dk
+	goto y
+g7:
+	cN = *(*int32)(unsafe.Add(a, uint32(c)+76))
+	mC = -1
+	if base.B2i32(cN == mC)|base.B2i32(h != mC) == 0 {
+		goto hd
+	}
+	mE = 0
+	mF = *(*int32)(unsafe.Add(a, uint32(c)+80))
+	if base.B2i32(uint32(mF) < 4294967294)|base.B2i32(4294967293 < uint32(cN)) == mE {
+		goto he
+	}
+	mH = mF
+hf:
+	dl = mH
+	mI = o
+	mJ = h
+	mK = mE
+	mL = h
+hg:
+	s2 = base.B2i32(uint32(dl) < 4294967294)
+	if uint32(dl) < 4294967294 {
+		goto hh
+	}
+	mM = r
+hi:
+	s3 = *(*int32)(unsafe.Add(a, uint32(c)+88))
+	if uint32(dl) < 4294967294 {
+		goto hj
+	}
+	mN = s
+hk:
+	ak = ac
+	al = n
+	am = B
+	an = G
+	ao = i
+	ap = H
+	aq = I
+	ar = J
+	as = K
+	at = L
+	au = g
+	av = C
+	aw = e
+	ax = k
+	ay = mB
+	ab = c
+	az = cM
+	aA = mJ
+	aB = f
+	aC = mL
+	aD = mI
+	aE = l
+	aF = o
+	aG = mM
+	aH = r
+	aI = mN
+	aJ = cf
+	aK = D
+	aL = T
+	aM = s
+	aN = w
+	aO = q
+	aP = N
+	aQ = O
+	aR = x
+	aS = u
+	aT = Z
+	aU = y
+	aV = mK
+	aW = cq
+	aX = U
+	aY = z
+	aZ = V
+	a0 = E
+	a1 = v
+	a2 = F
+	a3 = ad
+	a4 = ae
+	a5 = P
+	a6 = Q
+	a7 = af
+	a8 = W
+	a9 = X
+	ba = R
+	bb = S
+	bc = Y
+	goto a
+hd:
+	sY = *(*int32)(unsafe.Add(a, uint32(c)+84))
+	sZ = base.B2i32(uint32(cN) < 4294967294)
+	if uint32(cN) < 4294967294 {
+		goto hl
+	}
+	mD = o
+hm:
+	s0 = *(*int32)(unsafe.Add(a, uint32(c)+80))
+	dl = s0
+	mI = mD
+	mJ = cN
+	mK = sZ
+	mL = -2
+	goto hg
+hl:
+	mD = sY
+	goto hm
+he:
+	s1 = *(*int32)(unsafe.Add(a, uint32(c)+84))
+	*(*int32)(unsafe.Add(a, uint32(c)+88)) = s1
+	mG = cN | sM
+	*(*int32)(unsafe.Add(a, uint32(c)+80)) = mG
+	mH = mG
+	goto hf
+hh:
+	mM = dl
+	goto hi
+hj:
+	mN = s3
+	goto hk
+g8:
+	mR = mO
+	goto g9
+ha:
+	mS = s5
+	goto hb
+cp:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 120
+	bg = c
+	goto b
+cg:
+	mW = N
+	goto ch
+b9:
+	he = mY
+	goto ca
+hn:
+	eN = eN + 1
+	hf = hf + 4
+	goto cb
+cc:
+	ta = *(*int32)(unsafe.Add(a, uint32(hf)))
+	if ta < cO {
+		goto hn
+	}
+	eO = eN
+	goto cd
+cf:
+	tb = eP&63 | 128
+	*(*uint8)(unsafe.Add(a, uint32(mX+eQ))) = uint8(tb)
+	eP = int32(uint32(eP) >> 6)
+	eQ = eQ - 1
+	goto ce
+ho:
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = bG
+	eS = fd - bG + eS
+	m0 = bw
+	m1 = bx
+	m2 = 1
+	m3 = by
+	m4 = bz
+	m5 = bA
+	goto bX
+d:
+	fd = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	uu = base.B2i32(uint32(fd) <= uint32(bG))
+	if uint32(fd) <= uint32(bG) {
+		goto hp
+	}
+	ok = 1
+hq:
+	if base.B2i32(k == 0)|uu != 0 {
+		cr = bw
+		b6 = bx
+		bX = fd
+		hg = ok
+		bu = by
+		bs = bz
+		bk = bA
+		goto bY
+	}
+	goto ho
+aG:
+	bw = oj
+	bx = b6 + 8
+	by = hh
+	bz = oh
+	bA = oi
+	goto d
+aH:
+	oh = bs
+	oi = nf
+	oj = 1
+	goto aG
+H:
+	bw = b7
+	bx = bQ
+	by = 1
+	bz = bs
+	bA = bk
+	goto d
+bZ:
+	if bY != -2147155968 {
+		goto hr
+	}
+	t1 = *(*int32)(unsafe.Add(a, uint32(b6)+8))
+	ci = t1
+	cs = b6 + 8
+hs:
+	switch ci - 10 {
+	case 0, 3:
+		goto ht
+	default:
+	}
+hu:
+	t3 = *(*int32)(unsafe.Add(a, uint32(cs)+4))
+	if t3|65536 == -2145452032 {
+		goto hv
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+152)) = ci
+	*(*int32)(unsafe.Add(a, uint32(e)+148)) = ci
+	m.StepsLeft = b - 1
+	t7 = Fn2369(m, c+96, c+92, l, n, e, ci, ci)
+	a = m.M
+	b = m.StepsLeft
+	bw = t7 + cr
+	bx = cs
+	by = bu
+	bz = bs
+	bA = bk
+	goto d
+hr:
+	hh = base.B2i32(bY == -2145583104)
+	m6 = 0
+	if base.B2i32(hh == m6)&base.B2i32(bY != -2145648640) == m6 {
+		goto hw
+	}
+	if 0 <= bY {
+		ci = bY
+		cs = bQ
+		goto hs
+	}
+	if bY&-65536 != -2145910784 {
+		goto hx
+	}
+	b7 = cr + 1
+	nn = bY & 65535
+	switch nn - 6 {
+	case 0:
+		goto hy
+	case 1:
+		goto hz
+	case 2:
+		goto hA
+	case 3:
+		goto hB
+	case 4:
+		goto hC
+	case 5:
+		goto hD
+	default:
+		bw = b7
+		bx = bQ
+		by = bu
+		bz = bs
+		bA = bk
+		goto d
+	case 9, 10:
+		goto hE
+	case 12:
+		goto hF
+	case 13:
+		goto hG
+	case 14:
+		goto hH
+	case 15:
+		goto hI
+	}
+hw:
+	hi = *(*int32)(unsafe.Add(a, uint32(b6)+8))
+	if 3 <= hi {
+		goto hJ
+	}
+	m7 = 0
+hK:
+	if l&8 != 0 {
+		goto hL
+	}
+	dn = hi
+hM:
+	if base.B2i32(n&2048 == eR)&int32(uint32(l)>>17) != 0 {
+		goto hN
+	}
+	nf = bk
+hO:
+	hj = dn * 12
+	tf = *(*int32)(unsafe.Add(a, uint32(hj)+uint32(_consts[13])))
+	eT = y + tf
+	uB = *(*int64)(unsafe.Add(a, uint32(eT)+24))
+	*(*int64)(unsafe.Add(a, uint32(c)+56)) = uB
+	uC = *(*int64)(unsafe.Add(a, uint32(eT)+16))
+	*(*int64)(unsafe.Add(a, uint32(c)+48)) = uC
+	uD = *(*int64)(unsafe.Add(a, uint32(eT)+8))
+	*(*int64)(unsafe.Add(a, uint32(c)+40)) = uD
+	uE = *(*int64)(unsafe.Add(a, uint32(eT)))
+	*(*int64)(unsafe.Add(a, uint32(c)+32)) = uE
+	hk = *(*int32)(unsafe.Add(a, uint32(hj)+uint32(_consts[14])))
+	ng = *(*int32)(unsafe.Add(a, uint32(hj)+uint32(_consts[15])))
+	if ng < 0 {
+		goto I
+	}
+	nh = ng + y
+	if hk < 0 {
+		goto hP
+	}
+	dp = 0
+hQ:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dp == 32 {
+		goto I
+	}
+	nj = c + 32 + dp
+	tj = int32(*(*uint8)(unsafe.Add(a, uint32(nj))))
+	tk = int32(*(*uint8)(unsafe.Add(a, uint32(dp+nh))))
+	tl = tj | tk
+	*(*uint8)(unsafe.Add(a, uint32(nj))) = uint8(tl)
+	dp = dp + 1
+	goto hQ
+hJ:
+	m7 = hi
+	goto hK
+hL:
+	dn = m7
+	goto hM
+hN:
+	if uint32(dn-8) <= 2 {
+		goto hR
+	}
+	if q != 0 {
+		goto hS
+	}
+	ne = 0
+hT:
+	nf = ne | bk
+	goto hO
+hR:
+	m8 = 1
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = bX + m8
+	if bY == -2145583104 {
+		goto hU
+	}
+	m9 = 3
+hV:
+	*(*uint8)(unsafe.Add(a, uint32(bX))) = uint8(m9)
+	na = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = na + 1
+	if dn == 9 {
+		goto hW
+	}
+	nb = 16
+hX:
+	if dn == 8 {
+		goto hY
+	}
+	nc = nb
+hZ:
+	*(*uint8)(unsafe.Add(a, uint32(na))) = uint8(nc)
+	nd = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = nd + 1
+	te = 0
+	*(*uint8)(unsafe.Add(a, uint32(nd))) = uint8(te)
+	oh = m8
+	oi = bk
+	oj = cr
+	goto aG
+hU:
+	m9 = 4
+	goto hV
+hW:
+	nb = 15
+	goto hX
+hY:
+	nc = 14
+	goto hZ
+hS:
+	ne = hh
+	goto hT
+I:
+	nk = hk >> 31
+	switch nk ^ -1 + (hk ^ nk) {
+	case 0:
+		goto h0
+	case 1:
+		goto h1
+	default:
+	}
+aI:
+	if bY != -2145583104 {
+		goto h2
+	}
+	dr = 0
+h3:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dr == 32 {
+		goto aH
+	}
+	nm = c + 96 + dr
+	tt = int32(*(*uint8)(unsafe.Add(a, uint32(nm))))
+	tu = int32(*(*uint8)(unsafe.Add(a, uint32(c+32+dr))))
+	tv = tt | (tu ^ -1)
+	*(*uint8)(unsafe.Add(a, uint32(nm))) = uint8(tv)
+	dr = dr + 1
+	goto h3
+hP:
+	do = 0
+h4:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if do == 32 {
+		goto I
+	}
+	ni = c + 32 + do
+	tg = int32(*(*uint8)(unsafe.Add(a, uint32(ni))))
+	th = int32(*(*uint8)(unsafe.Add(a, uint32(do+nh))))
+	ti = tg & (th ^ -1)
+	*(*uint8)(unsafe.Add(a, uint32(ni))) = uint8(ti)
+	do = do + 1
+	goto h4
+h1:
+	to = int32(*(*uint8)(unsafe.Add(a, uint32(c)+43)))
+	tp = to & 127
+	*(*uint8)(unsafe.Add(a, uint32(c)+43)) = uint8(tp)
+	goto aI
+h0:
+	tm = int32(*(*uint8)(unsafe.Add(a, uint32(c)+33)))
+	tn = tm & 195
+	*(*uint8)(unsafe.Add(a, uint32(c)+33)) = uint8(tn)
+	goto aI
+h2:
+	dq = 0
+h5:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dq == 32 {
+		goto aH
+	}
+	nl = c + 96 + dq
+	tq = int32(*(*uint8)(unsafe.Add(a, uint32(nl))))
+	tr = int32(*(*uint8)(unsafe.Add(a, uint32(c+32+dq))))
+	ts = tq | tr
+	*(*uint8)(unsafe.Add(a, uint32(nl))) = uint8(ts)
+	dq = dq + 1
+	goto h5
+hx:
+	*(*int32)(unsafe.Add(a, uint32(i))) = 189
+	bg = c
+	goto b
+hE:
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = bX + 1
+	nU = *(*int32)(unsafe.Add(a, uint32(b6)+8))
+	if nn == 16 {
+		goto h6
+	}
+	nV = 4
+h7:
+	*(*uint8)(unsafe.Add(a, uint32(bX))) = uint8(nV)
+	nW = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	hr = 1
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = nW + hr
+	t0 = int32(uint32(nU) >> 16)
+	*(*uint8)(unsafe.Add(a, uint32(nW))) = uint8(t0)
+	nX = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = nX + hr
+	*(*uint8)(unsafe.Add(a, uint32(nX))) = uint8(nU)
+	bw = cr
+	bx = b6 + 8
+	by = bu
+	bz = hr
+	bA = bk
+	goto d
+hH:
+	nL = c + 96
+	nM = c + 92
+	tX = 10724160
+	nN = *(*int32)(unsafe.Add(a, _consts[16]))
+	if nN != 0 {
+		goto h8
+	}
+h9:
+	if ch&524288 != 0 {
+		goto ia
+	}
+	nO = -1
+ib:
+	hp = tX
+ic:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	nP = *(*int32)(unsafe.Add(a, uint32(hp)))
+	if nP != -1 {
+		goto id
+	}
+	bw = b7
+	bx = bQ
+	by = bu
+	bz = bs
+	bA = bk
+	goto d
+hI:
+	eX = 10724160
+ie:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	ho = *(*int32)(unsafe.Add(a, uint32(eX)))
+	if ho != -1 {
+		goto ig
+	}
+	bw = b7
+	bx = bQ
+	by = bu
+	bz = bs
+	bA = bk
+	goto d
+hF:
+	ny = c + 96
+	nz = c + 92
+	tR = 10724080
+	nA = *(*int32)(unsafe.Add(a, _consts[17]))
+	if nA != 0 {
+		goto ih
+	}
+ii:
+	if ch&524288 != 0 {
+		goto ij
+	}
+	nB = -1
+ik:
+	hm = tR
+il:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	nC = *(*int32)(unsafe.Add(a, uint32(hm)))
+	if nC != -1 {
+		goto im
+	}
+	bw = b7
+	bx = bQ
+	by = bu
+	bz = bs
+	bA = bk
+	goto d
+hG:
+	eU = 10724080
+in:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	hl = *(*int32)(unsafe.Add(a, uint32(eU)))
+	if hl != -1 {
+		goto io
+	}
+	bw = b7
+	bx = bQ
+	by = bu
+	bz = bs
+	bA = bk
+	goto d
+hA:
+	dx = 0
+ip:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dx == 32 {
+		goto H
+	}
+	nt = c + 96 + dx
+	tL = int32(*(*uint8)(unsafe.Add(a, uint32(nt))))
+	tM = int32(*(*uint8)(unsafe.Add(a, uint32(dx+y))))
+	tN = tL | (tM ^ -1)
+	*(*uint8)(unsafe.Add(a, uint32(nt))) = uint8(tN)
+	dx = dx + 1
+	goto ip
+hB:
+	dw = 0
+iq:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dw == 32 {
+		bw = b7
+		bx = bQ
+		by = bu
+		bz = bs
+		bA = bk
+		goto d
+	}
+	ns = c + 96 + dw
+	tI = int32(*(*uint8)(unsafe.Add(a, uint32(ns))))
+	tJ = int32(*(*uint8)(unsafe.Add(a, uint32(dw+y))))
+	tK = tI | tJ
+	*(*uint8)(unsafe.Add(a, uint32(ns))) = uint8(tK)
+	dw = dw + 1
+	goto iq
+hC:
+	dv = 0
+ir:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dv == 32 {
+		goto H
+	}
+	nr = c + 96 + dv
+	tF = int32(*(*uint8)(unsafe.Add(a, uint32(nr))))
+	tG = int32(*(*uint8)(unsafe.Add(a, uint32(dv+Q))))
+	tH = tF | (tG ^ -1)
+	*(*uint8)(unsafe.Add(a, uint32(nr))) = uint8(tH)
+	dv = dv + 1
+	goto ir
+hD:
+	du = 0
+is:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if du == 32 {
+		bw = b7
+		bx = bQ
+		by = bu
+		bz = bs
+		bA = bk
+		goto d
+	}
+	nq = c + 96 + du
+	tC = int32(*(*uint8)(unsafe.Add(a, uint32(nq))))
+	tD = int32(*(*uint8)(unsafe.Add(a, uint32(du+Q))))
+	tE = tC | tD
+	*(*uint8)(unsafe.Add(a, uint32(nq))) = uint8(tE)
+	du = du + 1
+	goto is
+hy:
+	dt = 0
+it:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if dt == 32 {
+		goto H
+	}
+	np = c + 96 + dt
+	tz = int32(*(*uint8)(unsafe.Add(a, uint32(np))))
+	tA = int32(*(*uint8)(unsafe.Add(a, uint32(dt+P))))
+	tB = tz | (tA ^ -1)
+	*(*uint8)(unsafe.Add(a, uint32(np))) = uint8(tB)
+	dt = dt + 1
+	goto it
+hz:
+	ds = 0
+iu:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if ds == 32 {
+		bw = b7
+		bx = bQ
+		by = bu
+		bz = bs
+		bA = bk
+		goto d
+	}
+	no = c + 96 + ds
+	tw = int32(*(*uint8)(unsafe.Add(a, uint32(no))))
+	tx = int32(*(*uint8)(unsafe.Add(a, uint32(ds+P))))
+	ty = tw | tx
+	*(*uint8)(unsafe.Add(a, uint32(no))) = uint8(ty)
+	ds = ds + 1
+	goto iu
+io:
+	nu = hl
+	nv = eU
+iv:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	nw = nu + 1
+	eV = nv + 4
+	tO = *(*int32)(unsafe.Add(a, uint32(eV)))
+	if nw == tO {
+		nu = nw
+		nv = eV
+		goto iv
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+148)) = hl
+	nx = *(*int32)(unsafe.Add(a, uint32(eV-4)))
+	*(*int32)(unsafe.Add(a, uint32(e)+152)) = nx
+	tP = *(*int32)(unsafe.Add(a, uint32(eU)))
+	m.StepsLeft = b - 1
+	tQ = Fn2369(m, c+96, c+92, ch, n, e, tP, nx)
+	a = m.M
+	b = m.StepsLeft
+	eU = eV
+	goto in
+ih:
+	m.StepsLeft = b - 1
+	tS = Fn2364(m, ny, nz, ch, n, e, 0, nA-1)
+	a = m.M
+	b = m.StepsLeft
+	goto ii
+ij:
+	nB = 1114111
+	goto ik
+im:
+	nD = hm
+	nE = nC
+iw:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	nF = nE + 1
+	hn = nD + 4
+	eW = *(*int32)(unsafe.Add(a, uint32(hn)))
+	if nF == eW {
+		nD = hn
+		nE = eW
+		goto iw
+	}
+	if eW == -1 {
+		goto ix
+	}
+	nG = eW - 1
+iy:
+	m.StepsLeft = b - 1
+	tT = Fn2364(m, ny, nz, ch, n, e, nF, nG)
+	a = m.M
+	b = m.StepsLeft
+	hm = hn
+	goto il
+ix:
+	nG = nB
+	goto iy
+ig:
+	nH = ho
+	nI = eX
+iz:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	nJ = nH + 1
+	eY = nI + 4
+	tU = *(*int32)(unsafe.Add(a, uint32(eY)))
+	if nJ == tU {
+		nH = nJ
+		nI = eY
+		goto iz
+	}
+	*(*int32)(unsafe.Add(a, uint32(e)+148)) = ho
+	nK = *(*int32)(unsafe.Add(a, uint32(eY-4)))
+	*(*int32)(unsafe.Add(a, uint32(e)+152)) = nK
+	tV = *(*int32)(unsafe.Add(a, uint32(eX)))
+	m.StepsLeft = b - 1
+	tW = Fn2369(m, c+96, c+92, ch, n, e, tV, nK)
+	a = m.M
+	b = m.StepsLeft
+	eX = eY
+	goto ie
+h8:
+	m.StepsLeft = b - 1
+	tY = Fn2364(m, nL, nM, ch, n, e, 0, nN-1)
+	a = m.M
+	b = m.StepsLeft
+	goto h9
+ia:
+	nO = 1114111
+	goto ib
+id:
+	nQ = hp
+	nR = nP
+iA:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	nS = nR + 1
+	hq = nQ + 4
+	eZ = *(*int32)(unsafe.Add(a, uint32(hq)))
+	if nS == eZ {
+		nQ = hq
+		nR = eZ
+		goto iA
+	}
+	if eZ == -1 {
+		goto iB
+	}
+	nT = eZ - 1
+iC:
+	m.StepsLeft = b - 1
+	tZ = Fn2364(m, nL, nM, ch, n, e, nS, nT)
+	a = m.M
+	b = m.StepsLeft
+	hp = hq
+	goto ic
+iB:
+	nT = nO
+	goto iC
+h6:
+	nV = 3
+	goto h7
+ht:
+	t2 = *(*int32)(unsafe.Add(a, uint32(e)+108))
+	*(*int32)(unsafe.Add(a, uint32(e)+108)) = t2 | 2048
+	goto hu
+hv:
+	nY = *(*int32)(unsafe.Add(a, uint32(cs)+8))
+	if nY != -2147155968 {
+		goto iD
+	}
+	t4 = *(*int32)(unsafe.Add(a, uint32(cs)+12))
+	e0 = t4
+	nZ = cs + 12
+iE:
+	switch e0 - 10 {
+	case 0, 3:
+		goto iF
+	default:
+	}
+iG:
+	*(*int32)(unsafe.Add(a, uint32(e)+152)) = e0
+	*(*int32)(unsafe.Add(a, uint32(e)+148)) = ci
+	m.StepsLeft = b - 1
+	t6 = Fn2369(m, c+96, c+92, l, n, e, ci, e0)
+	a = m.M
+	b = m.StepsLeft
+	bw = t6 + cr
+	bx = nZ
+	by = bu
+	bz = bs
+	bA = bk
+	goto d
+iD:
+	e0 = nY
+	nZ = cs + 8
+	goto iE
+iF:
+	t5 = *(*int32)(unsafe.Add(a, uint32(e)+108))
+	*(*int32)(unsafe.Add(a, uint32(e)+108)) = t5 | 2048
+	goto iG
+b0:
+	hs = n0
+	goto b1
+J:
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = fb + 1
+	un = 0
+	*(*uint8)(unsafe.Add(a, uint32(fb))) = uint8(un)
+	ob = base.B2i32(bv == -2146566144)
+	if bs != 0 {
+		goto iH
+	}
+	hA = ob
+iI:
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(hA)
+	uo = 112
+	*(*uint8)(unsafe.Add(a, uint32(d))) = uint8(uo)
+	if 0 < cr {
+		goto iJ
+	}
+	us = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	hB = us
+iK:
+	of = hB - f
+	og = 8
+	ut = of<<(uint(og)%32) | int32(uint32(of&65280)>>(uint(og)%32))
+	*(*uint16)(unsafe.Add(a, uint32(f)+1)) = uint16(ut)
+	hF = eS
+	hG = hB
+	hH = hs
+	goto w
+aJ:
+	n6 = 256
+	n7 = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	ht = 0
+	n8 = *(*int32)(unsafe.Add(a, _consts[0]))
+	if ht < n8 {
+		goto iL
+	}
+	hu = ht
+iM:
+	e3 = ht
+	hv = 10724288
+iN:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if e3 != hu {
+		goto iO
+	}
+	e4 = hu
+iP:
+	e5 = n6
+	e6 = e4
+iQ:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if 0 < e6 {
+		goto iR
+	}
+	uf = *(*int32)(unsafe.Add(a, uint32(e4<<2)+uint32(_consts[1])))
+	ug = uf | e5
+	*(*uint8)(unsafe.Add(a, uint32(n7))) = uint8(ug)
+	uh = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	hw = e4 + 1 + uh
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = hw
+	n9 = 1114111
+	hx = 0
+	oa = *(*int32)(unsafe.Add(a, _consts[0]))
+	if hx < oa {
+		goto iS
+	}
+	hy = hx
+iT:
+	e7 = hx
+	hz = 10724288
+iU:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if e7 != hy {
+		goto iV
+	}
+	e8 = hy
+iW:
+	e9 = n9
+	fa = e8
+iX:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if 0 < fa {
+		goto iY
+	}
+	uk = *(*int32)(unsafe.Add(a, uint32(e8<<2)+uint32(_consts[1])))
+	ul = uk | e9
+	*(*uint8)(unsafe.Add(a, uint32(hw))) = uint8(ul)
+	um = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	fb = e8 + 1 + um
+	goto J
+b2:
+	n1 = mZ | bs
+	goto b3
+b4:
+	if bk == 0 {
+		goto iZ
+	}
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = bX + 1
+	t9 = 2
+	*(*uint8)(unsafe.Add(a, uint32(bX))) = uint8(t9)
+	if q != 0 {
+		goto aJ
+	}
+	ua = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	fb = ua
+	goto J
+iZ:
+	n3 = 0
+	if mZ|base.B2i32(q == n3)|(base.B2i32(bu == n3)|base.B2i32(bv == -2146566144)) != 0 {
+		fb = bX
+		goto J
+	}
+	*(*int32)(unsafe.Add(a, uint32(c)+92)) = bX + 1
+	t8 = 2
+	*(*uint8)(unsafe.Add(a, uint32(bX))) = uint8(t8)
+	goto aJ
+b5:
+	n4 = 110
+	goto b6
+b7:
+	e1 = d + 1
+	if bv != -2146566144 {
+		goto i0
+	}
+	e2 = 0
+i1:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if e2 != 32 {
+		n5 = c + 96 + e2
+		ub = int32(*(*uint8)(unsafe.Add(a, uint32(n5))))
+		uc = ub ^ -1
+		*(*uint8)(unsafe.Add(a, uint32(n5))) = uint8(uc)
+		e2 = e2 + 1
+		goto i1
+	}
+i0:
+	uF = *(*int64)(unsafe.Add(a, uint32(c)+120))
+	*(*int64)(unsafe.Add(a, uint32(e1)+24)) = uF
+	uG = *(*int64)(unsafe.Add(a, uint32(c)+112))
+	*(*int64)(unsafe.Add(a, uint32(e1)+16)) = uG
+	uH = *(*int64)(unsafe.Add(a, uint32(c)+104))
+	*(*int64)(unsafe.Add(a, uint32(e1)+8)) = uH
+	uI = *(*int64)(unsafe.Add(a, uint32(c)+96))
+	*(*int64)(unsafe.Add(a, uint32(e1))) = uI
+	goto b8
+iL:
+	hu = n8
+	goto iM
+i2:
+	e3 = e3 + 1
+	hv = hv + 4
+	goto iN
+iO:
+	ud = *(*int32)(unsafe.Add(a, uint32(hv)))
+	if ud < n6 {
+		goto i2
+	}
+	e4 = e3
+	goto iP
+iR:
+	ue = e5&63 | 128
+	*(*uint8)(unsafe.Add(a, uint32(n7+e6))) = uint8(ue)
+	e5 = int32(uint32(e5) >> 6)
+	e6 = e6 - 1
+	goto iQ
+iS:
+	hy = oa
+	goto iT
+i3:
+	e7 = e7 + 1
+	hz = hz + 4
+	goto iU
+iV:
+	ui = *(*int32)(unsafe.Add(a, uint32(hz)))
+	if ui < n9 {
+		goto i3
+	}
+	e8 = e7
+	goto iW
+iY:
+	uj = e9&63 | 128
+	*(*uint8)(unsafe.Add(a, uint32(hw+fa))) = uint8(uj)
+	e9 = int32(uint32(e9) >> 6)
+	fa = fa - 1
+	goto iX
+iH:
+	hA = ob | 4
+	goto iI
+iJ:
+	up = hA | 2
+	*(*uint8)(unsafe.Add(a, uint32(d)+3)) = uint8(up)
+	oc = *(*int32)(unsafe.Add(a, uint32(c)+92))
+	od = oc - bG
+	if od != 0 {
+		goto i4
+	}
+i5:
+	if base.B2i32(bv != -2146566144)|bs != 0 {
+		goto aK
+	}
+	fc = 0
+i6:
+	b--
+	if b < 0 {
+		b = base.StepsOut(m, b)
+	}
+	if fc == 32 {
+		goto aK
+	}
+	oe = c + 96 + fc
+	uq = int32(*(*uint8)(unsafe.Add(a, uint32(oe))))
+	ur = uq ^ -1
+	*(*uint8)(unsafe.Add(a, uint32(oe))) = uint8(ur)
+	fc = fc + 1
+	goto i6
+i4:
+	base.MemoryCopy(m, d+36, bG, od)
+	goto i5
+aK:
+	uJ = *(*int64)(unsafe.Add(a, uint32(c)+120))
+	*(*int64)(unsafe.Add(a, uint32(bG)+24)) = uJ
+	uK = *(*int64)(unsafe.Add(a, uint32(c)+112))
+	*(*int64)(unsafe.Add(a, uint32(bG)+16)) = uK
+	uL = *(*int64)(unsafe.Add(a, uint32(c)+104))
+	*(*int64)(unsafe.Add(a, uint32(bG)+8)) = uL
+	uM = *(*int64)(unsafe.Add(a, uint32(c)+96))
+	*(*int64)(unsafe.Add(a, uint32(bG))) = uM
+	hB = oc + 32
+	goto iK
+hp:
+	ok = hg
+	goto hq
+bK:
+	ol = 30
+	goto bL
+bM:
+	base.MemoryCopy(m, om, c+68, cQ)
+	goto bN
+bO:
+	uv = *(*int32)(unsafe.Add(a, uint32(e)+108))
+	*(*int32)(unsafe.Add(a, uint32(e)+108)) = uv | 2048
+	goto bP
+bQ:
+	hE = -2
+	if on == 0 {
+		goto i7
+	}
+	if cQ == 1 {
+		goto i8
+	}
+	uw = int32(*(*uint8)(unsafe.Add(a, uint32(hD-1))))
+	ux = *(*int32)(unsafe.Add(a, uint32(e)+160))
+	dy = uw
+	dz = cg
+	dA = hE
+	dB = hC
+	dC = ah
+	dD = ux
+	goto k
+i7:
+	oo = -2
+	dy = s
+	dz = oo
+	dA = hE
+	dB = o
+	dC = ah
+	dD = oo
+	goto k
+i8:
+	dy = s
+	dz = cg
+	dA = hE
+	dB = hC
+	dC = ah
+	dD = r
+	goto k
+bR:
+	dy = s
+	dz = h
+	dA = h
+	dB = o
+	dC = o
+	dD = r
+	goto k
+bS:
+	op = cg
+	goto bT
+bU:
+	oq = cP
+	goto bV
 }

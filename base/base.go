@@ -642,7 +642,12 @@ func F32_gt(x, y float32) int32 {
 	}
 	return 0
 }
-
+func F32_le(x, y float32) int32 {
+	if x <= y {
+		return 1
+	}
+	return 0
+}
 func F32_ge(x, y float32) int32 {
 	if x >= y {
 		return 1
