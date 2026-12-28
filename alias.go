@@ -1,0 +1,540 @@
+package wasm2go
+
+import (
+	base "github.com/syumai/phpwasm2go/base"
+	_ "unsafe"
+)
+
+//go:linkname Fn35 github.com/syumai/phpwasm2go/p127.Fn35
+func Fn35(*base.Module)
+
+//go:linkname Fn42 github.com/syumai/phpwasm2go/p35.Fn42
+func Fn42(*base.Module, int32)
+
+//go:linkname Fn52 github.com/syumai/phpwasm2go/p138.Fn52
+func Fn52(*base.Module, int32) int32
+
+//go:linkname Fn53 github.com/syumai/phpwasm2go/p113.Fn53
+func Fn53(*base.Module, int32, int32) int64
+
+//go:linkname Fn65 github.com/syumai/phpwasm2go/p68.Fn65
+func Fn65(*base.Module, int32, int32) int64
+
+//go:linkname Fn66 github.com/syumai/phpwasm2go/p92.Fn66
+func Fn66(*base.Module, int32, int32) int64
+
+//go:linkname Fn67 github.com/syumai/phpwasm2go/p124.Fn67
+func Fn67(*base.Module, int32, int32) int64
+
+//go:linkname Fn69 github.com/syumai/phpwasm2go/p31.Fn69
+func Fn69(*base.Module) int32
+
+//go:linkname Fn70 github.com/syumai/phpwasm2go/p33.Fn70
+func Fn70(*base.Module)
+
+//go:linkname InitElemSeg_0_0 github.com/syumai/phpwasm2go/p0.InitElemSeg_0_0
+func InitElemSeg_0_0(m *base.Module)
+
+//go:linkname InitElemSeg_100_0 github.com/syumai/phpwasm2go/p100.InitElemSeg_100_0
+func InitElemSeg_100_0(m *base.Module)
+
+//go:linkname InitElemSeg_101_0 github.com/syumai/phpwasm2go/p101.InitElemSeg_101_0
+func InitElemSeg_101_0(m *base.Module)
+
+//go:linkname InitElemSeg_102_0 github.com/syumai/phpwasm2go/p102.InitElemSeg_102_0
+func InitElemSeg_102_0(m *base.Module)
+
+//go:linkname InitElemSeg_103_0 github.com/syumai/phpwasm2go/p103.InitElemSeg_103_0
+func InitElemSeg_103_0(m *base.Module)
+
+//go:linkname InitElemSeg_104_0 github.com/syumai/phpwasm2go/p104.InitElemSeg_104_0
+func InitElemSeg_104_0(m *base.Module)
+
+//go:linkname InitElemSeg_105_0 github.com/syumai/phpwasm2go/p105.InitElemSeg_105_0
+func InitElemSeg_105_0(m *base.Module)
+
+//go:linkname InitElemSeg_106_0 github.com/syumai/phpwasm2go/p106.InitElemSeg_106_0
+func InitElemSeg_106_0(m *base.Module)
+
+//go:linkname InitElemSeg_107_0 github.com/syumai/phpwasm2go/p107.InitElemSeg_107_0
+func InitElemSeg_107_0(m *base.Module)
+
+//go:linkname InitElemSeg_108_0 github.com/syumai/phpwasm2go/p108.InitElemSeg_108_0
+func InitElemSeg_108_0(m *base.Module)
+
+//go:linkname InitElemSeg_109_0 github.com/syumai/phpwasm2go/p109.InitElemSeg_109_0
+func InitElemSeg_109_0(m *base.Module)
+
+//go:linkname InitElemSeg_110_0 github.com/syumai/phpwasm2go/p110.InitElemSeg_110_0
+func InitElemSeg_110_0(m *base.Module)
+
+//go:linkname InitElemSeg_111_0 github.com/syumai/phpwasm2go/p111.InitElemSeg_111_0
+func InitElemSeg_111_0(m *base.Module)
+
+//go:linkname InitElemSeg_112_0 github.com/syumai/phpwasm2go/p112.InitElemSeg_112_0
+func InitElemSeg_112_0(m *base.Module)
+
+//go:linkname InitElemSeg_113_0 github.com/syumai/phpwasm2go/p113.InitElemSeg_113_0
+func InitElemSeg_113_0(m *base.Module)
+
+//go:linkname InitElemSeg_114_0 github.com/syumai/phpwasm2go/p114.InitElemSeg_114_0
+func InitElemSeg_114_0(m *base.Module)
+
+//go:linkname InitElemSeg_115_0 github.com/syumai/phpwasm2go/p115.InitElemSeg_115_0
+func InitElemSeg_115_0(m *base.Module)
+
+//go:linkname InitElemSeg_116_0 github.com/syumai/phpwasm2go/p116.InitElemSeg_116_0
+func InitElemSeg_116_0(m *base.Module)
+
+//go:linkname InitElemSeg_117_0 github.com/syumai/phpwasm2go/p117.InitElemSeg_117_0
+func InitElemSeg_117_0(m *base.Module)
+
+//go:linkname InitElemSeg_118_0 github.com/syumai/phpwasm2go/p118.InitElemSeg_118_0
+func InitElemSeg_118_0(m *base.Module)
+
+//go:linkname InitElemSeg_119_0 github.com/syumai/phpwasm2go/p119.InitElemSeg_119_0
+func InitElemSeg_119_0(m *base.Module)
+
+//go:linkname InitElemSeg_11_0 github.com/syumai/phpwasm2go/p11.InitElemSeg_11_0
+func InitElemSeg_11_0(m *base.Module)
+
+//go:linkname InitElemSeg_120_0 github.com/syumai/phpwasm2go/p120.InitElemSeg_120_0
+func InitElemSeg_120_0(m *base.Module)
+
+//go:linkname InitElemSeg_121_0 github.com/syumai/phpwasm2go/p121.InitElemSeg_121_0
+func InitElemSeg_121_0(m *base.Module)
+
+//go:linkname InitElemSeg_122_0 github.com/syumai/phpwasm2go/p122.InitElemSeg_122_0
+func InitElemSeg_122_0(m *base.Module)
+
+//go:linkname InitElemSeg_123_0 github.com/syumai/phpwasm2go/p123.InitElemSeg_123_0
+func InitElemSeg_123_0(m *base.Module)
+
+//go:linkname InitElemSeg_124_0 github.com/syumai/phpwasm2go/p124.InitElemSeg_124_0
+func InitElemSeg_124_0(m *base.Module)
+
+//go:linkname InitElemSeg_125_0 github.com/syumai/phpwasm2go/p125.InitElemSeg_125_0
+func InitElemSeg_125_0(m *base.Module)
+
+//go:linkname InitElemSeg_126_0 github.com/syumai/phpwasm2go/p126.InitElemSeg_126_0
+func InitElemSeg_126_0(m *base.Module)
+
+//go:linkname InitElemSeg_127_0 github.com/syumai/phpwasm2go/p127.InitElemSeg_127_0
+func InitElemSeg_127_0(m *base.Module)
+
+//go:linkname InitElemSeg_128_0 github.com/syumai/phpwasm2go/p128.InitElemSeg_128_0
+func InitElemSeg_128_0(m *base.Module)
+
+//go:linkname InitElemSeg_129_0 github.com/syumai/phpwasm2go/p129.InitElemSeg_129_0
+func InitElemSeg_129_0(m *base.Module)
+
+//go:linkname InitElemSeg_12_0 github.com/syumai/phpwasm2go/p12.InitElemSeg_12_0
+func InitElemSeg_12_0(m *base.Module)
+
+//go:linkname InitElemSeg_130_0 github.com/syumai/phpwasm2go/p130.InitElemSeg_130_0
+func InitElemSeg_130_0(m *base.Module)
+
+//go:linkname InitElemSeg_130_1 github.com/syumai/phpwasm2go/p130.InitElemSeg_130_1
+func InitElemSeg_130_1(m *base.Module)
+
+//go:linkname InitElemSeg_131_0 github.com/syumai/phpwasm2go/p131.InitElemSeg_131_0
+func InitElemSeg_131_0(m *base.Module)
+
+//go:linkname InitElemSeg_131_1 github.com/syumai/phpwasm2go/p131.InitElemSeg_131_1
+func InitElemSeg_131_1(m *base.Module)
+
+//go:linkname InitElemSeg_132_0 github.com/syumai/phpwasm2go/p132.InitElemSeg_132_0
+func InitElemSeg_132_0(m *base.Module)
+
+//go:linkname InitElemSeg_132_1 github.com/syumai/phpwasm2go/p132.InitElemSeg_132_1
+func InitElemSeg_132_1(m *base.Module)
+
+//go:linkname InitElemSeg_133_0 github.com/syumai/phpwasm2go/p133.InitElemSeg_133_0
+func InitElemSeg_133_0(m *base.Module)
+
+//go:linkname InitElemSeg_133_1 github.com/syumai/phpwasm2go/p133.InitElemSeg_133_1
+func InitElemSeg_133_1(m *base.Module)
+
+//go:linkname InitElemSeg_134_0 github.com/syumai/phpwasm2go/p134.InitElemSeg_134_0
+func InitElemSeg_134_0(m *base.Module)
+
+//go:linkname InitElemSeg_134_1 github.com/syumai/phpwasm2go/p134.InitElemSeg_134_1
+func InitElemSeg_134_1(m *base.Module)
+
+//go:linkname InitElemSeg_135_0 github.com/syumai/phpwasm2go/p135.InitElemSeg_135_0
+func InitElemSeg_135_0(m *base.Module)
+
+//go:linkname InitElemSeg_135_1 github.com/syumai/phpwasm2go/p135.InitElemSeg_135_1
+func InitElemSeg_135_1(m *base.Module)
+
+//go:linkname InitElemSeg_135_2 github.com/syumai/phpwasm2go/p135.InitElemSeg_135_2
+func InitElemSeg_135_2(m *base.Module)
+
+//go:linkname InitElemSeg_136_0 github.com/syumai/phpwasm2go/p136.InitElemSeg_136_0
+func InitElemSeg_136_0(m *base.Module)
+
+//go:linkname InitElemSeg_136_1 github.com/syumai/phpwasm2go/p136.InitElemSeg_136_1
+func InitElemSeg_136_1(m *base.Module)
+
+//go:linkname InitElemSeg_136_2 github.com/syumai/phpwasm2go/p136.InitElemSeg_136_2
+func InitElemSeg_136_2(m *base.Module)
+
+//go:linkname InitElemSeg_136_3 github.com/syumai/phpwasm2go/p136.InitElemSeg_136_3
+func InitElemSeg_136_3(m *base.Module)
+
+//go:linkname InitElemSeg_137_0 github.com/syumai/phpwasm2go/p137.InitElemSeg_137_0
+func InitElemSeg_137_0(m *base.Module)
+
+//go:linkname InitElemSeg_137_1 github.com/syumai/phpwasm2go/p137.InitElemSeg_137_1
+func InitElemSeg_137_1(m *base.Module)
+
+//go:linkname InitElemSeg_137_2 github.com/syumai/phpwasm2go/p137.InitElemSeg_137_2
+func InitElemSeg_137_2(m *base.Module)
+
+//go:linkname InitElemSeg_137_3 github.com/syumai/phpwasm2go/p137.InitElemSeg_137_3
+func InitElemSeg_137_3(m *base.Module)
+
+//go:linkname InitElemSeg_137_4 github.com/syumai/phpwasm2go/p137.InitElemSeg_137_4
+func InitElemSeg_137_4(m *base.Module)
+
+//go:linkname InitElemSeg_137_5 github.com/syumai/phpwasm2go/p137.InitElemSeg_137_5
+func InitElemSeg_137_5(m *base.Module)
+
+//go:linkname InitElemSeg_138_0 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_0
+func InitElemSeg_138_0(m *base.Module)
+
+//go:linkname InitElemSeg_138_1 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_1
+func InitElemSeg_138_1(m *base.Module)
+
+//go:linkname InitElemSeg_138_10 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_10
+func InitElemSeg_138_10(m *base.Module)
+
+//go:linkname InitElemSeg_138_11 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_11
+func InitElemSeg_138_11(m *base.Module)
+
+//go:linkname InitElemSeg_138_12 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_12
+func InitElemSeg_138_12(m *base.Module)
+
+//go:linkname InitElemSeg_138_13 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_13
+func InitElemSeg_138_13(m *base.Module)
+
+//go:linkname InitElemSeg_138_14 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_14
+func InitElemSeg_138_14(m *base.Module)
+
+//go:linkname InitElemSeg_138_15 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_15
+func InitElemSeg_138_15(m *base.Module)
+
+//go:linkname InitElemSeg_138_16 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_16
+func InitElemSeg_138_16(m *base.Module)
+
+//go:linkname InitElemSeg_138_17 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_17
+func InitElemSeg_138_17(m *base.Module)
+
+//go:linkname InitElemSeg_138_2 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_2
+func InitElemSeg_138_2(m *base.Module)
+
+//go:linkname InitElemSeg_138_3 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_3
+func InitElemSeg_138_3(m *base.Module)
+
+//go:linkname InitElemSeg_138_4 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_4
+func InitElemSeg_138_4(m *base.Module)
+
+//go:linkname InitElemSeg_138_5 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_5
+func InitElemSeg_138_5(m *base.Module)
+
+//go:linkname InitElemSeg_138_6 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_6
+func InitElemSeg_138_6(m *base.Module)
+
+//go:linkname InitElemSeg_138_7 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_7
+func InitElemSeg_138_7(m *base.Module)
+
+//go:linkname InitElemSeg_138_8 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_8
+func InitElemSeg_138_8(m *base.Module)
+
+//go:linkname InitElemSeg_138_9 github.com/syumai/phpwasm2go/p138.InitElemSeg_138_9
+func InitElemSeg_138_9(m *base.Module)
+
+//go:linkname InitElemSeg_139_0 github.com/syumai/phpwasm2go/p139.InitElemSeg_139_0
+func InitElemSeg_139_0(m *base.Module)
+
+//go:linkname InitElemSeg_139_1 github.com/syumai/phpwasm2go/p139.InitElemSeg_139_1
+func InitElemSeg_139_1(m *base.Module)
+
+//go:linkname InitElemSeg_139_2 github.com/syumai/phpwasm2go/p139.InitElemSeg_139_2
+func InitElemSeg_139_2(m *base.Module)
+
+//go:linkname InitElemSeg_139_3 github.com/syumai/phpwasm2go/p139.InitElemSeg_139_3
+func InitElemSeg_139_3(m *base.Module)
+
+//go:linkname InitElemSeg_139_4 github.com/syumai/phpwasm2go/p139.InitElemSeg_139_4
+func InitElemSeg_139_4(m *base.Module)
+
+//go:linkname InitElemSeg_13_0 github.com/syumai/phpwasm2go/p13.InitElemSeg_13_0
+func InitElemSeg_13_0(m *base.Module)
+
+//go:linkname InitElemSeg_14_0 github.com/syumai/phpwasm2go/p14.InitElemSeg_14_0
+func InitElemSeg_14_0(m *base.Module)
+
+//go:linkname InitElemSeg_15_0 github.com/syumai/phpwasm2go/p15.InitElemSeg_15_0
+func InitElemSeg_15_0(m *base.Module)
+
+//go:linkname InitElemSeg_16_0 github.com/syumai/phpwasm2go/p16.InitElemSeg_16_0
+func InitElemSeg_16_0(m *base.Module)
+
+//go:linkname InitElemSeg_17_0 github.com/syumai/phpwasm2go/p17.InitElemSeg_17_0
+func InitElemSeg_17_0(m *base.Module)
+
+//go:linkname InitElemSeg_19_0 github.com/syumai/phpwasm2go/p19.InitElemSeg_19_0
+func InitElemSeg_19_0(m *base.Module)
+
+//go:linkname InitElemSeg_20_0 github.com/syumai/phpwasm2go/p20.InitElemSeg_20_0
+func InitElemSeg_20_0(m *base.Module)
+
+//go:linkname InitElemSeg_22_0 github.com/syumai/phpwasm2go/p22.InitElemSeg_22_0
+func InitElemSeg_22_0(m *base.Module)
+
+//go:linkname InitElemSeg_23_0 github.com/syumai/phpwasm2go/p23.InitElemSeg_23_0
+func InitElemSeg_23_0(m *base.Module)
+
+//go:linkname InitElemSeg_24_0 github.com/syumai/phpwasm2go/p24.InitElemSeg_24_0
+func InitElemSeg_24_0(m *base.Module)
+
+//go:linkname InitElemSeg_25_0 github.com/syumai/phpwasm2go/p25.InitElemSeg_25_0
+func InitElemSeg_25_0(m *base.Module)
+
+//go:linkname InitElemSeg_26_0 github.com/syumai/phpwasm2go/p26.InitElemSeg_26_0
+func InitElemSeg_26_0(m *base.Module)
+
+//go:linkname InitElemSeg_27_0 github.com/syumai/phpwasm2go/p27.InitElemSeg_27_0
+func InitElemSeg_27_0(m *base.Module)
+
+//go:linkname InitElemSeg_28_0 github.com/syumai/phpwasm2go/p28.InitElemSeg_28_0
+func InitElemSeg_28_0(m *base.Module)
+
+//go:linkname InitElemSeg_29_0 github.com/syumai/phpwasm2go/p29.InitElemSeg_29_0
+func InitElemSeg_29_0(m *base.Module)
+
+//go:linkname InitElemSeg_30_0 github.com/syumai/phpwasm2go/p30.InitElemSeg_30_0
+func InitElemSeg_30_0(m *base.Module)
+
+//go:linkname InitElemSeg_31_0 github.com/syumai/phpwasm2go/p31.InitElemSeg_31_0
+func InitElemSeg_31_0(m *base.Module)
+
+//go:linkname InitElemSeg_32_0 github.com/syumai/phpwasm2go/p32.InitElemSeg_32_0
+func InitElemSeg_32_0(m *base.Module)
+
+//go:linkname InitElemSeg_33_0 github.com/syumai/phpwasm2go/p33.InitElemSeg_33_0
+func InitElemSeg_33_0(m *base.Module)
+
+//go:linkname InitElemSeg_34_0 github.com/syumai/phpwasm2go/p34.InitElemSeg_34_0
+func InitElemSeg_34_0(m *base.Module)
+
+//go:linkname InitElemSeg_35_0 github.com/syumai/phpwasm2go/p35.InitElemSeg_35_0
+func InitElemSeg_35_0(m *base.Module)
+
+//go:linkname InitElemSeg_36_0 github.com/syumai/phpwasm2go/p36.InitElemSeg_36_0
+func InitElemSeg_36_0(m *base.Module)
+
+//go:linkname InitElemSeg_37_0 github.com/syumai/phpwasm2go/p37.InitElemSeg_37_0
+func InitElemSeg_37_0(m *base.Module)
+
+//go:linkname InitElemSeg_38_0 github.com/syumai/phpwasm2go/p38.InitElemSeg_38_0
+func InitElemSeg_38_0(m *base.Module)
+
+//go:linkname InitElemSeg_39_0 github.com/syumai/phpwasm2go/p39.InitElemSeg_39_0
+func InitElemSeg_39_0(m *base.Module)
+
+//go:linkname InitElemSeg_3_0 github.com/syumai/phpwasm2go/p3.InitElemSeg_3_0
+func InitElemSeg_3_0(m *base.Module)
+
+//go:linkname InitElemSeg_40_0 github.com/syumai/phpwasm2go/p40.InitElemSeg_40_0
+func InitElemSeg_40_0(m *base.Module)
+
+//go:linkname InitElemSeg_41_0 github.com/syumai/phpwasm2go/p41.InitElemSeg_41_0
+func InitElemSeg_41_0(m *base.Module)
+
+//go:linkname InitElemSeg_42_0 github.com/syumai/phpwasm2go/p42.InitElemSeg_42_0
+func InitElemSeg_42_0(m *base.Module)
+
+//go:linkname InitElemSeg_43_0 github.com/syumai/phpwasm2go/p43.InitElemSeg_43_0
+func InitElemSeg_43_0(m *base.Module)
+
+//go:linkname InitElemSeg_44_0 github.com/syumai/phpwasm2go/p44.InitElemSeg_44_0
+func InitElemSeg_44_0(m *base.Module)
+
+//go:linkname InitElemSeg_45_0 github.com/syumai/phpwasm2go/p45.InitElemSeg_45_0
+func InitElemSeg_45_0(m *base.Module)
+
+//go:linkname InitElemSeg_46_0 github.com/syumai/phpwasm2go/p46.InitElemSeg_46_0
+func InitElemSeg_46_0(m *base.Module)
+
+//go:linkname InitElemSeg_47_0 github.com/syumai/phpwasm2go/p47.InitElemSeg_47_0
+func InitElemSeg_47_0(m *base.Module)
+
+//go:linkname InitElemSeg_48_0 github.com/syumai/phpwasm2go/p48.InitElemSeg_48_0
+func InitElemSeg_48_0(m *base.Module)
+
+//go:linkname InitElemSeg_49_0 github.com/syumai/phpwasm2go/p49.InitElemSeg_49_0
+func InitElemSeg_49_0(m *base.Module)
+
+//go:linkname InitElemSeg_4_0 github.com/syumai/phpwasm2go/p4.InitElemSeg_4_0
+func InitElemSeg_4_0(m *base.Module)
+
+//go:linkname InitElemSeg_50_0 github.com/syumai/phpwasm2go/p50.InitElemSeg_50_0
+func InitElemSeg_50_0(m *base.Module)
+
+//go:linkname InitElemSeg_51_0 github.com/syumai/phpwasm2go/p51.InitElemSeg_51_0
+func InitElemSeg_51_0(m *base.Module)
+
+//go:linkname InitElemSeg_52_0 github.com/syumai/phpwasm2go/p52.InitElemSeg_52_0
+func InitElemSeg_52_0(m *base.Module)
+
+//go:linkname InitElemSeg_53_0 github.com/syumai/phpwasm2go/p53.InitElemSeg_53_0
+func InitElemSeg_53_0(m *base.Module)
+
+//go:linkname InitElemSeg_54_0 github.com/syumai/phpwasm2go/p54.InitElemSeg_54_0
+func InitElemSeg_54_0(m *base.Module)
+
+//go:linkname InitElemSeg_55_0 github.com/syumai/phpwasm2go/p55.InitElemSeg_55_0
+func InitElemSeg_55_0(m *base.Module)
+
+//go:linkname InitElemSeg_56_0 github.com/syumai/phpwasm2go/p56.InitElemSeg_56_0
+func InitElemSeg_56_0(m *base.Module)
+
+//go:linkname InitElemSeg_57_0 github.com/syumai/phpwasm2go/p57.InitElemSeg_57_0
+func InitElemSeg_57_0(m *base.Module)
+
+//go:linkname InitElemSeg_58_0 github.com/syumai/phpwasm2go/p58.InitElemSeg_58_0
+func InitElemSeg_58_0(m *base.Module)
+
+//go:linkname InitElemSeg_59_0 github.com/syumai/phpwasm2go/p59.InitElemSeg_59_0
+func InitElemSeg_59_0(m *base.Module)
+
+//go:linkname InitElemSeg_60_0 github.com/syumai/phpwasm2go/p60.InitElemSeg_60_0
+func InitElemSeg_60_0(m *base.Module)
+
+//go:linkname InitElemSeg_61_0 github.com/syumai/phpwasm2go/p61.InitElemSeg_61_0
+func InitElemSeg_61_0(m *base.Module)
+
+//go:linkname InitElemSeg_62_0 github.com/syumai/phpwasm2go/p62.InitElemSeg_62_0
+func InitElemSeg_62_0(m *base.Module)
+
+//go:linkname InitElemSeg_63_0 github.com/syumai/phpwasm2go/p63.InitElemSeg_63_0
+func InitElemSeg_63_0(m *base.Module)
+
+//go:linkname InitElemSeg_64_0 github.com/syumai/phpwasm2go/p64.InitElemSeg_64_0
+func InitElemSeg_64_0(m *base.Module)
+
+//go:linkname InitElemSeg_65_0 github.com/syumai/phpwasm2go/p65.InitElemSeg_65_0
+func InitElemSeg_65_0(m *base.Module)
+
+//go:linkname InitElemSeg_66_0 github.com/syumai/phpwasm2go/p66.InitElemSeg_66_0
+func InitElemSeg_66_0(m *base.Module)
+
+//go:linkname InitElemSeg_67_0 github.com/syumai/phpwasm2go/p67.InitElemSeg_67_0
+func InitElemSeg_67_0(m *base.Module)
+
+//go:linkname InitElemSeg_68_0 github.com/syumai/phpwasm2go/p68.InitElemSeg_68_0
+func InitElemSeg_68_0(m *base.Module)
+
+//go:linkname InitElemSeg_69_0 github.com/syumai/phpwasm2go/p69.InitElemSeg_69_0
+func InitElemSeg_69_0(m *base.Module)
+
+//go:linkname InitElemSeg_6_0 github.com/syumai/phpwasm2go/p6.InitElemSeg_6_0
+func InitElemSeg_6_0(m *base.Module)
+
+//go:linkname InitElemSeg_70_0 github.com/syumai/phpwasm2go/p70.InitElemSeg_70_0
+func InitElemSeg_70_0(m *base.Module)
+
+//go:linkname InitElemSeg_71_0 github.com/syumai/phpwasm2go/p71.InitElemSeg_71_0
+func InitElemSeg_71_0(m *base.Module)
+
+//go:linkname InitElemSeg_72_0 github.com/syumai/phpwasm2go/p72.InitElemSeg_72_0
+func InitElemSeg_72_0(m *base.Module)
+
+//go:linkname InitElemSeg_73_0 github.com/syumai/phpwasm2go/p73.InitElemSeg_73_0
+func InitElemSeg_73_0(m *base.Module)
+
+//go:linkname InitElemSeg_74_0 github.com/syumai/phpwasm2go/p74.InitElemSeg_74_0
+func InitElemSeg_74_0(m *base.Module)
+
+//go:linkname InitElemSeg_75_0 github.com/syumai/phpwasm2go/p75.InitElemSeg_75_0
+func InitElemSeg_75_0(m *base.Module)
+
+//go:linkname InitElemSeg_76_0 github.com/syumai/phpwasm2go/p76.InitElemSeg_76_0
+func InitElemSeg_76_0(m *base.Module)
+
+//go:linkname InitElemSeg_77_0 github.com/syumai/phpwasm2go/p77.InitElemSeg_77_0
+func InitElemSeg_77_0(m *base.Module)
+
+//go:linkname InitElemSeg_78_0 github.com/syumai/phpwasm2go/p78.InitElemSeg_78_0
+func InitElemSeg_78_0(m *base.Module)
+
+//go:linkname InitElemSeg_79_0 github.com/syumai/phpwasm2go/p79.InitElemSeg_79_0
+func InitElemSeg_79_0(m *base.Module)
+
+//go:linkname InitElemSeg_7_0 github.com/syumai/phpwasm2go/p7.InitElemSeg_7_0
+func InitElemSeg_7_0(m *base.Module)
+
+//go:linkname InitElemSeg_80_0 github.com/syumai/phpwasm2go/p80.InitElemSeg_80_0
+func InitElemSeg_80_0(m *base.Module)
+
+//go:linkname InitElemSeg_81_0 github.com/syumai/phpwasm2go/p81.InitElemSeg_81_0
+func InitElemSeg_81_0(m *base.Module)
+
+//go:linkname InitElemSeg_82_0 github.com/syumai/phpwasm2go/p82.InitElemSeg_82_0
+func InitElemSeg_82_0(m *base.Module)
+
+//go:linkname InitElemSeg_83_0 github.com/syumai/phpwasm2go/p83.InitElemSeg_83_0
+func InitElemSeg_83_0(m *base.Module)
+
+//go:linkname InitElemSeg_84_0 github.com/syumai/phpwasm2go/p84.InitElemSeg_84_0
+func InitElemSeg_84_0(m *base.Module)
+
+//go:linkname InitElemSeg_85_0 github.com/syumai/phpwasm2go/p85.InitElemSeg_85_0
+func InitElemSeg_85_0(m *base.Module)
+
+//go:linkname InitElemSeg_86_0 github.com/syumai/phpwasm2go/p86.InitElemSeg_86_0
+func InitElemSeg_86_0(m *base.Module)
+
+//go:linkname InitElemSeg_87_0 github.com/syumai/phpwasm2go/p87.InitElemSeg_87_0
+func InitElemSeg_87_0(m *base.Module)
+
+//go:linkname InitElemSeg_88_0 github.com/syumai/phpwasm2go/p88.InitElemSeg_88_0
+func InitElemSeg_88_0(m *base.Module)
+
+//go:linkname InitElemSeg_89_0 github.com/syumai/phpwasm2go/p89.InitElemSeg_89_0
+func InitElemSeg_89_0(m *base.Module)
+
+//go:linkname InitElemSeg_8_0 github.com/syumai/phpwasm2go/p8.InitElemSeg_8_0
+func InitElemSeg_8_0(m *base.Module)
+
+//go:linkname InitElemSeg_90_0 github.com/syumai/phpwasm2go/p90.InitElemSeg_90_0
+func InitElemSeg_90_0(m *base.Module)
+
+//go:linkname InitElemSeg_91_0 github.com/syumai/phpwasm2go/p91.InitElemSeg_91_0
+func InitElemSeg_91_0(m *base.Module)
+
+//go:linkname InitElemSeg_92_0 github.com/syumai/phpwasm2go/p92.InitElemSeg_92_0
+func InitElemSeg_92_0(m *base.Module)
+
+//go:linkname InitElemSeg_93_0 github.com/syumai/phpwasm2go/p93.InitElemSeg_93_0
+func InitElemSeg_93_0(m *base.Module)
+
+//go:linkname InitElemSeg_94_0 github.com/syumai/phpwasm2go/p94.InitElemSeg_94_0
+func InitElemSeg_94_0(m *base.Module)
+
+//go:linkname InitElemSeg_95_0 github.com/syumai/phpwasm2go/p95.InitElemSeg_95_0
+func InitElemSeg_95_0(m *base.Module)
+
+//go:linkname InitElemSeg_96_0 github.com/syumai/phpwasm2go/p96.InitElemSeg_96_0
+func InitElemSeg_96_0(m *base.Module)
+
+//go:linkname InitElemSeg_97_0 github.com/syumai/phpwasm2go/p97.InitElemSeg_97_0
+func InitElemSeg_97_0(m *base.Module)
+
+//go:linkname InitElemSeg_98_0 github.com/syumai/phpwasm2go/p98.InitElemSeg_98_0
+func InitElemSeg_98_0(m *base.Module)
+
+//go:linkname InitElemSeg_99_0 github.com/syumai/phpwasm2go/p99.InitElemSeg_99_0
+func InitElemSeg_99_0(m *base.Module)
