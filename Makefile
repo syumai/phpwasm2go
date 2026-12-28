@@ -1,5 +1,5 @@
 PHP_WASM_REPO     ?= syumai/php-wasm
-PHP_WASM_VERSION  ?= v0.1.1
+PHP_WASM_VERSION  ?= v0.2.0
 PHP_WASM_WORKFLOW ?= $(PHP_WASM_REPO)/.github/workflows/release.yml
 
 TARBALL     := php_wasm2go.tar.gz

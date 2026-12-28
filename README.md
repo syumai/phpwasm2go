@@ -14,7 +14,7 @@ regenerate the bundle. The module layout and update process follow
 ## Updating to a new php-wasm release
 
 ```sh
-make bundle PHP_WASM_VERSION=v0.1.1
+make bundle PHP_WASM_VERSION=v0.2.0
 make build
 ```
 
@@ -41,7 +41,7 @@ The service bridge `php_wasm2go.go` goes into go-php as `internal/php.go`.
 The translated PHP and Zend code retains the BSD 3-Clause terms in
 [LICENSE](LICENSE). The bundled libraries retain their individual licenses.
 [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES) contains attribution, license
-texts and distribution guidance, including the terms for GNU MP, libmbfl
+texts and distribution guidance, including the terms for GNU MP, GNU libiconv, libmbfl
 and libbcmath. Supply the applicable sources and relinking materials
-when distributing the runtime. The [WASI release](https://github.com/syumai/php-wasm/releases/tag/php-8.6.1-1)
+when distributing the runtime. The [WASI release](https://github.com/syumai/php-wasm/releases/tag/php-8.6.1-2)
 includes the reactor and source inputs.

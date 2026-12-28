@@ -703,6 +703,7 @@ func F64_promote_f32(x float32) float64 {
 func F32_convert_i32_s(x int32) float32 { return float32(x) }
 func F32_convert_i32_u(x int32) float32 { return float32(uint32(x)) }
 
+func F32_convert_i64_u(x int64) float32 { return float32(uint64(x)) }
 func F64_convert_i32_s(x int32) float64 { return float64(x) }
 func F64_convert_i32_u(x int32) float64 { return float64(uint32(x)) }
 func F64_convert_i64_s(x int64) float64 { return float64(x) }
