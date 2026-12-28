@@ -237,24 +237,12 @@ func I64_rotl(x, y int64) int64 { return int64(bits.RotateLeft64(uint64(x), int(
 
 func I64_rotr(x, y int64) int64 { return int64(bits.RotateLeft64(uint64(x), -int(y&63))) }
 
-func F32_abs(x float32) float32 {
-	return math.Float32frombits(math.Float32bits(x) &^ (1 << 31))
-}
-
 func F64_abs(x float64) float64 {
 	return math.Float64frombits(math.Float64bits(x) &^ (1 << 63))
 }
 
-func F32_neg(x float32) float32 {
-	return math.Float32frombits(math.Float32bits(x) ^ (1 << 31))
-}
-
 func F64_neg(x float64) float64 {
 	return math.Float64frombits(math.Float64bits(x) ^ (1 << 63))
-}
-
-func F32_copysign(x, y float32) float32 {
-	return float32(math.Copysign(float64(x), float64(y)))
 }
 
 func F64_copysign(x, y float64) float64 { return math.Copysign(x, y) }
@@ -585,18 +573,8 @@ func I32_rem_u_s(x, y int32) int32 { return int32(I32_rem_u(uint32(x), uint32(y)
 func I64_div_u_s(x, y int64) int64 { return int64(I64_div_u(uint64(x), uint64(y))) }
 func I64_rem_u_s(x, y int64) int64 { return int64(I64_rem_u(uint64(x), uint64(y))) }
 
-// The explicit same-type conversions are NOT redundant: they are
-// rounding points. Once these helpers inline, gc is free to fuse a
-// multiply feeding an add into a single FMA — legal Go, but wasm
-// requires every operation individually rounded, and a fused result
-// diverges from every wasm runtime (bitwise, and observably in greedy
-// sampling). A float conversion forces the intermediate rounding and
-// forbids the fusion (spec: Conversions, "rounds to the precision of
-// the target type"; the same rule math.FMA documents).
-func F32_add(x, y float32) float32 { return float32(x + y) }
-func F32_sub(x, y float32) float32 { return float32(x - y) }
 func F32_mul(x, y float32) float32 { return float32(x * y) }
-func F32_div(x, y float32) float32 { return float32(x / y) }
+
 func F64_add(x, y float64) float64 { return float64(x + y) }
 func F64_sub(x, y float64) float64 { return float64(x - y) }
 func F64_mul(x, y float64) float64 { return float64(x * y) }
@@ -608,10 +586,8 @@ func I32_popcnt(x int32) int32 { return int32(bits.OnesCount32(uint32(x))) }
 
 func I64_clz(x int64) int64 { return int64(bits.LeadingZeros64(uint64(x))) }
 
-func I64_popcnt(x int64) int64 { return int64(bits.OnesCount64(uint64(x))) }
+func F64_ceil(x float64) float64 { return math.Ceil(x) }
 
-func F64_ceil(x float64) float64  { return math.Ceil(x) }
-func F32_floor(x float32) float32 { return float32(math.Floor(float64(x))) }
 func F64_floor(x float64) float64 { return math.Floor(x) }
 
 func F64_trunc(x float64) float64 { return math.Trunc(x) }
@@ -620,31 +596,6 @@ func F64_sqrt(x float64) float64 { return math.Sqrt(x) }
 
 func F32_eq(x, y float32) int32 {
 	if x == y {
-		return 1
-	}
-	return 0
-}
-func F32_ne(x, y float32) int32 {
-	if x != y {
-		return 1
-	}
-	return 0
-}
-func F32_lt(x, y float32) int32 {
-	if x < y {
-		return 1
-	}
-	return 0
-}
-func F32_gt(x, y float32) int32 {
-	if x > y {
-		return 1
-	}
-	return 0
-}
-
-func F32_ge(x, y float32) int32 {
-	if x >= y {
 		return 1
 	}
 	return 0
@@ -701,9 +652,7 @@ func F64_promote_f32(x float32) float64 {
 }
 
 func F32_convert_i32_s(x int32) float32 { return float32(x) }
-func F32_convert_i32_u(x int32) float32 { return float32(uint32(x)) }
 
-func F32_convert_i64_u(x int64) float32 { return float32(uint64(x)) }
 func F64_convert_i32_s(x int32) float64 { return float64(x) }
 func F64_convert_i32_u(x int32) float64 { return float64(uint32(x)) }
 func F64_convert_i64_s(x int64) float64 { return float64(x) }
@@ -716,7 +665,7 @@ func F64_reinterpret_i64(x int64) float64 { return math.Float64frombits(uint64(x
 
 func I32_extend8_s(x int32) int32  { return int32(int8(x)) }
 func I32_extend16_s(x int32) int32 { return int32(int16(x)) }
-func I64_extend8_s(x int64) int64  { return int64(int8(x)) }
+
 func I64_extend16_s(x int64) int64 { return int64(int16(x)) }
 func I64_extend32_s(x int64) int64 { return int64(int32(x)) }
 

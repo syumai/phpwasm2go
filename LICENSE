@@ -1,11 +1,9 @@
-PHP 8.6.1 translated to Go
+PHP 8.6.1 core translated to Go
 
-The generated interpreter and initial memory image derive from PHP and
-Zend and include third-party extensions and libraries. The PHP and Zend
-license follows below. See THIRD_PARTY_NOTICES for all component terms
-and attributions, including GNU MP, libmbfl and libbcmath. Original
-php-wasm packaging and build contributions use the MIT license reproduced
-there. Review the source and relinking requirements before distribution.
+This product includes PHP software, freely available from https://www.php.net/.
+The core profile uses the WASI adaptations from php-wasm without optional
+extensions. See THIRD_PARTY_NOTICES for component licenses and MIT terms
+for the original build code. The upstream PHP notices cover the full source tree.
 
 Copyright © 1999–2026, The PHP Group and Contributors.
 Copyright © 1999–2026, Zend Technologies Ltd., a subsidiary company of Perforce Software, Inc.

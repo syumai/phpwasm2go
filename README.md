@@ -1,47 +1,15 @@
-# phpwasm2go
+# phpwasm2go core
 
-Pure Go sources for the PHP 8.6.1 interpreter in `php-wasi.wasm`.
-[php-wasm](https://github.com/syumai/php-wasm) builds PHP from C with
-[Wasmify](https://github.com/goccy/wasmify) and generates this module with
-[wasm2go](https://github.com/goccy/wasm2go). [go-php](https://github.com/syumai/go-php)
-imports it to run PHP without cgo, a PHP installation or a Wasm runtime.
+PHP 8.6.1 configured with `--disable-all`, translated through Wasmify
+and wasm2go. This branch supplies the runtime for `gphp build -purego`.
+The PHP engine and mandatory built-ins still originate in C. There is
+no generated assembly or optional PHP extension in this module.
+The Go compatibility functions live in [go-php](https://github.com/syumai/go-php).
 
-The Go and assembly files, compressed memory image and license notices
-come from a php-wasm release. Make runtime changes in php-wasm and
-regenerate the bundle. The module layout and update process follow
-[perlwasm2go](https://github.com/goccy/perlwasm2go).
+Use the [build recipe](https://github.com/syumai/php-wasm/tree/6797bb3df383e887fb807835db2a611908a99394#php-core-for-gphp--purego)
+to regenerate this checkout. Run `make verify-release` to check its file
+manifest and `make build` to compile with cgo disabled. This prerelease
+has a separate reactor digest and notices from the default distribution.
+The manifest checks integrity only. It has no release attestation.
 
-## Updating to a new php-wasm release
-
-```sh
-make bundle PHP_WASM_VERSION=v0.2.0
-make build
-```
-
-Use a clean checkout with Go 1.25+, curl, tar, shasum and a recent GitHub CLI.
-Set the default version in [Makefile](Makefile) to the same tag before committing.
-The [release workflow](https://github.com/syumai/php-wasm/blob/main/.github/workflows/release.yml)
-generates the translation from the pinned reactor. The command checks
-the release attestations before extracting `php_wasm2go.tar.gz` into this module.
-
-- `make verify-release` compares the files against [php_wasm2go.sha256](php_wasm2go.sha256)
-  and checks for extra Go, assembly or memory files.
-- `make verify-attestation` verifies the manifest against the GitHub
-  provenance bundle from the release. The expected repository, signer
-  workflow and tag are pinned in the Makefile. A signed manifest binds
-  all of its file digests to the same build.
-- `make verify` runs both checks. CI verifies the tree before building
-  every package on pushes to main and pull requests.
-
-The [reactor digest](php-wasi.sha256) identifies the Wasm input.
-The service bridge `php_wasm2go.go` goes into go-php as `internal/php.go`.
-
-## License
-
-The translated PHP and Zend code retains the BSD 3-Clause terms in
-[LICENSE](LICENSE). The bundled libraries retain their individual licenses.
-[THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES) contains attribution, license
-texts and distribution guidance, including the terms for GNU MP, GNU libiconv, libmbfl
-and libbcmath. Supply the applicable sources and relinking materials
-when distributing the runtime. The [WASI release](https://github.com/syumai/php-wasm/releases/tag/php-8.6.1-2)
-includes the reactor and source inputs.
+See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES](THIRD_PARTY_NOTICES).
