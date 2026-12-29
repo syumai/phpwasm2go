@@ -16,6 +16,7 @@ func init() {
 	if !gcasmKeepAlive {
 		return
 	}
+	(GphpImports)(nil).Invoke(nil, 0)
 	(Wasi_snapshot_preview1Imports)(nil).Clock_time_get(nil, 0, 0, 0)
 	(Wasi_snapshot_preview1Imports)(nil).Environ_get(nil, 0, 0)
 	(Wasi_snapshot_preview1Imports)(nil).Environ_sizes_get(nil, 0, 0)

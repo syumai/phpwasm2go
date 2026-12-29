@@ -5,32 +5,32 @@ import (
 	_ "unsafe"
 )
 
-//go:linkname Fn35 github.com/syumai/phpwasm2go/p139.Fn35
-func Fn35(*base.Module)
+//go:linkname Fn36 github.com/syumai/phpwasm2go/p77.Fn36
+func Fn36(*base.Module)
 
-//go:linkname Fn36 github.com/syumai/phpwasm2go/p151.Fn36
-func Fn36(*base.Module, int32) int32
+//go:linkname Fn37 github.com/syumai/phpwasm2go/p123.Fn37
+func Fn37(*base.Module, int32) int32
 
-//go:linkname Fn37 github.com/syumai/phpwasm2go/p152.Fn37
-func Fn37(*base.Module, int32)
+//go:linkname Fn38 github.com/syumai/phpwasm2go/p152.Fn38
+func Fn38(*base.Module, int32)
 
-//go:linkname Fn38 github.com/syumai/phpwasm2go/p123.Fn38
-func Fn38(*base.Module, int32, int32) int64
+//go:linkname Fn39 github.com/syumai/phpwasm2go/p123.Fn39
+func Fn39(*base.Module, int32, int32) int64
 
-//go:linkname Fn50 github.com/syumai/phpwasm2go/p83.Fn50
-func Fn50(*base.Module, int32, int32) int64
-
-//go:linkname Fn51 github.com/syumai/phpwasm2go/p99.Fn51
+//go:linkname Fn51 github.com/syumai/phpwasm2go/p83.Fn51
 func Fn51(*base.Module, int32, int32) int64
 
-//go:linkname Fn52 github.com/syumai/phpwasm2go/p119.Fn52
+//go:linkname Fn52 github.com/syumai/phpwasm2go/p99.Fn52
 func Fn52(*base.Module, int32, int32) int64
 
-//go:linkname Fn54 github.com/syumai/phpwasm2go/p15.Fn54
-func Fn54(*base.Module) int32
+//go:linkname Fn53 github.com/syumai/phpwasm2go/p135.Fn53
+func Fn53(*base.Module, int32, int32) int64
 
-//go:linkname Fn55 github.com/syumai/phpwasm2go/p48.Fn55
-func Fn55(*base.Module)
+//go:linkname Fn55 github.com/syumai/phpwasm2go/p15.Fn55
+func Fn55(*base.Module) int32
+
+//go:linkname Fn56 github.com/syumai/phpwasm2go/p48.Fn56
+func Fn56(*base.Module)
 
 //go:linkname InitElemSeg_100_0 github.com/syumai/phpwasm2go/p100.InitElemSeg_100_0
 func InitElemSeg_100_0(m *base.Module)
@@ -166,6 +166,9 @@ func InitElemSeg_140_0(m *base.Module)
 
 //go:linkname InitElemSeg_141_0 github.com/syumai/phpwasm2go/p141.InitElemSeg_141_0
 func InitElemSeg_141_0(m *base.Module)
+
+//go:linkname InitElemSeg_141_1 github.com/syumai/phpwasm2go/p141.InitElemSeg_141_1
+func InitElemSeg_141_1(m *base.Module)
 
 //go:linkname InitElemSeg_142_0 github.com/syumai/phpwasm2go/p142.InitElemSeg_142_0
 func InitElemSeg_142_0(m *base.Module)

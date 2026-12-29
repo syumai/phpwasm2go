@@ -16,7 +16,7 @@ import (
 )
 
 func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, reserveBytes int) *base.Module {
-	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, StepsShared: &base.StepBudget{}}
+	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Gphp: base.NativeHandler(nil), StepsShared: &base.StepBudget{}}
 	defer func(old bool) {
 		base.SetPanicOnFault(old)
 		if r := recover(); r != nil {
@@ -169,6 +169,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_139_0(m)
 	InitElemSeg_140_0(m)
 	InitElemSeg_141_0(m)
+	InitElemSeg_141_1(m)
 	InitElemSeg_142_0(m)
 	InitElemSeg_142_1(m)
 	InitElemSeg_143_0(m)
@@ -244,7 +245,7 @@ func New() *base.Module {
 const InitialMemoryBytes = 75694080
 
 func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, memory []byte, memSize uint64) *base.Module {
-	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, StepsShared: &base.StepBudget{}}
+	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Gphp: base.NativeHandler(nil), StepsShared: &base.StepBudget{}}
 	defer func(old bool) {
 		base.SetPanicOnFault(old)
 		if r := recover(); r != nil {
@@ -400,6 +401,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	InitElemSeg_139_0(m)
 	InitElemSeg_140_0(m)
 	InitElemSeg_141_0(m)
+	InitElemSeg_141_1(m)
 	InitElemSeg_142_0(m)
 	InitElemSeg_142_1(m)
 	InitElemSeg_143_0(m)
@@ -454,7 +456,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	return m
 }
 func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, memory []byte, memSize uint64, globals []uint64) *base.Module {
-	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, StepsShared: &base.StepBudget{}}
+	m := &base.Module{Wasi_snapshot_preview1: wasi_snapshot_preview1, Gphp: base.NativeHandler(nil), StepsShared: &base.StepBudget{}}
 	defer func(old bool) {
 		base.SetPanicOnFault(old)
 		if r := recover(); r != nil {
@@ -610,6 +612,7 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_139_0(m)
 	InitElemSeg_140_0(m)
 	InitElemSeg_141_0(m)
+	InitElemSeg_141_1(m)
 	InitElemSeg_142_0(m)
 	InitElemSeg_142_1(m)
 	InitElemSeg_143_0(m)
@@ -705,7 +708,7 @@ func Initialize(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn35(m)
+	Fn36(m)
 }
 func WasmAlloc(m *base.Module, l0 int32) int32 {
 	defer func(old bool) {
@@ -714,7 +717,7 @@ func WasmAlloc(m *base.Module, l0 int32) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn36(m, l0)
+	return Fn37(m, l0)
 }
 func WasmFree(m *base.Module, l0 int32) {
 	defer func(old bool) {
@@ -723,7 +726,7 @@ func WasmFree(m *base.Module, l0 int32) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn37(m, l0)
+	Fn38(m, l0)
 }
 func WasmifyGetTypeName(m *base.Module, l0 int32, l1 int32) int64 {
 	defer func(old bool) {
@@ -732,7 +735,7 @@ func WasmifyGetTypeName(m *base.Module, l0 int32, l1 int32) int64 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn52(m, l0, l1)
+	return Fn53(m, l0, l1)
 }
 func WasmInit(m *base.Module) int32 {
 	defer func(old bool) {
@@ -741,7 +744,7 @@ func WasmInit(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn54(m)
+	return Fn55(m)
 }
 func WasmShutdown(m *base.Module) {
 	defer func(old bool) {
@@ -750,7 +753,7 @@ func WasmShutdown(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn55(m)
+	Fn56(m)
 }
 func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
 	defer base.SetPanicOnFault(base.SetPanicOnFault(true))
@@ -767,7 +770,7 @@ func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
 			}
 		}
 	}()
-	packed = Fn38(m, l0, l1)
+	packed = Fn39(m, l0, l1)
 	return
 }
 func Inv_0_1(m *base.Module, l0, l1 int32) (packed int64, err error) {
@@ -785,7 +788,7 @@ func Inv_0_1(m *base.Module, l0, l1 int32) (packed int64, err error) {
 			}
 		}
 	}()
-	packed = Fn50(m, l0, l1)
+	packed = Fn51(m, l0, l1)
 	return
 }
 func Inv_0_2(m *base.Module, l0, l1 int32) (packed int64, err error) {
@@ -803,7 +806,7 @@ func Inv_0_2(m *base.Module, l0, l1 int32) (packed int64, err error) {
 			}
 		}
 	}()
-	packed = Fn51(m, l0, l1)
+	packed = Fn52(m, l0, l1)
 	return
 }
 

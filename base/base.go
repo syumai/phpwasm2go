@@ -70,6 +70,9 @@ type Wasi_snapshot_preview1Imports interface {
 	Sock_send(m *Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) int32
 	Sock_shutdown(m *Module, l0 int32, l1 int32) int32
 }
+type GphpImports interface {
+	Invoke(m *Module, l0 int32) int32
+}
 type Module struct {
 	Memory                 []byte
 	MaxMem                 uint64
@@ -80,6 +83,7 @@ type Module struct {
 	T0                     []any
 	G0                     int32
 	Wasi_snapshot_preview1 Wasi_snapshot_preview1Imports
+	Gphp                   GphpImports
 	MemMu                  *sync.Mutex
 	MemSize                *atomic.Uint64
 	DataEnd                uint32

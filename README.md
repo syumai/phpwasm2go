@@ -1,4 +1,4 @@
-# phpwasm2go with the Zend extension SDK
+# phpwasm2go with the native extension SDK
 
 PHP 8.6.1 compiled for WASI and translated to Go with Wasmify and
 wasm2go. This prerelease powers `gphp -ext` builds in
@@ -8,8 +8,9 @@ extension set plus igbinary 3.2.17RC1, msgpack 3.0.1, ds 2.0.0, redis
 operations only. Guest modules register individually at startup.
 
 The SDK also registers functions, integer constants and public static
-methods from trusted native go-php SDK v2 extensions. The interpreter
-owns the Zend objects and delegates scalar calls back to the host.
+methods from trusted native go-php SDK v3 extensions. The interpreter
+owns the Zend objects. The synchronous `gphp.invoke` import lends the
+host a view of the current linear memory until the extension returns.
 Run `gphp ext list` to see the execution mode for each package.
 
 The [build recipe](https://github.com/syumai/php-wasm/tree/main/pecl)
