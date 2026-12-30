@@ -8,7 +8,7 @@ import (
 //go:linkname Fn35 github.com/syumai/phpwasm2go/p132.Fn35
 func Fn35(*base.Module)
 
-//go:linkname Fn42 github.com/syumai/phpwasm2go/p118.Fn42
+//go:linkname Fn42 github.com/syumai/phpwasm2go/p143.Fn42
 func Fn42(*base.Module, int32)
 
 //go:linkname Fn52 github.com/syumai/phpwasm2go/p143.Fn52
@@ -17,20 +17,20 @@ func Fn52(*base.Module, int32) int32
 //go:linkname Fn53 github.com/syumai/phpwasm2go/p117.Fn53
 func Fn53(*base.Module, int32, int32) int64
 
-//go:linkname Fn65 github.com/syumai/phpwasm2go/p79.Fn65
+//go:linkname Fn65 github.com/syumai/phpwasm2go/p88.Fn65
 func Fn65(*base.Module, int32, int32) int64
 
-//go:linkname Fn66 github.com/syumai/phpwasm2go/p95.Fn66
-func Fn66(*base.Module, int32, int32) int64
+//go:linkname Fn68 github.com/syumai/phpwasm2go/p67.Fn68
+func Fn68(*base.Module, int32, int32) int64
 
-//go:linkname Fn67 github.com/syumai/phpwasm2go/p128.Fn67
-func Fn67(*base.Module, int32, int32) int64
+//go:linkname Fn69 github.com/syumai/phpwasm2go/p128.Fn69
+func Fn69(*base.Module, int32, int32) int64
 
-//go:linkname Fn69 github.com/syumai/phpwasm2go/p143.Fn69
-func Fn69(*base.Module) int32
+//go:linkname Fn71 github.com/syumai/phpwasm2go/p92.Fn71
+func Fn71(*base.Module) int32
 
-//go:linkname Fn70 github.com/syumai/phpwasm2go/p19.Fn70
-func Fn70(*base.Module)
+//go:linkname Fn72 github.com/syumai/phpwasm2go/p19.Fn72
+func Fn72(*base.Module)
 
 //go:linkname InitElemSeg_0_0 github.com/syumai/phpwasm2go/p0.InitElemSeg_0_0
 func InitElemSeg_0_0(m *base.Module)
@@ -256,6 +256,9 @@ func InitElemSeg_143_15(m *base.Module)
 
 //go:linkname InitElemSeg_143_16 github.com/syumai/phpwasm2go/p143.InitElemSeg_143_16
 func InitElemSeg_143_16(m *base.Module)
+
+//go:linkname InitElemSeg_143_17 github.com/syumai/phpwasm2go/p143.InitElemSeg_143_17
+func InitElemSeg_143_17(m *base.Module)
 
 //go:linkname InitElemSeg_143_2 github.com/syumai/phpwasm2go/p143.InitElemSeg_143_2
 func InitElemSeg_143_2(m *base.Module)

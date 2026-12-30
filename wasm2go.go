@@ -207,6 +207,7 @@ func NewWithWASIReserve(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Import
 	InitElemSeg_143_14(m)
 	InitElemSeg_143_15(m)
 	InitElemSeg_143_16(m)
+	InitElemSeg_143_17(m)
 	m.DataEnd = 57527732
 	initData_0(m)
 	return m
@@ -426,6 +427,7 @@ func NewWithMemory(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, me
 	InitElemSeg_143_14(m)
 	InitElemSeg_143_15(m)
 	InitElemSeg_143_16(m)
+	InitElemSeg_143_17(m)
 	m.DataEnd = 57527732
 	return m
 }
@@ -624,6 +626,7 @@ func NewFromSnapshot(wasi_snapshot_preview1 base.Wasi_snapshot_preview1Imports, 
 	InitElemSeg_143_14(m)
 	InitElemSeg_143_15(m)
 	InitElemSeg_143_16(m)
+	InitElemSeg_143_17(m)
 	m.DataEnd = 57527732
 	base.RestoreGlobals(m, globals)
 	return m
@@ -691,7 +694,7 @@ func WasmifyGetTypeName(m *base.Module, l0 int32, l1 int32) int64 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn67(m, l0, l1)
+	return Fn69(m, l0, l1)
 }
 func WasmInit(m *base.Module) int32 {
 	defer func(old bool) {
@@ -700,7 +703,7 @@ func WasmInit(m *base.Module) int32 {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	return Fn69(m)
+	return Fn71(m)
 }
 func WasmShutdown(m *base.Module) {
 	defer func(old bool) {
@@ -709,7 +712,7 @@ func WasmShutdown(m *base.Module) {
 			panic(base.MemoryAccessTrap(m, r))
 		}
 	}(base.SetPanicOnFault(true))
-	Fn70(m)
+	Fn72(m)
 }
 func Inv_0_0(m *base.Module, l0, l1 int32) (packed int64, err error) {
 	defer base.SetPanicOnFault(base.SetPanicOnFault(true))
@@ -762,7 +765,7 @@ func Inv_0_2(m *base.Module, l0, l1 int32) (packed int64, err error) {
 			}
 		}
 	}()
-	packed = Fn66(m, l0, l1)
+	packed = Fn68(m, l0, l1)
 	return
 }
 
@@ -804,6 +807,6 @@ func ReleaseMemory(m *base.Module) {
 //go:embed data.bin.gz
 var compressedImage []byte
 
-type functionTable [15862]any
+type functionTable [15863]any
 
 var functionTables = sync.Pool{New: func() any { return new(functionTable) }}

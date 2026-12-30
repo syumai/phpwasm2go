@@ -21,49 +21,49 @@ var gcasmType4 = gcasmTypePtr((func(*base.Module, int32) int32)(nil))
 var gcasmType5 = gcasmTypePtr((interface{})(nil))
 var gcasmType6 = gcasmTypePtr((func(*base.Module, int32))(nil))
 
-//go:linkname Fn12126 github.com/syumai/phpwasm2go/p66.Fn12126
-func Fn12126(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+//go:linkname Fn12128 github.com/syumai/phpwasm2go/p66.Fn12128
+func Fn12128(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn12127 github.com/syumai/phpwasm2go/p45.Fn12127
-func Fn12127(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
+//go:linkname Fn12129 github.com/syumai/phpwasm2go/p45.Fn12129
+func Fn12129(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
 
-//go:linkname Fn12129 github.com/syumai/phpwasm2go/p48.Fn12129
-func Fn12129(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+//go:linkname Fn12131 github.com/syumai/phpwasm2go/p48.Fn12131
+func Fn12131(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn12130 github.com/syumai/phpwasm2go/p48.Fn12130
-func Fn12130(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
+//go:linkname Fn12132 github.com/syumai/phpwasm2go/p48.Fn12132
+func Fn12132(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32) (r0 int32)
 
-//go:linkname Fn12135 github.com/syumai/phpwasm2go/p138.Fn12135
-func Fn12135(m *base.Module, l0 int32)
+//go:linkname Fn12137 github.com/syumai/phpwasm2go/p138.Fn12137
+func Fn12137(m *base.Module, l0 int32)
 
-//go:linkname Fn12136 github.com/syumai/phpwasm2go/p43.Fn12136
-func Fn12136(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) (r0 int32)
+//go:linkname Fn12138 github.com/syumai/phpwasm2go/p43.Fn12138
+func Fn12138(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32) (r0 int32)
 
-//go:linkname Fn12137 github.com/syumai/phpwasm2go/p81.Fn12137
-func Fn12137(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+//go:linkname Fn12139 github.com/syumai/phpwasm2go/p81.Fn12139
+func Fn12139(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn12143 github.com/syumai/phpwasm2go/p86.Fn12143
-func Fn12143(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) (r0 int32)
+//go:linkname Fn12145 github.com/syumai/phpwasm2go/p86.Fn12145
+func Fn12145(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) (r0 int32)
 
-//go:linkname Fn12146 github.com/syumai/phpwasm2go/p18.Fn12146
-func Fn12146(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32) (r0 int32)
+//go:linkname Fn12148 github.com/syumai/phpwasm2go/p18.Fn12148
+func Fn12148(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32, l6 int32, l7 int32, l8 int32, l9 int32, l10 int32, l11 int32, l12 int32, l13 int32) (r0 int32)
 
-//go:linkname Fn12147 github.com/syumai/phpwasm2go/p112.Fn12147
-func Fn12147(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
-
-//go:linkname Fn12148 github.com/syumai/phpwasm2go/p108.Fn12148
-func Fn12148(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
-
-//go:linkname Fn12149 github.com/syumai/phpwasm2go/p101.Fn12149
+//go:linkname Fn12149 github.com/syumai/phpwasm2go/p112.Fn12149
 func Fn12149(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-//go:linkname Fn12150 github.com/syumai/phpwasm2go/p49.Fn12150
-func Fn12150(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+//go:linkname Fn12150 github.com/syumai/phpwasm2go/p108.Fn12150
+func Fn12150(m *base.Module, l0 int32, l1 int32, l2 int32) (r0 int32)
 
-//go:linkname Fn12155 github.com/syumai/phpwasm2go/p119.Fn12155
-func Fn12155(m *base.Module, l0 int32, l1 int32) (r0 int32)
+//go:linkname Fn12151 github.com/syumai/phpwasm2go/p101.Fn12151
+func Fn12151(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
 
-func Fn12139(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
+//go:linkname Fn12152 github.com/syumai/phpwasm2go/p49.Fn12152
+func Fn12152(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32) (r0 int32)
+
+//go:linkname Fn12157 github.com/syumai/phpwasm2go/p119.Fn12157
+func Fn12157(m *base.Module, l0 int32, l1 int32) (r0 int32)
+
+func Fn12141(m *base.Module, l0 int32, l1 int32, l2 int32, l3 int32, l4 int32, l5 int32) int32 {
 	c := m.StepsLeft
 	if c < 0 {
 		c = base.StepsOut(m, c)
@@ -278,7 +278,7 @@ bn:
 bo:
 	*(*int32)(unsafe.Add(a, uint32(xE))) = xF
 	m.StepsLeft = c - 1
-	Fn12135(m, xH)
+	Fn12137(m, xH)
 	a = m.M
 	c = m.StepsLeft
 	I0 = m.ExcPending
@@ -446,7 +446,7 @@ dq:
 	if l1 != 0 {
 		goto dV
 	}
-	V = 9076928
+	V = 9076941
 	goto dr
 dW:
 	m7 = l2 & 33554432
@@ -1177,7 +1177,7 @@ eQ:
 	GK = *(*int32)(unsafe.Add(a, uint32(e)+uint32(_consts[134])))
 	GL = *(*int32)(unsafe.Add(a, uint32(as)+40))
 	m.StepsLeft = c - 1
-	GM = Fn12146(m, GK, GL, e+17692, e+17688, e+17436, dK, e+17676, e+17684, e+17672, e+17680, dK, dK, e+17444, e+17440)
+	GM = Fn12148(m, GK, GL, e+17692, e+17688, e+17436, dK, e+17676, e+17684, e+17672, e+17680, dK, dK, e+17444, e+17440)
 	a = m.M
 	c = m.StepsLeft
 	GN = m.ExcPending
@@ -1722,7 +1722,7 @@ fu:
 	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[169]))) = aM
 	ox = 0
 	m.StepsLeft = c - 1
-	zu = Fn12137(m, b+17644, f, ox, ox, b+17680)
+	zu = Fn12139(m, b+17644, f, ox, ox, b+17680)
 	a = m.M
 	c = m.StepsLeft
 	if zu != 0 {
@@ -2209,7 +2209,7 @@ f8:
 	goto b
 f6:
 	m.StepsLeft = c - 1
-	n8 = Fn12136(m, b, f, b+17692, b+17680, T, Y, 0, b+17444)
+	n8 = Fn12138(m, b, f, b+17692, b+17680, T, Y, 0, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	y7 = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[161])))
@@ -3209,7 +3209,7 @@ cd:
 		goto aU
 	}
 	k9 = k8
-	la = 8864988
+	la = 8865001
 	lb = 7
 gZ:
 	c--
@@ -3791,7 +3791,7 @@ gz:
 	goto Q
 bU:
 	m.StepsLeft = c - 1
-	zG = Fn12137(m, b, f, b+17668, b+17664, b+17680)
+	zG = Fn12139(m, b, f, b+17668, b+17664, b+17680)
 	a = m.M
 	c = m.StepsLeft
 	if zG != 0 {
@@ -3839,7 +3839,7 @@ bS:
 	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[169]))) = ay
 	oF = 0
 	m.StepsLeft = c - 1
-	zE = Fn12136(m, b, f, b+17692, b+17680, T, Y, oF, b+17444)
+	zE = Fn12138(m, b, f, b+17692, b+17680, T, Y, oF, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	zF = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[161])))
@@ -4016,7 +4016,7 @@ hX:
 	goto av
 hy:
 	jc = jb
-	jd = 8820750
+	jd = 8820763
 	je = 6
 hY:
 	c--
@@ -4042,7 +4042,7 @@ cs:
 	}
 	zN = *(*int32)(unsafe.Add(a, uint32(b)))
 	jg = zN
-	jh = 8820743
+	jh = 8820756
 	ji = 6
 h1:
 	c--
@@ -4383,7 +4383,7 @@ iA:
 		goto aZ
 	}
 	jp = a6
-	jq = 8884334
+	jq = 8884347
 	jr = 3
 iB:
 	c--
@@ -4526,7 +4526,7 @@ cu:
 	aA = *(*int32)(unsafe.Add(a, uint32(b)))
 	*(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[169]))) = aA
 	m.StepsLeft = c - 1
-	bK = Fn12136(m, b, f, b+17692, b+17680, T, Y, 1, b+17444)
+	bK = Fn12138(m, b, f, b+17692, b+17680, T, Y, 1, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	Ag = *(*int32)(unsafe.Add(a, uint32(b)+uint32(_consts[161])))
@@ -5000,7 +5000,7 @@ iY:
 	*(*uint16)(unsafe.Add(a, uint32(b)+uint32(_consts[182]))) = uint16(jM)
 	*(*uint16)(unsafe.Add(a, uint32(b)+uint32(_consts[183]))) = uint16(jM)
 	m.StepsLeft = c - 1
-	At = Fn12143(m, b, b+17636, b+17634, b+17632, b+17680, b+17444)
+	At = Fn12145(m, b, b+17636, b+17634, b+17632, b+17680, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	if At == jM {
@@ -5407,7 +5407,7 @@ hu:
 	*(*uint16)(unsafe.Add(a, uint32(b)+uint32(_consts[182]))) = uint16(jY)
 	*(*uint16)(unsafe.Add(a, uint32(b)+uint32(_consts[183]))) = uint16(jY)
 	m.StepsLeft = c - 1
-	A3 = Fn12143(m, b, b+17636, b+17634, b+17632, b+17680, b+17444)
+	A3 = Fn12145(m, b, b+17636, b+17634, b+17632, b+17680, b+17444)
 	a = m.M
 	c = m.StepsLeft
 	if A3 == jY {
@@ -8305,7 +8305,7 @@ nk:
 		goto c3
 	}
 	lu = lt
-	lv = 8888932
+	lv = 8888945
 	lw = 6
 nm:
 	c--
@@ -9685,7 +9685,7 @@ by:
 	G7 = *(*int32)(unsafe.Add(a, uint32(as)+40))
 	ia = 0
 	m.StepsLeft = c - 1
-	G8 = Fn12146(m, G6, G7, e+17692, e+17688, e+17436, ia, e+17676, e+17684, e+17672, e+17680, ia, ia, e+17444, ia)
+	G8 = Fn12148(m, G6, G7, e+17692, e+17688, e+17436, ia, e+17676, e+17684, e+17672, e+17680, ia, ia, e+17444, ia)
 	a = m.M
 	c = m.StepsLeft
 	G9 = m.ExcPending
@@ -9927,7 +9927,7 @@ pu:
 	goto h
 pq:
 	m.StepsLeft = c - 1
-	GF = Fn12150(m, ct+12, ct+8, e, me, e+17444)
+	GF = Fn12152(m, ct+12, ct+8, e, me, e+17444)
 	a = m.M
 	c = m.StepsLeft
 	if GF == 0 {
@@ -10343,7 +10343,7 @@ pW:
 	}
 	H7 = int32(*(*uint8)(unsafe.Add(a, uint32(wQ)+uint32(_consts[195]))))
 	m.StepsLeft = c - 1
-	be = Fn12155(m, gn+H7, 0)
+	be = Fn12157(m, gn+H7, 0)
 	a = m.M
 	c = m.StepsLeft
 	il = int32(*(*uint8)(unsafe.Add(a, uint32(be))))
@@ -10448,7 +10448,7 @@ p5:
 p7:
 	w3 = 1
 	m.StepsLeft = c - 1
-	w4 = Fn12155(m, w2+gp+3, w3)
+	w4 = Fn12157(m, w2+gp+3, w3)
 	a = m.M
 	c = m.StepsLeft
 	cu = int32(*(*uint8)(unsafe.Add(a, uint32(w4))))
@@ -10603,7 +10603,7 @@ L:
 	*(*int32)(unsafe.Add(a, uint32(dk))) = 0
 	xm = 1
 	m.StepsLeft = c - 1
-	IN = Fn12129(m, i, mM, xk, int32(uint32(mL)>>17)&xm, dk)
+	IN = Fn12131(m, i, mM, xk, int32(uint32(mL)>>17)&xm, dk)
 	a = m.M
 	c = m.StepsLeft
 	switch IN - xm {
@@ -10628,7 +10628,7 @@ dl:
 	xw = 0
 	*(*int32)(unsafe.Add(a, uint32(dk))) = xw
 	m.StepsLeft = c - 1
-	mT = Fn12130(m, i, mM, mM, xk, xw, dk+524, dk)
+	mT = Fn12132(m, i, mM, mM, xk, xw, dk+524, dk)
 	a = m.M
 	c = m.StepsLeft
 	switch mT + 3 {
@@ -10700,7 +10700,7 @@ qz:
 	HT = *(*int32)(unsafe.Add(a, uint32(e)+uint32(_consts[149])))
 	wI = bY + 16
 	m.StepsLeft = c - 1
-	mx = Fn12126(m, ad, ih, ig, HT, wI)
+	mx = Fn12128(m, ad, ih, ig, HT, wI)
 	a = m.M
 	c = m.StepsLeft
 	*(*int32)(unsafe.Add(a, uint32(bY)+20)) = (wG ^ -1) & 1
@@ -10708,7 +10708,7 @@ qz:
 		goto A
 	}
 	m.StepsLeft = c - 1
-	HU = Fn12127(m, mx, ih, ig, wv, wI, mx, bY+12)
+	HU = Fn12129(m, mx, ih, ig, wv, wI, mx, bY+12)
 	a = m.M
 	c = m.StepsLeft
 	if HU == 0 {
@@ -10798,7 +10798,7 @@ qN:
 		goto A
 	}
 	m.StepsLeft = c - 1
-	HO = Fn12127(m, ij, ih, ig, wv, bY+16, ij, bY+12)
+	HO = Fn12129(m, ij, ih, ig, wv, bY+16, ij, bY+12)
 	a = m.M
 	c = m.StepsLeft
 	if HO == 0 {
@@ -10845,7 +10845,7 @@ qR:
 qJ:
 	HM = *(*int32)(unsafe.Add(a, uint32(e)+uint32(_consts[149])))
 	m.StepsLeft = c - 1
-	HN = Fn12126(m, ad, ih, ig, HM, bY+16)
+	HN = Fn12128(m, ad, ih, ig, HM, bY+16)
 	a = m.M
 	c = m.StepsLeft
 	ij = HN
@@ -10912,7 +10912,7 @@ p2:
 	goto p3
 pY:
 	m.StepsLeft = c - 1
-	Ih = Fn12147(m, be, ae, gm, 1, ae)
+	Ih = Fn12149(m, be, ae, gm, 1, ae)
 	a = m.M
 	c = m.StepsLeft
 	if Ih == 0 {
@@ -10929,7 +10929,7 @@ p1:
 		goto f
 	}
 	m.StepsLeft = c - 1
-	Ig = Fn12147(m, be, ae, gm, ae, ae)
+	Ig = Fn12149(m, be, ae, gm, ae, ae)
 	a = m.M
 	c = m.StepsLeft
 	if Ig != 0 {
@@ -10939,7 +10939,7 @@ p1:
 	goto f
 pX:
 	m.StepsLeft = c - 1
-	Ic = Fn12147(m, be, ae, gm, ae, 1)
+	Ic = Fn12149(m, be, ae, gm, ae, 1)
 	a = m.M
 	c = m.StepsLeft
 	if Ic != 0 {
@@ -10958,7 +10958,7 @@ p0:
 	wT = wR << (uint(wS) % 32)
 qY:
 	m.StepsLeft = c - 1
-	Ib = Fn12147(m, be, wT|ae, gm, ae, ae)
+	Ib = Fn12149(m, be, wT|ae, gm, ae, ae)
 	a = m.M
 	c = m.StepsLeft
 	if Ib != 0 {
@@ -10968,7 +10968,7 @@ qY:
 	goto f
 pZ:
 	m.StepsLeft = c - 1
-	H8 = Fn12147(m, be, ae, gm, ae, ae)
+	H8 = Fn12149(m, be, ae, gm, ae, ae)
 	a = m.M
 	c = m.StepsLeft
 	if H8 != 0 {
@@ -10989,7 +10989,7 @@ qb:
 	}
 	iq = 0
 	m.StepsLeft = c - 1
-	IC = Fn12149(m, aX, iq, e+17444, iq, iq)
+	IC = Fn12151(m, aX, iq, e+17444, iq, iq)
 	a = m.M
 	c = m.StepsLeft
 	if IC == iq {
@@ -11032,7 +11032,7 @@ p6:
 	goto p7
 p8:
 	m.StepsLeft = c - 1
-	w7 = Fn12148(m, w4, io+12, in+(base.B2i32(cu == 127)|base.B2i32(cu == 131)))
+	w7 = Fn12150(m, w4, io+12, in+(base.B2i32(cu == 127)|base.B2i32(cu == 131)))
 	a = m.M
 	c = m.StepsLeft
 	mA = *(*int32)(unsafe.Add(a, uint32(io)+12))
@@ -11340,20 +11340,20 @@ dw:
 
 // Jump-table dispatch tables, filled at init by signature scan.
 
-func Fn15094_jtpc() unsafe.Pointer
+func Fn15096_jtpc() unsafe.Pointer
 
-var Fn15094_jt656 [147]uint64
+var Fn15096_jt656 [147]uint64
 
-func Fn5770_jtpc() unsafe.Pointer
+func Fn5772_jtpc() unsafe.Pointer
 
-var Fn5770_jt184 [22]uint64
+var Fn5772_jt184 [22]uint64
 
 func init() {
-	gcasmJTInit(Fn15094_jtpc(), []gcasmJTSpec{
-		{tab: Fn15094_jt656[:], entries: []uint16{0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x1, 0x1, 0x2, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x1b, 0x1c, 0x1d, 0x1e, 0x1f, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x27, 0x28, 0x28, 0x29, 0x29, 0x2a, 0x2a, 0x2b, 0x2b, 0x2c, 0x2d, 0x2e, 0x2e, 0x2f, 0x30, 0x31, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, 0x38, 0x38, 0x39, 0x3a, 0x3a, 0x3b, 0x3c, 0x3d, 0x3e, 0x3f, 0x40, 0x41, 0x42, 0x43, 0x44, 0x45, 0x46, 0x47, 0x48, 0x1a, 0x49, 0x4a, 0x4b, 0x4c, 0x4d, 0x4e, 0x4f, 0x50, 0x51, 0x52, 0x53, 0x54, 0x55, 0x56, 0x57, 0x57, 0x57, 0x57, 0x58, 0x58, 0x58, 0x58, 0x59, 0x5a, 0x5a, 0x5b, 0x5b, 0x5b, 0x5c, 0x5d, 0x5e, 0x5f, 0x60, 0x61, 0x62, 0x63, 0x1a, 0x1a, 0x64, 0x65, 0x66, 0x67, 0x67, 0x68, 0x69, 0x69, 0x6a, 0x6b, 0x6c, 0x6d, 0x6e, 0x6f, 0x70, 0x71, 0x71, 0x72, 0x73}, sigs: []uint64{0x8794105426d7, 0xf6e0ff1a8dc, 0x1a76f4e80262, 0x2c76d712cf97, 0x67fe806963b, 0xb97fed3969e4, 0x3e7ffb44217d, 0xa67ffb365f02, 0x5c88e574107a, 0x6d97b5f27adf, 0xed97b5f58a36, 0x7597b5d5a211, 0x7897a7967072, 0x6e97c3eba922, 0x1997c94792f5, 0xcf97bef2c441, 0xc2a0a3cc0e99, 0x9fa09e8df244, 0x1fa09e828e68, 0xca0ae103443, 0xca0adfba262, 0x1ca0ae20f87d, 0x2ea09043712d, 0x2aa09051dd94, 0xefa08aff0696, 0x7ba08b109d84, 0xf50148f0bda6, 0x78a09ac3997a, 0x7ca09ac9bef4, 0x7ca09ad83227, 0xeca09aafccb5, 0x55a0959c44dd, 0xdfa0c6abc3ff, 0x1a9af30587c, 0x38a9b48328ae, 0x5fa9b9b8f74a, 0x9da975176f8b, 0x22b28b106cd0, 0x8bb2860b582b, 0xdeb29e8adb01, 0xf6ed52d31030, 0xd5ed6b497965, 0x29e464d375a3, 0xf1e48bbc9c99, 0x3cdb63b35f02, 0x7db7afa330c, 0xbf0e0e989cf2, 0x660520a21c06, 0x1c0517a1fb6c, 0x200517b0756b, 0x6afcc6512e2f, 0x24fcbbc2997b, 0xf9fcb686a565, 0xc9fca3326003, 0x2efc9df99674, 0x50f65040913b, 0x1f637a42ecb, 0x4f629a2b2cf, 0x462ee2fb4a74, 0xd5266a87970d, 0x7b2661c1280f, 0xa1265743f3e9, 0xa21ff72cdb5, 0xc4e6e18f786, 0x1621ff6cc36b, 0x9221ff8693ae, 0xad2204ba180f, 0x392204c5904f, 0x3021f4e95c33, 0xc421f4f4e20b, 0x6721fa2b835b, 0xba2212ca226e, 0x542208839759, 0x7f220dbf8b6f, 0x52222652c6a6, 0x5a2226422b34, 0xce22263f0779, 0x5222b4fb65a, 0x8a2af29f1d3d, 0x22af293abc9, 0x5b2aed60ec84, 0xd32aed557b10, 0x312af7a44d12, 0x382ae81cb181, 0xb82ae828155d, 0xa82ae804f519, 0x52ae449efce, 0x52ae43db272, 0x3610b59c0a8c, 0xf510bae3847a, 0x7410ab7bd10e, 0x8f10b0632c99, 0x719a39babe5, 0x31199a87be86, 0xcc198b0ddea4, 0x7a1981f6e8ba, 0x5a01439b0db1, 0x4e0143a736a9, 0x850148dd2075, 0x710148ce8b46, 0x8401396c3f04, 0xa3013ea81eb6, 0x2e01306c0a06, 0xe80125d756a4, 0xe40125e5c30b, 0xd1016fa6587a, 0xcf0a44ca7e9d, 0xd70a0abaa1b5, 0x61ef5d9b6542, 0x8cef6159877c, 0x98ef6161f065, 0x3fef669ace58, 0x33ef6692656f, 0x82ef7f2ec7df, 0x82ef7f2054ac, 0xd9f850a88af5}},
+	gcasmJTInit(Fn15096_jtpc(), []gcasmJTSpec{
+		{tab: Fn15096_jt656[:], entries: []uint16{0x0, 0x0, 0x0, 0x0, 0x0, 0x0, 0x1, 0x1, 0x2, 0x2, 0x3, 0x4, 0x5, 0x6, 0x7, 0x8, 0x9, 0xa, 0xb, 0xc, 0xd, 0xe, 0xf, 0x10, 0x11, 0x12, 0x13, 0x14, 0x15, 0x16, 0x17, 0x18, 0x19, 0x1a, 0x1b, 0x1c, 0x1d, 0x1e, 0x1f, 0x20, 0x21, 0x22, 0x23, 0x24, 0x25, 0x26, 0x27, 0x27, 0x28, 0x28, 0x29, 0x29, 0x2a, 0x2a, 0x2b, 0x2b, 0x2c, 0x2d, 0x2e, 0x2e, 0x2f, 0x30, 0x31, 0x31, 0x32, 0x33, 0x34, 0x35, 0x36, 0x37, 0x38, 0x38, 0x39, 0x3a, 0x3a, 0x3b, 0x3c, 0x3d, 0x3e, 0x3f, 0x40, 0x41, 0x42, 0x43, 0x44, 0x45, 0x46, 0x47, 0x48, 0x1a, 0x49, 0x4a, 0x4b, 0x4c, 0x4d, 0x4e, 0x4f, 0x50, 0x51, 0x52, 0x53, 0x54, 0x55, 0x56, 0x57, 0x57, 0x57, 0x57, 0x58, 0x58, 0x58, 0x58, 0x59, 0x5a, 0x5a, 0x5b, 0x5b, 0x5b, 0x5c, 0x5d, 0x5e, 0x5f, 0x60, 0x61, 0x62, 0x63, 0x1a, 0x1a, 0x64, 0x65, 0x66, 0x67, 0x67, 0x68, 0x69, 0x69, 0x6a, 0x6b, 0x6c, 0x6d, 0x6e, 0x6f, 0x70, 0x71, 0x71, 0x72, 0x73}, sigs: []uint64{0x800fe222cd89, 0xf7f4618d9422, 0x9adbece947a0, 0x14dc0aad0c45, 0x96e4e007f6a9, 0x15e4d1bd5a62, 0x36e4f4c2517f, 0x32e4f4b3d780, 0xf90e85abfd98, 0x2dfd4ba0c581, 0x99fd4b977580, 0x25fd4bbd9e4f, 0x4cfd4f736538, 0x56fd331e2c88, 0x81fd36da18eb, 0xcbfd412ee79f, 0xeb063991d1ab, 0xd006345e4d4a, 0x4006343c0686, 0x29062f0888f1, 0x15062f001270, 0x21062f2561bf, 0x47062609190f, 0x4f06260b5c7e, 0x98062109fa50, 0x1c0620f87e92, 0x2d4c70ee814, 0x81061bc80988, 0xfd061bc2bd8e, 0xf9061bd129f5, 0x1061bb45127, 0xc60616722333, 0xf4060d899639, 0xae2fd9f4b3ba, 0xad2fca7b7dc4, 0xd82fcfc81ae4, 0x8e2fc6a8de0d, 0xff383edca5fa, 0x483839a9cb85, 0x8f38526306c3, 0x3d29ecdb2a8e, 0x42a0574700f, 0xdc20fd8c0519, 0x1420d6a2de23, 0xc738cb57facc, 0x9638e405dfc6, 0xed4aa866c1bc, 0xa441b94f5c04, 0x6e41c392a82e, 0x6641c3a10dc9, 0xdd5a1a6dff41, 0x235a24fc93f5, 0xe05a0c7d2c4f, 0xb859f7ab22a9, 0x1d59f3e3ed9a, 0x3f53a5da53dd, 0x2453b421b139, 0x6b537dc9f9d9, 0x77e57c04febe, 0x1adf025b51b3, 0x74df0b21c0b1, 0x4edf159ef4d7, 0x6fb3699b6f43, 0x91e210a804bc, 0x3b369a0d66d, 0xfbb369af3c08, 0x1eb36d64fc25, 0xaab36d707465, 0xc9b372b272c5, 0x55b372a7234d, 0x7cb377f3b9a1, 0xa3b37d2133b8, 0x7db385fb5b17, 0x14b38b2bc955, 0xbbb3907b6f00, 0x4bb3908d0cba, 0x3bb39067b69f, 0x62b395a5d9c0, 0xebbc5cd3f55b, 0x73bc5cdf66cf, 0xc4bc578994de, 0x4cbc577e3e9a, 0x6ebc4d17cb60, 0x4dbc65e4e7c7, 0xbdbc65d968bb, 0x3dbc65ce04df, 0x1abc60a09194, 0x9abc60952db8, 0xdfc54fb2ab52, 0x2c554ee91d0, 0x61c531da4e00, 0x9cc5371eb1cb, 0x3cce3d9abfd7, 0x7ece481ada8c, 0x4dce60a5ba72, 0x8fce1bf5c64c, 0x5fd4c1b92a87, 0xcbd4c1ada4af, 0x7ed4c6fb28e7, 0x76d4c6eca81c, 0xa9d4cc3f7182, 0x54d4d01534f4, 0xa7d4ae5ba988, 0x8dd4b77e254a, 0x7dd4b775b595, 0x26d49ee7b8c0, 0x84dd9c554097, 0xe4dd88cc8ec7, 0x13e60b6cb23c, 0x4ae610bf826e, 0x4ae610d4144f, 0xc5e600faf656, 0xc5e601096989, 0x98e619d43bb5, 0x9ce619c5cf4e, 0x8beefe9cdd03}},
 	})
-	gcasmJTInit(Fn5770_jtpc(), []gcasmJTSpec{
-		{tab: Fn5770_jt184[:], entries: []uint16{0x0, 0x1, 0x2, 0x2, 0x3, 0x4, 0x5, 0x2, 0x6, 0x7, 0x8, 0x9, 0x0, 0x0, 0x0, 0xa, 0xb, 0xc, 0xd, 0x9, 0xe, 0x0}, sigs: []uint64{0xcee37903405, 0x94ee37a1c427, 0x41a00d601569, 0x45a00d51a902, 0x4da00d51b69a, 0xc1a00d4e92df, 0xcda00d56fbc8, 0x51a00d68851e, 0x7ca012960601, 0x4c9ffde0d529, 0x68a0128770d2, 0x60b712220a83, 0x869ff4cf38d1, 0x549ffde0e2c1, 0xb7a02b23d342}},
+	gcasmJTInit(Fn5772_jtpc(), []gcasmJTSpec{
+		{tab: Fn5772_jt184[:], entries: []uint16{0x0, 0x1, 0x2, 0x2, 0x3, 0x4, 0x5, 0x2, 0x6, 0x7, 0x8, 0x9, 0x0, 0x0, 0x0, 0xa, 0xb, 0xc, 0xd, 0x9, 0xe, 0x0}, sigs: []uint64{0x535aaed3e863, 0xdb5aaec27371, 0xa87543dc2bdb, 0x907543cd8fe0, 0x987543cd9d78, 0xa87543d60d2d, 0x187543df2002, 0xa47543e47994, 0xcf7547a065f7, 0x6f755b3fdf7f, 0xbf7547a89f4c, 0x9928fd5eae41, 0xc57565673327, 0x77755b3fed17, 0x2e7573c24fb0}},
 	})
 }
 
